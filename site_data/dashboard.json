@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11 12:33",
+"generated_at": "2026-12-11 14:35",
 "mode": "close",
 "data_date": "2026-12-10",
 "month": "2026-12",
@@ -15,50 +15,50 @@
 {
 "code": "sh000001",
 "name": "上证指数",
-"price": 3615.4,
-"pct": -0.0102
+"price": 3628.61,
+"pct": -0.0066
 },
 {
 "code": "sz399001",
 "name": "深证成指",
-"price": 10589.14,
-"pct": -0.0191
+"price": 10713.89,
+"pct": -0.0075
 },
 {
 "code": "sz399006",
 "name": "创业板指",
-"price": 2289.28,
-"pct": -0.021400000000000002
+"price": 2327.91,
+"pct": -0.0049
 },
 {
 "code": "sh000688",
 "name": "科创50",
-"price": 1336.83,
-"pct": -0.0363
+"price": 1348.71,
+"pct": -0.0277
 },
 {
 "code": "sh000300",
 "name": "沪深300",
-"price": 3968.75,
-"pct": -0.012
+"price": 3989.43,
+"pct": -0.0069
 },
 {
 "code": "sh000905",
 "name": "中证500",
-"price": 6437.26,
-"pct": -0.0189
+"price": 6500.21,
+"pct": -0.009300000000000001
 },
 {
 "code": "sh000852",
 "name": "中证1000",
-"price": 6055.91,
-"pct": -0.021400000000000002
+"price": 6155.04,
+"pct": -0.0053
 },
 {
 "code": "sh000985",
 "name": "中证全指",
-"price": 4930.74,
-"pct": -0.0154
+"price": 4977.77,
+"pct": -0.006
 }
 ],
 "global": [
@@ -114,22 +114,22 @@
 {
 "symbol": "GC=F",
 "name": "COMEX黄金",
-"price": 3670.8,
-"pct": -0.009230769230769154,
+"price": 3669.8,
+"pct": -0.00950067476383265,
 "date": "2026-12-11"
 },
 {
 "symbol": "HG=F",
 "name": "COMEX铜",
-"price": 548.45,
-"pct": -0.0035428779069766048,
+"price": 546.95,
+"pct": -0.00626816860465107,
 "date": "2026-12-11"
 },
 {
 "symbol": "CL=F",
 "name": "WTI原油",
-"price": 79.87,
-"pct": -0.01843431240014748,
+"price": 79.28,
+"pct": -0.02568514194420557,
 "date": "2026-12-11"
 },
 {
@@ -157,7 +157,7 @@
 "score": 0,
 "text": "全A等权近20日 -5.1%；融资余额5日 -0.1%；涨停59/跌停1。状态偏弱时短线分的参考价值下降，宜更看重价值分。"
 },
-"time": "2026-12-11 12:33"
+"time": "2026-12-11 14:35"
 },
 "picks": [
 {
@@ -226,8 +226,8 @@
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0166,
-"pct": 84.5
+"contrib": 0.0165,
+"pct": 85.0
 },
 {
 "factor": "rev_1",
@@ -242,9 +242,9 @@
 "pct": 68.8
 }
 ],
-"pe_ttm": 26.02,
+"pe_ttm": 26.1,
 "pb": 1.18,
-"total_mv_yi": 100.9,
+"total_mv_yi": 101.2,
 "mv_bucket": 3,
 "feat_ranks": {
 "rev_1": 0.6737,
@@ -268,9 +268,9 @@
 "dist_ma20": 0.8704,
 "high52": 0.7983,
 "limit_up_5": 0.5283,
-"ep": 0.7293,
-"bp": 0.8447,
-"roe": 0.5287,
+"ep": 0.731,
+"bp": 0.8495,
+"roe": 0.5275,
 "e_growth": null,
 "e_revision": null,
 "size": 0.3511,
@@ -291,7 +291,7 @@
 {
 "symbol": "CL=F",
 "name": "WTI原油",
-"pct": -0.01843431240014748,
+"pct": -0.02568514194420557,
 "date": "2026-12-11",
 "suspect": false
 }
@@ -380,7 +380,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0166,
-"pct": 93.6
+"pct": 93.5
 },
 {
 "factor": "turn_5",
@@ -395,9 +395,9 @@
 "pct": 95.7
 }
 ],
-"pe_ttm": 22.21,
-"pb": 0.86,
-"total_mv_yi": 30.2,
+"pe_ttm": 22.51,
+"pb": 0.87,
+"total_mv_yi": 30.6,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.2994,
@@ -421,9 +421,9 @@
 "dist_ma20": 0.6552,
 "high52": 0.7293,
 "limit_up_5": 0.5283,
-"ep": 0.7777,
-"bp": 0.9357,
-"roe": 0.4923,
+"ep": 0.778,
+"bp": 0.935,
+"roe": 0.4914,
 "e_growth": null,
 "e_revision": null,
 "size": 0.8411,
@@ -432,7 +432,7 @@
 "ind_mom_60": 0.3225,
 "rel_ind_60": 0.2347
 },
-"short": 99.6,
+"short": 99.5,
 "total": 98.3,
 "chains": [
 {
@@ -444,7 +444,7 @@
 {
 "symbol": "CL=F",
 "name": "WTI原油",
-"pct": -0.01843431240014748,
+"pct": -0.02568514194420557,
 "date": "2026-12-11",
 "suspect": false
 }
@@ -452,15 +452,15 @@
 "beta": 0.006,
 "corr": 0.039,
 "sample": "2616 个交易日（行业等权）",
-"pred_excess_pct": -0.005
+"pred_excess_pct": -0.008
 }
 ],
 "signals": {
-"overseas": -0.01,
-"overseas_pred_pct": -0.005,
+"overseas": -0.02,
+"overseas_pred_pct": -0.008,
 "news": 0.0,
 "news_points": 0.0,
-"overseas_points": -0.0
+"overseas_points": -0.1
 },
 "news": [],
 "rank": 2,
@@ -538,8 +538,8 @@
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0132,
-"pct": 79.1
+"contrib": 0.0131,
+"pct": 79.0
 },
 {
 "factor": "turn_5",
@@ -548,9 +548,9 @@
 "pct": 66.7
 }
 ],
-"pe_ttm": 43.18,
-"pb": 1.36,
-"total_mv_yi": 29.7,
+"pe_ttm": 43.68,
+"pb": 1.38,
+"total_mv_yi": 30.1,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.4635,
@@ -574,9 +574,9 @@
 "dist_ma20": 0.9063,
 "high52": 0.6921,
 "limit_up_5": 0.5283,
-"ep": 0.5867,
-"bp": 0.7914,
-"roe": 0.4535,
+"ep": 0.5886,
+"bp": 0.7897,
+"roe": 0.454,
 "e_growth": null,
 "e_revision": null,
 "size": 0.8515,
@@ -597,7 +597,7 @@
 {
 "symbol": "CL=F",
 "name": "WTI原油",
-"pct": -0.01843431240014748,
+"pct": -0.02568514194420557,
 "date": "2026-12-11",
 "suspect": false
 }
@@ -701,9 +701,9 @@
 "pct": 79.7
 }
 ],
-"pe_ttm": 24.42,
-"pb": 0.84,
-"total_mv_yi": 33.3,
+"pe_ttm": 24.61,
+"pb": 0.85,
+"total_mv_yi": 33.5,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.5552,
@@ -727,9 +727,9 @@
 "dist_ma20": 0.8841,
 "high52": 0.686,
 "limit_up_5": 0.5283,
-"ep": 0.7479,
-"bp": 0.9403,
-"roe": 0.4684,
+"ep": 0.7489,
+"bp": 0.9404,
+"roe": 0.4694,
 "e_growth": null,
 "e_revision": null,
 "size": 0.807,
@@ -738,8 +738,8 @@
 "ind_mom_60": 0.064,
 "rel_ind_60": 0.1272
 },
-"short": 94.4,
-"total": 95.6,
+"short": 94.1,
+"total": 95.5,
 "chains": [
 {
 "id": "industry",
@@ -750,14 +750,14 @@
 {
 "symbol": "CL=F",
 "name": "WTI原油",
-"pct": -0.01843431240014748,
+"pct": -0.02568514194420557,
 "date": "2026-12-11",
 "suspect": false
 },
 {
 "symbol": "BZ=F",
 "name": "BZ=F",
-"pct": -0.015408664582402753,
+"pct": -0.024452880750334915,
 "date": "2026-12-11",
 "suspect": false
 }
@@ -765,15 +765,15 @@
 "beta": 0.108,
 "corr": 0.262,
 "sample": "2412 个交易日（行业等权）",
-"pred_excess_pct": -0.079
+"pred_excess_pct": -0.118
 }
 ],
 "signals": {
-"overseas": -0.16,
-"overseas_pred_pct": -0.079,
+"overseas": -0.24,
+"overseas_pred_pct": -0.118,
 "news": 0.0,
 "news_points": 0.0,
-"overseas_points": -0.6
+"overseas_points": -0.9
 },
 "news": [],
 "rank": 4,
@@ -833,13 +833,13 @@
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.035,
+"contrib": 0.0351,
 "pct": 81.1
 },
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0263,
+"contrib": 0.0266,
 "pct": 69.3
 },
 {
@@ -851,19 +851,19 @@
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0129,
-"pct": 66.3
+"contrib": 0.0123,
+"pct": 64.6
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0115,
+"contrib": 0.0114,
 "pct": 46.1
 }
 ],
-"pe_ttm": 41.87,
-"pb": 1.78,
-"total_mv_yi": 31.1,
+"pe_ttm": 43.95,
+"pb": 1.87,
+"total_mv_yi": 32.7,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.5895,
@@ -887,9 +887,9 @@
 "dist_ma20": 0.7018,
 "high52": 0.7546,
 "limit_up_5": 0.5283,
-"ep": 0.5955,
-"bp": 0.6632,
-"roe": 0.5155,
+"ep": 0.5862,
+"bp": 0.6464,
+"roe": 0.516,
 "e_growth": null,
 "e_revision": null,
 "size": 0.8286,
@@ -898,7 +898,7 @@
 "ind_mom_60": 0.3225,
 "rel_ind_60": 0.0263
 },
-"short": 97.0,
+"short": 96.9,
 "total": 95.1,
 "chains": [
 {
@@ -910,7 +910,7 @@
 {
 "symbol": "CL=F",
 "name": "WTI原油",
-"pct": -0.01843431240014748,
+"pct": -0.02568514194420557,
 "date": "2026-12-11",
 "suspect": false
 }
@@ -918,15 +918,15 @@
 "beta": 0.006,
 "corr": 0.039,
 "sample": "2616 个交易日（行业等权）",
-"pred_excess_pct": -0.005
+"pred_excess_pct": -0.008
 }
 ],
 "signals": {
-"overseas": -0.01,
-"overseas_pred_pct": -0.005,
+"overseas": -0.02,
+"overseas_pred_pct": -0.008,
 "news": 0.0,
 "news_points": 0.0,
-"overseas_points": -0.0
+"overseas_points": -0.1
 },
 "news": [],
 "rank": 5,
@@ -1010,13 +1010,13 @@
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0128,
-"pct": 71.1
+"contrib": 0.0127,
+"pct": 70.8
 }
 ],
-"pe_ttm": 43.04,
-"pb": 1.63,
-"total_mv_yi": 25.4,
+"pe_ttm": 43.79,
+"pb": 1.66,
+"total_mv_yi": 25.9,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.5462,
@@ -1028,7 +1028,7 @@
 "ivol_20": 0.96,
 "maxret_20": 0.4435,
 "amihud_20": 0.9813,
-"turn_20": 0.324,
+"turn_20": 0.3243,
 "turn_5": 0.3838,
 "abn_turn": 0.9534,
 "vol_ratio_5": 0.8976,
@@ -1040,8 +1040,8 @@
 "dist_ma20": 0.6339,
 "high52": 0.7697,
 "limit_up_5": 0.5281,
-"ep": 0.5874,
-"bp": 0.7111,
+"ep": 0.5876,
+"bp": 0.7077,
 "roe": 0.4878,
 "e_growth": null,
 "e_revision": null,
@@ -1104,7 +1104,7 @@
 "name": "苏州高新",
 "industry": "房地产",
 "value": 91.7,
-"short_model": 96.1,
+"short_model": 96.2,
 "total_base": 97.5,
 "price": 5.05,
 "pct_today": 0.0181,
@@ -1181,9 +1181,9 @@
 "pct": 63.3
 }
 ],
-"pe_ttm": 15.38,
-"pb": 0.74,
-"total_mv_yi": 57.6,
+"pe_ttm": 15.56,
+"pb": 0.75,
+"total_mv_yi": 58.3,
 "mv_bucket": 2,
 "feat_ranks": {
 "rev_1": 0.3501,
@@ -1207,9 +1207,9 @@
 "dist_ma20": 0.4801,
 "high52": 0.6503,
 "limit_up_5": 0.5283,
-"ep": 0.8802,
-"bp": 0.963,
-"roe": 0.5429,
+"ep": 0.879,
+"bp": 0.9628,
+"roe": 0.5436,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5521,
@@ -1218,7 +1218,7 @@
 "ind_mom_60": 0.4218,
 "rel_ind_60": 0.2314
 },
-"short": 96.1,
+"short": 96.2,
 "total": 93.5,
 "chains": [
 {
@@ -1257,7 +1257,7 @@
 "name": "鼎熔岩",
 "industry": "机械设备",
 "value": 90.8,
-"short_model": 96.6,
+"short_model": 96.7,
 "total_base": null,
 "price": 9.75,
 "pct_today": 0.0146,
@@ -1331,12 +1331,12 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0099,
-"pct": 57.7
+"pct": 57.5
 }
 ],
-"pe_ttm": 16.93,
-"pb": 2.1,
-"total_mv_yi": 37.2,
+"pe_ttm": 17.23,
+"pb": 2.14,
+"total_mv_yi": 37.8,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.4273,
@@ -1348,8 +1348,8 @@
 "ivol_20": 0.9532,
 "maxret_20": 0.4879,
 "amihud_20": 0.9676,
-"turn_20": 0.7204,
-"turn_5": 0.7581,
+"turn_20": 0.7202,
+"turn_5": 0.7579,
 "abn_turn": 0.8862,
 "vol_ratio_5": 0.6444,
 "pv_corr_20": 0.9463,
@@ -1360,8 +1360,8 @@
 "dist_ma20": 0.5104,
 "high52": 0.7125,
 "limit_up_5": 0.5281,
-"ep": 0.8578,
-"bp": 0.5775,
+"ep": 0.8563,
+"bp": 0.5754,
 "roe": 0.8586,
 "e_growth": null,
 "e_revision": null,
@@ -1371,8 +1371,8 @@
 "ind_mom_60": 0.5164,
 "rel_ind_60": 0.2293
 },
-"short": 96.6,
-"total": 93.1,
+"short": 96.7,
+"total": 93.2,
 "chains": [
 {
 "id": "industry",
@@ -1383,7 +1383,7 @@
 {
 "symbol": "HG=F",
 "name": "COMEX铜",
-"pct": -0.0035428779069766048,
+"pct": -0.00626816860465107,
 "date": "2026-12-11",
 "suspect": false
 },
@@ -1398,12 +1398,12 @@
 "beta": 0.013,
 "corr": 0.034,
 "sample": "2671 个交易日（行业等权）",
-"pred_excess_pct": 0.001
+"pred_excess_pct": 0.002
 }
 ],
 "signals": {
 "overseas": 0.0,
-"overseas_pred_pct": 0.001,
+"overseas_pred_pct": 0.002,
 "news": 0.0,
 "news_points": 0.0,
 "overseas_points": 0.0
@@ -1491,12 +1491,12 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0106,
-"pct": 68.9
+"pct": 68.4
 }
 ],
-"pe_ttm": 11.26,
-"pb": 1.7,
-"total_mv_yi": 93.7,
+"pe_ttm": 11.49,
+"pb": 1.74,
+"total_mv_yi": 95.6,
 "mv_bucket": 3,
 "feat_ranks": {
 "rev_1": 0.3353,
@@ -1520,9 +1520,9 @@
 "dist_ma20": 0.6433,
 "high52": 0.5566,
 "limit_up_5": 0.5283,
-"ep": 0.9451,
-"bp": 0.6891,
-"roe": 0.9106,
+"ep": 0.9447,
+"bp": 0.6836,
+"roe": 0.9113,
 "e_growth": null,
 "e_revision": null,
 "size": 0.3675,
@@ -1570,7 +1570,7 @@
 "name": "延江股份",
 "industry": "美容护理",
 "value": 87.1,
-"short_model": 93.2,
+"short_model": 93.3,
 "total_base": 94.3,
 "price": 7.14,
 "pct_today": 0.0303,
@@ -1637,7 +1637,7 @@
 {
 "factor": "pv_corr_20",
 "name": "量价背离",
-"contrib": 0.0147,
+"contrib": 0.0146,
 "pct": 89.7
 },
 {
@@ -1647,9 +1647,9 @@
 "pct": 81.3
 }
 ],
-"pe_ttm": 40.17,
-"pb": 1.75,
-"total_mv_yi": 23.4,
+"pe_ttm": 40.97,
+"pb": 1.78,
+"total_mv_yi": 23.9,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.1568,
@@ -1661,8 +1661,8 @@
 "ivol_20": 0.8739,
 "maxret_20": 0.6053,
 "amihud_20": 0.8789,
-"turn_20": 0.3049,
-"turn_5": 0.2812,
+"turn_20": 0.3053,
+"turn_5": 0.2814,
 "abn_turn": 0.9042,
 "vol_ratio_5": 0.7574,
 "pv_corr_20": 0.8974,
@@ -1673,8 +1673,8 @@
 "dist_ma20": 0.4248,
 "high52": 0.9981,
 "limit_up_5": 0.5283,
-"ep": 0.6079,
-"bp": 0.6719,
+"ep": 0.6066,
+"bp": 0.6681,
 "roe": 0.5197,
 "e_growth": null,
 "e_revision": null,
@@ -1684,8 +1684,8 @@
 "ind_mom_60": 0.8737,
 "rel_ind_60": 0.0445
 },
-"short": 93.2,
-"total": 89.5,
+"short": 93.3,
+"total": 89.6,
 "chains": [
 {
 "id": "industry",
@@ -1723,8 +1723,8 @@
 "name": "浩物股份",
 "industry": "汽车",
 "value": 90.8,
-"short_model": 87.3,
-"total_base": 94.1,
+"short_model": 87.4,
+"total_base": 94.2,
 "price": 3.35,
 "pct_today": 0.034,
 "suspended": false,
@@ -1784,7 +1784,7 @@
 {
 "factor": "rev_1",
 "name": "昨日回调",
-"contrib": -0.0287,
+"contrib": -0.0288,
 "pct": 12.4
 },
 {
@@ -1796,13 +1796,13 @@
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0151,
-"pct": 86.6
+"contrib": 0.0148,
+"pct": 86.0
 }
 ],
-"pe_ttm": 50.69,
-"pb": 1.11,
-"total_mv_yi": 17.8,
+"pe_ttm": 52.05,
+"pb": 1.14,
+"total_mv_yi": 18.2,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.1244,
@@ -1814,7 +1814,7 @@
 "ivol_20": 0.8725,
 "maxret_20": 0.5333,
 "amihud_20": 0.9515,
-"turn_20": 0.5428,
+"turn_20": 0.5423,
 "turn_5": 0.5429,
 "abn_turn": 0.4153,
 "vol_ratio_5": 0.2173,
@@ -1826,18 +1826,18 @@
 "dist_ma20": 0.5464,
 "high52": 0.3578,
 "limit_up_5": 0.5283,
-"ep": 0.55,
-"bp": 0.8659,
-"roe": 0.3999,
+"ep": 0.5467,
+"bp": 0.8602,
+"roe": 0.4001,
 "e_growth": null,
 "e_revision": null,
-"size": 0.9806,
+"size": 0.9808,
 "ind_mom_20": 0.27,
 "rel_ind_20": 0.2632,
 "ind_mom_60": 0.6753,
 "rel_ind_60": 0.2165
 },
-"short": 87.3,
+"short": 87.4,
 "total": 89.4,
 "chains": [
 {
@@ -1877,7 +1877,7 @@
 "industry": "电力设备",
 "value": 97.2,
 "short_model": 77.6,
-"total_base": 94.0,
+"total_base": 94.2,
 "price": 15.59,
 "pct_today": 0.0058,
 "suspended": false,
@@ -1944,7 +1944,7 @@
 "factor": "turn_5",
 "name": "5日低换手",
 "contrib": 0.01,
-"pct": 83.3
+"pct": 83.4
 },
 {
 "factor": "rev_5",
@@ -1953,9 +1953,9 @@
 "pct": 82.2
 }
 ],
-"pe_ttm": 39.87,
-"pb": 2.49,
-"total_mv_yi": 62.4,
+"pe_ttm": 40.75,
+"pb": 2.54,
+"total_mv_yi": 63.7,
 "mv_bucket": 2,
 "feat_ranks": {
 "rev_1": 0.694,
@@ -1968,7 +1968,7 @@
 "maxret_20": 0.2084,
 "amihud_20": 0.7103,
 "turn_20": 0.6682,
-"turn_5": 0.8333,
+"turn_5": 0.8335,
 "abn_turn": 0.9279,
 "vol_ratio_5": 0.4748,
 "pv_corr_20": 0.8869,
@@ -1979,12 +1979,12 @@
 "dist_ma20": 0.9922,
 "high52": 0.5365,
 "limit_up_5": 0.5283,
-"ep": 0.6091,
-"bp": 0.4763,
-"roe": 0.6174,
+"ep": 0.6079,
+"bp": 0.4716,
+"roe": 0.6172,
 "e_growth": null,
 "e_revision": null,
-"size": 0.52,
+"size": 0.5202,
 "ind_mom_20": 0.067,
 "rel_ind_20": 0.137,
 "ind_mom_60": 0.2458,
@@ -2036,7 +2036,7 @@
 "name": "锐明技术",
 "industry": "计算机",
 "value": 85.4,
-"short_model": 94.0,
+"short_model": 94.1,
 "total_base": 93.7,
 "price": 30.59,
 "pct_today": 0.0183,
@@ -2113,9 +2113,9 @@
 "pct": 65.2
 }
 ],
-"pe_ttm": 21.03,
-"pb": 2.44,
-"total_mv_yi": 54.8,
+"pe_ttm": 21.48,
+"pb": 2.49,
+"total_mv_yi": 56.0,
 "mv_bucket": 2,
 "feat_ranks": {
 "rev_1": 0.3469,
@@ -2139,9 +2139,9 @@
 "dist_ma20": 0.4227,
 "high52": 0.917,
 "limit_up_5": 0.5283,
-"ep": 0.7957,
-"bp": 0.4886,
-"roe": 0.839,
+"ep": 0.7923,
+"bp": 0.4851,
+"roe": 0.8387,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5663,
@@ -2150,8 +2150,8 @@
 "ind_mom_60": 0.9117,
 "rel_ind_60": 0.0199
 },
-"short": 94.0,
-"total": 88.8,
+"short": 94.1,
+"total": 88.9,
 "chains": [
 {
 "id": "industry",
@@ -2196,7 +2196,7 @@
 "name": "吉宏股份",
 "industry": "商贸零售",
 "value": 97.0,
-"short_model": 72.6,
+"short_model": 72.7,
 "total_base": 92.3,
 "price": 13.2,
 "pct_today": 0.0248,
@@ -2273,9 +2273,9 @@
 "pct": 92.1
 }
 ],
-"pe_ttm": 22.86,
-"pb": 2.1,
-"total_mv_yi": 59.9,
+"pe_ttm": 23.22,
+"pb": 2.14,
+"total_mv_yi": 60.9,
 "mv_bucket": 2,
 "feat_ranks": {
 "rev_1": 0.2199,
@@ -2299,9 +2299,9 @@
 "dist_ma20": 0.6429,
 "high52": 0.6966,
 "limit_up_5": 0.5283,
-"ep": 0.7699,
-"bp": 0.5776,
-"roe": 0.7588,
+"ep": 0.768,
+"bp": 0.5755,
+"roe": 0.7593,
 "e_growth": null,
 "e_revision": null,
 "size": 0.538,
@@ -2310,8 +2310,8 @@
 "ind_mom_60": 0.4564,
 "rel_ind_60": 0.0834
 },
-"short": 72.6,
-"total": 87.2,
+"short": 72.7,
+"total": 87.3,
 "chains": [
 {
 "id": "industry",
@@ -2433,9 +2433,9 @@
 "pct": 64.7
 }
 ],
-"pe_ttm": 27.67,
-"pb": 1.94,
-"total_mv_yi": 49.7,
+"pe_ttm": 28.12,
+"pb": 1.97,
+"total_mv_yi": 50.5,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.407,
@@ -2459,8 +2459,8 @@
 "dist_ma20": 0.6164,
 "high52": 0.6656,
 "limit_up_5": 0.5283,
-"ep": 0.7061,
-"bp": 0.6182,
+"ep": 0.7055,
+"bp": 0.6178,
 "roe": 0.6616,
 "e_growth": null,
 "e_revision": null,
@@ -2482,7 +2482,7 @@
 {
 "symbol": "HG=F",
 "name": "COMEX铜",
-"pct": -0.0035428779069766048,
+"pct": -0.00626816860465107,
 "date": "2026-12-11",
 "suspect": false
 }
@@ -2577,7 +2577,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0135,
-"pct": 77.2
+"pct": 77.1
 },
 {
 "factor": "vol_ratio_5",
@@ -2586,9 +2586,9 @@
 "pct": 90.7
 }
 ],
-"pe_ttm": 51.19,
-"pb": 1.42,
-"total_mv_yi": 43.1,
+"pe_ttm": 51.91,
+"pb": 1.44,
+"total_mv_yi": 43.7,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.4152,
@@ -2612,9 +2612,9 @@
 "dist_ma20": 0.54,
 "high52": 0.4422,
 "limit_up_5": 0.5283,
-"ep": 0.5465,
-"bp": 0.7716,
-"roe": 0.4325,
+"ep": 0.5479,
+"bp": 0.7709,
+"roe": 0.4327,
 "e_growth": null,
 "e_revision": null,
 "size": 0.6857,
@@ -2753,9 +2753,9 @@
 "pct": 28.5
 }
 ],
-"pe_ttm": 27.48,
-"pb": 2.42,
-"total_mv_yi": 63.1,
+"pe_ttm": 27.89,
+"pb": 2.45,
+"total_mv_yi": 64.0,
 "mv_bucket": 2,
 "feat_ranks": {
 "rev_1": 0.2123,
@@ -2779,9 +2779,9 @@
 "dist_ma20": 0.4529,
 "high52": 0.6947,
 "limit_up_5": 0.5283,
-"ep": 0.7082,
-"bp": 0.4953,
-"roe": 0.743,
+"ep": 0.7077,
+"bp": 0.4956,
+"roe": 0.7423,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5093,
@@ -2790,7 +2790,7 @@
 "ind_mom_60": 0.3225,
 "rel_ind_60": 0.193
 },
-"short": 88.0,
+"short": 87.9,
 "total": 85.2,
 "chains": [
 {
@@ -2802,7 +2802,7 @@
 {
 "symbol": "CL=F",
 "name": "WTI原油",
-"pct": -0.01843431240014748,
+"pct": -0.02568514194420557,
 "date": "2026-12-11",
 "suspect": false
 }
@@ -2810,15 +2810,15 @@
 "beta": 0.006,
 "corr": 0.039,
 "sample": "2616 个交易日（行业等权）",
-"pred_excess_pct": -0.005
+"pred_excess_pct": -0.008
 }
 ],
 "signals": {
-"overseas": -0.01,
-"overseas_pred_pct": -0.005,
+"overseas": -0.02,
+"overseas_pred_pct": -0.008,
 "news": 0.0,
 "news_points": 0.0,
-"overseas_points": -0.0
+"overseas_points": -0.1
 },
 "news": [],
 "rank": 17,
@@ -2897,7 +2897,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0126,
-"pct": 71.7
+"pct": 71.8
 },
 {
 "factor": "turn_5",
@@ -2906,9 +2906,9 @@
 "pct": 96.7
 }
 ],
-"pe_ttm": 25.39,
-"pb": 1.61,
-"total_mv_yi": 61.4,
+"pe_ttm": 25.76,
+"pb": 1.63,
+"total_mv_yi": 62.2,
 "mv_bucket": 2,
 "feat_ranks": {
 "rev_1": 0.4682,
@@ -2932,9 +2932,9 @@
 "dist_ma20": 0.6038,
 "high52": 0.895,
 "limit_up_5": 0.5283,
-"ep": 0.7368,
-"bp": 0.7171,
-"roe": 0.6243,
+"ep": 0.7359,
+"bp": 0.7177,
+"roe": 0.6228,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5306,
@@ -3062,13 +3062,13 @@
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0141,
-"pct": 88.9
+"contrib": 0.0142,
+"pct": 89.2
 }
 ],
-"pe_ttm": 12.76,
+"pe_ttm": 12.81,
 "pb": 1.04,
-"total_mv_yi": 34.9,
+"total_mv_yi": 35.0,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.3734,
@@ -3080,8 +3080,8 @@
 "ivol_20": 0.8477,
 "maxret_20": 0.8709,
 "amihud_20": 0.5672,
-"turn_20": 0.4643,
-"turn_5": 0.4895,
+"turn_20": 0.464,
+"turn_5": 0.4892,
 "abn_turn": 0.986,
 "vol_ratio_5": 0.6309,
 "pv_corr_20": 0.8893,
@@ -3092,9 +3092,9 @@
 "dist_ma20": 0.3245,
 "high52": 0.9567,
 "limit_up_5": 0.5283,
-"ep": 0.925,
-"bp": 0.8885,
-"roe": 0.7165,
+"ep": 0.9258,
+"bp": 0.8924,
+"roe": 0.7139,
 "e_growth": null,
 "e_revision": null,
 "size": 0.7834,
@@ -3198,14 +3198,14 @@
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0572,
+"contrib": 0.0571,
 "pct": 91.4
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": -0.0254,
-"pct": 15.8
+"contrib": -0.0253,
+"pct": 16.4
 },
 {
 "factor": "turn_5",
@@ -3222,13 +3222,13 @@
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.013,
+"contrib": 0.0129,
 "pct": 66.4
 }
 ],
-"pe_ttm": 54.02,
-"pb": 5.07,
-"total_mv_yi": 51.5,
+"pe_ttm": 53.85,
+"pb": 5.05,
+"total_mv_yi": 51.3,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.3424,
@@ -3252,9 +3252,9 @@
 "dist_ma20": 0.3484,
 "high52": 0.7385,
 "limit_up_5": 0.5283,
-"ep": 0.5351,
-"bp": 0.1582,
-"roe": 0.769,
+"ep": 0.5396,
+"bp": 0.1643,
+"roe": 0.7678,
 "e_growth": null,
 "e_revision": null,
 "size": 0.6117,
@@ -3386,9 +3386,9 @@
 "pct": 3.6
 }
 ],
-"pe_ttm": 21.56,
-"pb": 2.93,
-"total_mv_yi": 44.3,
+"pe_ttm": 21.73,
+"pb": 2.95,
+"total_mv_yi": 44.7,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.2381,
@@ -3412,8 +3412,8 @@
 "dist_ma20": 0.3971,
 "high52": 0.9099,
 "limit_up_5": 0.5283,
-"ep": 0.7878,
-"bp": 0.381,
+"ep": 0.7894,
+"bp": 0.3847,
 "roe": 0.886,
 "e_growth": null,
 "e_revision": null,
@@ -3435,7 +3435,7 @@
 {
 "symbol": "CL=F",
 "name": "WTI原油",
-"pct": -0.01843431240014748,
+"pct": -0.02568514194420557,
 "date": "2026-12-11",
 "suspect": false
 }
@@ -3462,8 +3462,8 @@
 "name": "迪生力",
 "industry": "汽车",
 "value": 76.7,
-"short_model": 72.9,
-"total_base": 78.3,
+"short_model": 72.2,
+"total_base": 77.9,
 "price": 4.6,
 "pct_today": 0.0384,
 "suspended": false,
@@ -3523,8 +3523,8 @@
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": -0.0321,
-"pct": 8.5
+"contrib": -0.0345,
+"pct": 8.3
 },
 {
 "factor": "rev_1",
@@ -3539,9 +3539,9 @@
 "pct": 47.0
 }
 ],
-"pe_ttm": 38.79,
-"pb": 7.33,
-"total_mv_yi": 19.1,
+"pe_ttm": 39.83,
+"pb": 7.53,
+"total_mv_yi": 19.6,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.0943,
@@ -3553,7 +3553,7 @@
 "ivol_20": 0.8579,
 "maxret_20": 0.4927,
 "amihud_20": 0.9399,
-"turn_20": 0.4567,
+"turn_20": 0.4565,
 "turn_5": 0.4696,
 "abn_turn": 0.78,
 "vol_ratio_5": 0.2705,
@@ -3565,8 +3565,8 @@
 "dist_ma20": 0.293,
 "high52": 0.6782,
 "limit_up_5": 0.5283,
-"ep": 0.6165,
-"bp": 0.085,
+"ep": 0.6136,
+"bp": 0.0833,
 "roe": 0.9515,
 "e_growth": null,
 "e_revision": null,
@@ -3576,8 +3576,8 @@
 "ind_mom_60": 0.6753,
 "rel_ind_60": 0.1333
 },
-"short": 72.9,
-"total": 75.2,
+"short": 72.2,
+"total": 74.9,
 "chains": [
 {
 "id": "industry",
@@ -3615,8 +3615,8 @@
 "name": "动力新科",
 "industry": "汽车",
 "value": 67.8,
-"short_model": 84.0,
-"total_base": 77.0,
+"short_model": 84.1,
+"total_base": 77.1,
 "price": 4.74,
 "pct_today": 0.0238,
 "suspended": false,
@@ -3682,19 +3682,19 @@
 {
 "factor": "roe",
 "name": "ROE(PB/PE)",
-"contrib": -0.0224,
+"contrib": -0.0226,
 "pct": 99.7
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0183,
-"pct": 90.2
+"contrib": 0.0174,
+"pct": 89.8
 }
 ],
-"pe_ttm": 1.95,
-"pb": 1.0,
-"total_mv_yi": 64.8,
+"pe_ttm": 1.99,
+"pb": 1.02,
+"total_mv_yi": 66.2,
 "mv_bucket": 2,
 "feat_ranks": {
 "rev_1": 0.2306,
@@ -3719,7 +3719,7 @@
 "high52": 0.8347,
 "limit_up_5": 0.5283,
 "ep": 1.0,
-"bp": 0.9024,
+"bp": 0.898,
 "roe": 0.9967,
 "e_growth": null,
 "e_revision": null,
@@ -3729,7 +3729,7 @@
 "ind_mom_60": 0.6753,
 "rel_ind_60": 0.2361
 },
-"short": 84.0,
+"short": 84.1,
 "total": 74.3,
 "chains": [
 {
@@ -3769,7 +3769,7 @@
 "industry": "轻工制造",
 "value": 80.9,
 "short_model": 64.5,
-"total_base": 77.0,
+"total_base": 77.1,
 "price": 8.32,
 "pct_today": 0.0272,
 "suspended": false,
@@ -3845,9 +3845,9 @@
 "pct": 55.5
 }
 ],
-"pe_ttm": 48.07,
-"pb": 1.03,
-"total_mv_yi": 33.6,
+"pe_ttm": 48.77,
+"pb": 1.04,
+"total_mv_yi": 34.0,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.1892,
@@ -3871,9 +3871,9 @@
 "dist_ma20": 0.4465,
 "high52": 0.7858,
 "limit_up_5": 0.5283,
-"ep": 0.5609,
-"bp": 0.8915,
-"roe": 0.3956,
+"ep": 0.5617,
+"bp": 0.8924,
+"roe": 0.3951,
 "e_growth": null,
 "e_revision": null,
 "size": 0.7921,
@@ -3921,7 +3921,7 @@
 "name": "华峰铝业",
 "industry": "有色金属",
 "value": 77.4,
-"short_model": 69.1,
+"short_model": 69.0,
 "total_base": 76.8,
 "price": 11.38,
 "pct_today": -0.0035,
@@ -3998,9 +3998,9 @@
 "pct": 79.0
 }
 ],
-"pe_ttm": 9.85,
-"pb": 1.6,
-"total_mv_yi": 111.5,
+"pe_ttm": 9.98,
+"pb": 1.62,
+"total_mv_yi": 113.0,
 "mv_bucket": 3,
 "feat_ranks": {
 "rev_1": 0.8962,
@@ -4024,9 +4024,9 @@
 "dist_ma20": 0.7434,
 "high52": 0.8555,
 "limit_up_5": 0.5283,
-"ep": 0.9657,
-"bp": 0.72,
-"roe": 0.9262,
+"ep": 0.9655,
+"bp": 0.7209,
+"roe": 0.926,
 "e_growth": null,
 "e_revision": null,
 "size": 0.3192,
@@ -4035,7 +4035,7 @@
 "ind_mom_60": 0.0149,
 "rel_ind_60": 0.477
 },
-"short": 68.7,
+"short": 68.5,
 "total": 73.9,
 "chains": [
 {
@@ -4047,14 +4047,14 @@
 {
 "symbol": "HG=F",
 "name": "COMEX铜",
-"pct": -0.0035428779069766048,
+"pct": -0.00626816860465107,
 "date": "2026-12-11",
 "suspect": false
 },
 {
 "symbol": "GC=F",
 "name": "COMEX黄金",
-"pct": -0.009230769230769154,
+"pct": -0.00950067476383265,
 "date": "2026-12-11",
 "suspect": false
 }
@@ -4062,15 +4062,15 @@
 "beta": 0.173,
 "corr": 0.182,
 "sample": "2413 个交易日（行业等权）",
-"pred_excess_pct": -0.049
+"pred_excess_pct": -0.058
 }
 ],
 "signals": {
-"overseas": -0.1,
-"overseas_pred_pct": -0.049,
+"overseas": -0.12,
+"overseas_pred_pct": -0.058,
 "news": 0.0,
 "news_points": 0.0,
-"overseas_points": -0.4
+"overseas_points": -0.5
 },
 "news": [],
 "rank": 25,
@@ -4130,13 +4130,13 @@
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": -0.0528,
+"contrib": -0.053,
 "pct": 20.7
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": 0.0318,
+"contrib": 0.0322,
 "pct": 23.8
 },
 {
@@ -4158,9 +4158,9 @@
 "pct": 97.9
 }
 ],
-"pe_ttm": 44.67,
-"pb": 2.15,
-"total_mv_yi": 31.5,
+"pe_ttm": 45.3,
+"pb": 2.19,
+"total_mv_yi": 31.9,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.0594,
@@ -4184,9 +4184,9 @@
 "dist_ma20": 0.9716,
 "high52": 0.6512,
 "limit_up_5": 0.5283,
-"ep": 0.5782,
-"bp": 0.5629,
-"roe": 0.5432,
+"ep": 0.5784,
+"bp": 0.5609,
+"roe": 0.5446,
 "e_growth": null,
 "e_revision": null,
 "size": 0.8227,
@@ -4290,7 +4290,7 @@
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": -0.0342,
+"contrib": -0.0346,
 "pct": 24.7
 },
 {
@@ -4318,9 +4318,9 @@
 "pct": 28.4
 }
 ],
-"pe_ttm": 21.16,
-"pb": 3.0,
-"total_mv_yi": 211.4,
+"pe_ttm": 21.06,
+"pb": 2.98,
+"total_mv_yi": 210.3,
 "mv_bucket": 4,
 "feat_ranks": {
 "rev_1": 0.1736,
@@ -4344,8 +4344,8 @@
 "dist_ma20": 0.7588,
 "high52": 0.5867,
 "limit_up_5": 0.5283,
-"ep": 0.794,
-"bp": 0.3677,
+"ep": 0.7995,
+"bp": 0.3793,
 "roe": 0.8962,
 "e_growth": null,
 "e_revision": null,
@@ -4355,7 +4355,7 @@
 "ind_mom_60": 0.3225,
 "rel_ind_60": 0.81
 },
-"short": 29.4,
+"short": 29.3,
 "total": 68.9,
 "chains": [
 {
@@ -4367,7 +4367,7 @@
 {
 "symbol": "CL=F",
 "name": "WTI原油",
-"pct": -0.01843431240014748,
+"pct": -0.02568514194420557,
 "date": "2026-12-11",
 "suspect": false
 }
@@ -4375,15 +4375,15 @@
 "beta": 0.006,
 "corr": 0.039,
 "sample": "2616 个交易日（行业等权）",
-"pred_excess_pct": -0.005
+"pred_excess_pct": -0.008
 }
 ],
 "signals": {
-"overseas": -0.01,
-"overseas_pred_pct": -0.005,
+"overseas": -0.02,
+"overseas_pred_pct": -0.008,
 "news": 0.0,
 "news_points": 0.0,
-"overseas_points": -0.0
+"overseas_points": -0.1
 },
 "news": [],
 "rank": 27,
@@ -4471,9 +4471,9 @@
 "pct": 58.0
 }
 ],
-"pe_ttm": 43.13,
-"pb": 2.47,
-"total_mv_yi": 32.2,
+"pe_ttm": 43.57,
+"pb": 2.49,
+"total_mv_yi": 32.5,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.1405,
@@ -4497,9 +4497,9 @@
 "dist_ma20": 0.3808,
 "high52": 0.5555,
 "limit_up_5": 0.5283,
-"ep": 0.587,
-"bp": 0.4822,
-"roe": 0.593,
+"ep": 0.5888,
+"bp": 0.4851,
+"roe": 0.5926,
 "e_growth": null,
 "e_revision": null,
 "size": 0.8182,
@@ -4624,9 +4624,9 @@
 "pct": 57.4
 }
 ],
-"pe_ttm": 44.86,
-"pb": 1.44,
-"total_mv_yi": 27.2,
+"pe_ttm": 45.24,
+"pb": 1.45,
+"total_mv_yi": 27.4,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.056,
@@ -4650,9 +4650,9 @@
 "dist_ma20": 0.2453,
 "high52": 0.4923,
 "limit_up_5": 0.5283,
-"ep": 0.5767,
-"bp": 0.7673,
-"roe": 0.4557,
+"ep": 0.579,
+"bp": 0.7681,
+"roe": 0.4561,
 "e_growth": null,
 "e_revision": null,
 "size": 0.8834,
@@ -4777,9 +4777,9 @@
 "pct": 32.0
 }
 ],
-"pe_ttm": 38.08,
-"pb": 3.63,
-"total_mv_yi": 47.0,
+"pe_ttm": 38.67,
+"pb": 3.69,
+"total_mv_yi": 47.7,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.1894,
@@ -4804,8 +4804,8 @@
 "high52": 0.9492,
 "limit_up_5": 0.5283,
 "ep": 0.6194,
-"bp": 0.2765,
-"roe": 0.7751,
+"bp": 0.2768,
+"roe": 0.7754,
 "e_growth": null,
 "e_revision": null,
 "size": 0.6214,
@@ -4897,7 +4897,7 @@
 "2026-12-10",
 98.3,
 97.4,
-99.6
+99.5
 ]
 ],
 "sz300658": [
@@ -4945,9 +4945,9 @@
 ],
 [
 "2026-12-10",
-89.5,
+89.6,
 87.1,
-93.2
+93.3
 ]
 ],
 "sh600475": [
@@ -5047,7 +5047,7 @@
 "2026-12-10",
 73.9,
 77.4,
-68.7
+68.5
 ]
 ],
 "sh603125": [
@@ -5097,7 +5097,7 @@
 "2026-12-10",
 85.2,
 83.3,
-88.0
+87.9
 ]
 ],
 "sz002986": [
@@ -5145,9 +5145,9 @@
 ],
 [
 "2026-12-10",
-95.6,
+95.5,
 96.5,
-94.4
+94.1
 ]
 ],
 "sh603150": [
@@ -5197,7 +5197,7 @@
 "2026-12-10",
 95.1,
 93.9,
-97.0
+96.9
 ]
 ],
 "sz301329": [
@@ -5295,9 +5295,9 @@
 ],
 [
 "2026-12-10",
-93.1,
+93.2,
 90.8,
-96.6
+96.7
 ]
 ],
 "sh603257": [
@@ -5445,9 +5445,9 @@
 ],
 [
 "2026-12-10",
-75.2,
+74.9,
 76.7,
-72.9
+72.2
 ]
 ],
 "sh600684": [
@@ -5547,7 +5547,7 @@
 "2026-12-10",
 93.5,
 91.7,
-96.1
+96.2
 ]
 ],
 "sh600841": [
@@ -5597,7 +5597,7 @@
 "2026-12-10",
 74.3,
 67.8,
-84.0
+84.1
 ]
 ],
 "sz000045": [
@@ -5845,9 +5845,9 @@
 ],
 [
 "2026-12-10",
-88.8,
+88.9,
 85.4,
-94.0
+94.1
 ]
 ],
 "sz002803": [
@@ -5895,9 +5895,9 @@
 ],
 [
 "2026-12-10",
-87.2,
+87.3,
 97.0,
-72.6
+72.7
 ]
 ],
 "sz002683": [
@@ -5947,7 +5947,7 @@
 "2026-12-10",
 68.9,
 95.3,
-29.4
+29.3
 ]
 ],
 "sz001215": [
@@ -6047,7 +6047,7 @@
 "2026-12-10",
 89.4,
 90.8,
-87.3
+87.4
 ]
 ],
 "sz002918": [
@@ -6439,9 +6439,9 @@
 "pct": 46.3
 }
 ],
-"pe_ttm": 33.61,
-"pb": 1.95,
-"total_mv_yi": 73.5,
+"pe_ttm": 34.26,
+"pb": 1.99,
+"total_mv_yi": 75.0,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.642,
@@ -6465,12 +6465,12 @@
 "dist_ma20": 0.711,
 "high52": 0.8321,
 "limit_up_5": 0.5283,
-"ep": 0.6529,
-"bp": 0.6149,
+"ep": 0.6517,
+"bp": 0.6127,
 "roe": 0.5973,
 "e_growth": null,
 "e_revision": null,
-"size": 0.4538,
+"size": 0.4533,
 "ind_mom_20": 0.6934,
 "rel_ind_20": 0.3612,
 "ind_mom_60": 0.1533,
@@ -6606,9 +6606,9 @@
 "pct": 65.2
 }
 ],
-"pe_ttm": 21.03,
-"pb": 2.44,
-"total_mv_yi": 54.8,
+"pe_ttm": 21.48,
+"pb": 2.49,
+"total_mv_yi": 56.0,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.3469,
@@ -6632,9 +6632,9 @@
 "dist_ma20": 0.4227,
 "high52": 0.917,
 "limit_up_5": 0.5283,
-"ep": 0.7957,
-"bp": 0.4886,
-"roe": 0.839,
+"ep": 0.7923,
+"bp": 0.4851,
+"roe": 0.8387,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5663,
@@ -6690,7 +6690,7 @@
 "industry": "电子",
 "value": 95.8,
 "short_model": 90.2,
-"total_base": 95.2,
+"total_base": 95.1,
 "price": 8.56,
 "pct_today": 0.0154,
 "suspended": false,
@@ -6757,7 +6757,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0135,
-"pct": 77.2
+"pct": 77.1
 },
 {
 "factor": "vol_ratio_5",
@@ -6766,9 +6766,9 @@
 "pct": 90.7
 }
 ],
-"pe_ttm": 51.19,
-"pb": 1.42,
-"total_mv_yi": 43.1,
+"pe_ttm": 51.91,
+"pb": 1.44,
+"total_mv_yi": 43.7,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.4152,
@@ -6792,9 +6792,9 @@
 "dist_ma20": 0.54,
 "high52": 0.4422,
 "limit_up_5": 0.5283,
-"ep": 0.5465,
-"bp": 0.7716,
-"roe": 0.4325,
+"ep": 0.5479,
+"bp": 0.7709,
+"roe": 0.4327,
 "e_growth": null,
 "e_revision": null,
 "size": 0.6857,
@@ -6856,7 +6856,7 @@
 "name": "狄耐克",
 "industry": "计算机",
 "value": 84.6,
-"short_model": 98.7,
+"short_model": 98.8,
 "total_base": 94.2,
 "price": 9.14,
 "pct_today": 0.0212,
@@ -6924,7 +6924,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0121,
-"pct": 66.3
+"pct": 65.8
 },
 {
 "factor": "mom_250_20",
@@ -6933,9 +6933,9 @@
 "pct": 80.1
 }
 ],
-"pe_ttm": 86.9,
-"pb": 1.78,
-"total_mv_yi": 22.6,
+"pe_ttm": 88.65,
+"pb": 1.82,
+"total_mv_yi": 23.1,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.2783,
@@ -6960,17 +6960,17 @@
 "high52": 0.6541,
 "limit_up_5": 0.5283,
 "ep": 0.445,
-"bp": 0.6632,
-"roe": 0.3895,
+"bp": 0.6579,
+"roe": 0.3899,
 "e_growth": null,
 "e_revision": null,
-"size": 0.9298,
+"size": 0.9295,
 "ind_mom_20": 0.941,
 "rel_ind_20": 0.1633,
 "ind_mom_60": 0.9117,
 "rel_ind_60": 0.0782
 },
-"short": 98.7,
+"short": 98.8,
 "total": 91.7,
 "chains": [
 {
@@ -7093,9 +7093,9 @@
 "pct": 60.5
 }
 ],
-"pe_ttm": 25.7,
-"pb": 2.4,
-"total_mv_yi": 56.0,
+"pe_ttm": 25.95,
+"pb": 2.42,
+"total_mv_yi": 56.5,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.5084,
@@ -7119,9 +7119,9 @@
 "dist_ma20": 0.5255,
 "high52": 0.5443,
 "limit_up_5": 0.5283,
-"ep": 0.7319,
-"bp": 0.4992,
-"roe": 0.7642,
+"ep": 0.7335,
+"bp": 0.5028,
+"roe": 0.7645,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5633,
@@ -7253,9 +7253,9 @@
 "pct": 68.5
 }
 ],
-"pe_ttm": 33.08,
-"pb": 3.3,
-"total_mv_yi": 53.7,
+"pe_ttm": 33.71,
+"pb": 3.36,
+"total_mv_yi": 54.7,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.1324,
@@ -7267,7 +7267,7 @@
 "ivol_20": 0.9577,
 "maxret_20": 0.496,
 "amihud_20": 0.7956,
-"turn_20": 0.6738,
+"turn_20": 0.6736,
 "turn_5": 0.6846,
 "abn_turn": 0.7129,
 "vol_ratio_5": 0.206,
@@ -7280,8 +7280,8 @@
 "high52": 0.6671,
 "limit_up_5": 0.5283,
 "ep": 0.655,
-"bp": 0.3227,
-"roe": 0.7903,
+"bp": 0.321,
+"roe": 0.7898,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5819,
@@ -7410,12 +7410,12 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0122,
-"pct": 72.9
+"pct": 72.4
 }
 ],
-"pe_ttm": 90.5,
-"pb": 1.57,
-"total_mv_yi": 22.4,
+"pe_ttm": 92.74,
+"pb": 1.61,
+"total_mv_yi": 23.0,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.8709,
@@ -7427,7 +7427,7 @@
 "ivol_20": 0.7729,
 "maxret_20": 0.22,
 "amihud_20": 0.9035,
-"turn_20": 0.338,
+"turn_20": 0.3377,
 "turn_5": 0.1778,
 "abn_turn": 0.7036,
 "vol_ratio_5": 0.074,
@@ -7439,12 +7439,12 @@
 "dist_ma20": 0.3723,
 "high52": 0.7224,
 "limit_up_5": 0.5283,
-"ep": 0.4405,
-"bp": 0.7291,
-"roe": 0.3748,
+"ep": 0.4393,
+"bp": 0.7239,
+"roe": 0.3753,
 "e_growth": null,
 "e_revision": null,
-"size": 0.9302,
+"size": 0.93,
 "ind_mom_20": 0.6934,
 "rel_ind_20": 0.4634,
 "ind_mom_60": 0.1533,
@@ -7580,9 +7580,9 @@
 "pct": 58.0
 }
 ],
-"pe_ttm": 18.21,
-"pb": 1.29,
-"total_mv_yi": 32.7,
+"pe_ttm": 18.25,
+"pb": 1.3,
+"total_mv_yi": 32.8,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.5164,
@@ -7594,7 +7594,7 @@
 "ivol_20": 0.9484,
 "maxret_20": 0.7583,
 "amihud_20": 0.8011,
-"turn_20": 0.6989,
+"turn_20": 0.6991,
 "turn_5": 0.58,
 "abn_turn": 0.9577,
 "vol_ratio_5": 0.3261,
@@ -7606,9 +7606,9 @@
 "dist_ma20": 0.1996,
 "high52": 0.5134,
 "limit_up_5": 0.5283,
-"ep": 0.8368,
-"bp": 0.8129,
-"roe": 0.6656,
+"ep": 0.839,
+"bp": 0.8143,
+"roe": 0.6675,
 "e_growth": null,
 "e_revision": null,
 "size": 0.8111,
@@ -7725,7 +7725,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0146,
-"pct": 87.5
+"pct": 87.7
 },
 {
 "factor": "turn_5",
@@ -7740,9 +7740,9 @@
 "pct": 48.2
 }
 ],
-"pe_ttm": 44.66,
-"pb": 1.08,
-"total_mv_yi": 60.9,
+"pe_ttm": 45.17,
+"pb": 1.09,
+"total_mv_yi": 61.6,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.529,
@@ -7755,7 +7755,7 @@
 "maxret_20": 0.5393,
 "amihud_20": 0.5412,
 "turn_20": 0.6878,
-"turn_5": 0.6699,
+"turn_5": 0.6701,
 "abn_turn": 0.8884,
 "vol_ratio_5": 0.4881,
 "pv_corr_20": 0.7909,
@@ -7766,9 +7766,9 @@
 "dist_ma20": 0.3647,
 "high52": 0.6952,
 "limit_up_5": 0.5283,
-"ep": 0.5785,
-"bp": 0.8752,
-"roe": 0.4119,
+"ep": 0.5798,
+"bp": 0.8765,
+"roe": 0.4114,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5257,
@@ -7830,7 +7830,7 @@
 "name": "捷安高科",
 "industry": "计算机",
 "value": 85.4,
-"short_model": 75.7,
+"short_model": 75.8,
 "total_base": 83.1,
 "price": 12.24,
 "pct_today": 0.0058,
@@ -7907,9 +7907,9 @@
 "pct": 93.2
 }
 ],
-"pe_ttm": 66.87,
-"pb": 3.11,
-"total_mv_yi": 24.8,
+"pe_ttm": 67.65,
+"pb": 3.15,
+"total_mv_yi": 25.1,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.6917,
@@ -7922,7 +7922,7 @@
 "maxret_20": 0.1149,
 "amihud_20": 0.7306,
 "turn_20": 0.141,
-"turn_5": 0.2563,
+"turn_5": 0.2566,
 "abn_turn": 0.2552,
 "vol_ratio_5": 0.8955,
 "pv_corr_20": 0.47,
@@ -7933,9 +7933,9 @@
 "dist_ma20": 0.9324,
 "high52": 0.1584,
 "limit_up_5": 0.5283,
-"ep": 0.4909,
-"bp": 0.3509,
-"roe": 0.5337,
+"ep": 0.4914,
+"bp": 0.3524,
+"roe": 0.5342,
 "e_growth": null,
 "e_revision": null,
 "size": 0.9064,
@@ -7944,7 +7944,7 @@
 "ind_mom_60": 0.9117,
 "rel_ind_60": 0.4493
 },
-"short": 75.7,
+"short": 75.8,
 "total": 80.6,
 "chains": [
 {
@@ -8067,9 +8067,9 @@
 "pct": 94.3
 }
 ],
-"pe_ttm": 49.17,
-"pb": 2.7,
-"total_mv_yi": 40.9,
+"pe_ttm": 50.01,
+"pb": 2.75,
+"total_mv_yi": 41.6,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.9425,
@@ -8093,9 +8093,9 @@
 "dist_ma20": 0.2618,
 "high52": 0.8224,
 "limit_up_5": 0.5283,
-"ep": 0.5576,
-"bp": 0.4293,
-"roe": 0.5793,
+"ep": 0.5569,
+"bp": 0.4289,
+"roe": 0.58,
 "e_growth": null,
 "e_revision": null,
 "size": 0.7006,
@@ -8150,7 +8150,7 @@
 "name": "完美世界",
 "industry": "传媒",
 "value": 83.8,
-"short_model": 71.7,
+"short_model": 71.6,
 "total_base": 79.2,
 "price": 9.19,
 "pct_today": 0.0188,
@@ -8227,9 +8227,9 @@
 "pct": 64.2
 }
 ],
-"pe_ttm": 39.62,
-"pb": 2.53,
-"total_mv_yi": 179.2,
+"pe_ttm": 40.65,
+"pb": 2.6,
+"total_mv_yi": 183.9,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.3358,
@@ -8253,9 +8253,9 @@
 "dist_ma20": 0.7204,
 "high52": 0.8468,
 "limit_up_5": 0.5283,
-"ep": 0.611,
-"bp": 0.4656,
-"roe": 0.6271,
+"ep": 0.6087,
+"bp": 0.4585,
+"roe": 0.6276,
 "e_growth": null,
 "e_revision": null,
 "size": 0.2121,
@@ -8264,8 +8264,8 @@
 "ind_mom_60": 0.8336,
 "rel_ind_60": 0.2909
 },
-"short": 71.7,
-"total": 77.8,
+"short": 71.6,
+"total": 77.7,
 "chains": [
 {
 "id": "industry",
@@ -8310,8 +8310,8 @@
 "name": "中润光学",
 "industry": "电子",
 "value": 60.8,
-"short_model": 82.4,
-"total_base": 73.0,
+"short_model": 81.2,
+"total_base": 72.1,
 "price": 30.67,
 "pct_today": 0.0275,
 "suspended": false,
@@ -8365,7 +8365,7 @@
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": -0.0549,
+"contrib": -0.0554,
 "pct": 22.2
 },
 {
@@ -8377,19 +8377,19 @@
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0176,
+"contrib": 0.0174,
 "pct": 69.3
 },
 {
-"factor": "rev_5",
-"name": "5日回调",
-"contrib": 0.0129,
-"pct": 86.7
+"factor": "bp",
+"name": "账面市值比 B/P",
+"contrib": -0.0147,
+"pct": 24.5
 }
 ],
-"pe_ttm": 42.32,
-"pb": 3.89,
-"total_mv_yi": 36.5,
+"pe_ttm": 43.55,
+"pb": 4.0,
+"total_mv_yi": 37.5,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.1849,
@@ -8413,9 +8413,9 @@
 "dist_ma20": 0.2831,
 "high52": 0.9645,
 "limit_up_5": 0.5283,
-"ep": 0.5919,
-"bp": 0.2501,
-"roe": 0.759,
+"ep": 0.589,
+"bp": 0.2445,
+"roe": 0.7588,
 "e_growth": null,
 "e_revision": null,
 "size": 0.7387,
@@ -8424,8 +8424,8 @@
 "ind_mom_60": 0.1533,
 "rel_ind_60": 0.1923
 },
-"short": 82.4,
-"total": 71.6,
+"short": 81.2,
+"total": 71.0,
 "chains": [
 {
 "id": "industry",
@@ -8477,7 +8477,7 @@
 "name": "维峰电子",
 "industry": "电子",
 "value": 66.2,
-"short_model": 73.9,
+"short_model": 73.8,
 "total_base": 71.2,
 "price": 39.59,
 "pct_today": 0.0764,
@@ -8554,9 +8554,9 @@
 "pct": 49.0
 }
 ],
-"pe_ttm": 51.67,
-"pb": 2.94,
-"total_mv_yi": 59.4,
+"pe_ttm": 53.24,
+"pb": 3.02,
+"total_mv_yi": 61.2,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.0199,
@@ -8580,19 +8580,19 @@
 "dist_ma20": 0.1083,
 "high52": 0.711,
 "limit_up_5": 0.5283,
-"ep": 0.5432,
-"bp": 0.3791,
-"roe": 0.5904,
+"ep": 0.5415,
+"bp": 0.3743,
+"roe": 0.5893,
 "e_growth": null,
 "e_revision": null,
-"size": 0.5195,
+"size": 0.5193,
 "ind_mom_20": 0.6934,
 "rel_ind_20": 0.4488,
 "ind_mom_60": 0.1533,
 "rel_ind_60": 0.4699
 },
-"short": 73.9,
-"total": 70.1,
+"short": 73.8,
+"total": 70.0,
 "chains": [
 {
 "id": "industry",
@@ -8705,7 +8705,7 @@
 {
 "factor": "rev_1",
 "name": "昨日回调",
-"contrib": -0.0416,
+"contrib": -0.0411,
 "pct": 3.2
 },
 {
@@ -8721,9 +8721,9 @@
 "pct": 29.2
 }
 ],
-"pe_ttm": 43.37,
-"pb": 2.93,
-"total_mv_yi": 30.3,
+"pe_ttm": 44.12,
+"pb": 2.98,
+"total_mv_yi": 30.8,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.0319,
@@ -8748,8 +8748,8 @@
 "high52": 0.7077,
 "limit_up_5": 0.5283,
 "ep": 0.5857,
-"bp": 0.381,
-"roe": 0.647,
+"bp": 0.3793,
+"roe": 0.6472,
 "e_growth": null,
 "e_revision": null,
 "size": 0.8276,
@@ -8892,9 +8892,9 @@
 ],
 [
 "2026-12-10",
-70.1,
+70.0,
 66.2,
-73.9
+73.8
 ]
 ],
 "sz000045": [
@@ -9054,7 +9054,7 @@
 "2026-12-10",
 91.7,
 84.6,
-98.7
+98.8
 ]
 ],
 "sz300711": [
@@ -9116,9 +9116,9 @@
 ],
 [
 "2026-12-10",
-71.6,
+71.0,
 60.8,
-82.4
+81.2
 ]
 ],
 "sz300303": [
@@ -9182,7 +9182,7 @@
 "2026-12-10",
 80.6,
 85.4,
-75.7
+75.8
 ]
 ],
 "sz300226": [
@@ -9276,9 +9276,9 @@
 ],
 [
 "2026-12-10",
-77.8,
+77.7,
 83.8,
-71.7
+71.6
 ]
 ]
 },
@@ -9684,329 +9684,10 @@
 },
 "news": [
 {
-"title": "【常州市召开重点拟上市企业座谈会】据常州发布消息，12月10日，常州市召开第二期重点拟上市企业座谈会，会议指出，资本市场",
-"time": "2026-12-11 12:33:27",
+"title": "韩国央行行长：预计明年韩国经济将强劲增长。",
+"time": "2026-12-11 14:34:30",
 "source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzq6035081.d.html",
-"sentiment": 0.0,
-"events": [
-"政策"
-],
-"picks": []
-},
-{
-"title": "澳大利亚防务公司 Electro Optic Systems（EOS）表示，认为乌克兰有条件合同不太可能继续推进。",
-"time": "2026-12-11 12:31:58",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3448714.d.html",
-"sentiment": 0.0,
-"events": [
-"订单合作"
-],
-"picks": []
-},
-{
-"title": "洲际交易所棉花期货下跌近3%，至每磅88.6美分。",
-"time": "2026-12-11 12:29:40",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzt5048088.d.html",
-"sentiment": -0.707,
-"events": [
-"大宗商品"
-],
-"picks": []
-},
-{
-"title": "珠海港控股集团增资至约64.3亿",
-"time": "2026-12-11 12:29:36",
-"source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612113953336032.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "【光智科技：区熔锗已实现出货 可作为基材用于卫星三结砷化镓太阳能电池制备】光智科技在互动平台表示，公司区熔锗经过加工后可",
-"time": "2026-12-11 12:29:11",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3447401.d.html",
-"sentiment": 0.0,
-"events": [
-"业绩"
-],
-"picks": []
-},
-{
-"title": "【斯凯奇因生产不合格产品被罚没4.5万】天眼查经营风险信息显示，近日，斯凯奇（太仓）商贸物流有限公司因生产、销售不符合保",
-"time": "2026-12-11 12:28:37",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzq6032779.d.html",
-"sentiment": -0.707,
-"events": [
-"海外宏观"
-],
-"picks": []
-},
-{
-"title": "【俄罗斯乌斯季卢加港遭无人机袭击后发生火灾】据俄罗斯列宁格勒州州长亚历山大·德罗兹坚科在社交媒体上发文称，在遭遇无人机袭",
-"time": "2026-12-11 12:27:27",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzq6032310.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "东风汽车在阿克苏成立新销售服务公司，注册资本1000万",
-"time": "2026-12-11 12:27:12",
-"source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612113953336191.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "人民日报：国产算力 撑起中国AI下一程",
-"time": "2026-12-11 12:26:48",
-"source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612113953335270.html",
-"sentiment": -0.5,
-"events": [],
-"picks": []
-},
-{
-"title": "当地时间12月10日晚，美国国务卿马尔科·鲁比奥在华盛顿特区举行的第八届福克斯新闻流媒体平台“爱国者奖”颁奖典礼上发表讲",
-"time": "2026-12-11 12:26:32",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6402068.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "【人民日报：国产算力，撑起中国AI下一程】人民日报发表评论文章《国产算力，撑起中国AI下一程》。文章指出，近日，Mini",
-"time": "2026-12-11 12:23:40",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3443692.d.html",
-"sentiment": -0.5,
-"events": [],
-"picks": []
-},
-{
-"title": "建发股份在合肥成立房地产开发公司",
-"time": "2026-12-11 12:23:22",
-"source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612113953334481.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "乐天证券将于当地时间下午4点召开新闻发布会，回应客户数据泄露事件。",
-"time": "2026-12-11 12:23:09",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3443073.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "【北京市设全国首个脑机接口职称评审专业】近日，北京市人力资源和社会保障局、北京市药品监督管理局联合印发《关于增设脑机接口",
-"time": "2026-12-11 12:22:15",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3442153.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "MiniMax 内部模型开放小范围内测 探索如何负责任地开放前沿能力",
-"time": "2026-12-11 12:22:11",
-"source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612113953334516.html",
-"sentiment": 0.5,
-"events": [],
-"picks": []
-},
-{
-"title": "【首批纳入8家车企 涵盖L2至L4级车辆 北京市率先试点智能网联新能源专属车险】记者获悉，北京地区智能网联新能源汽车专属",
-"time": "2026-12-11 12:21:05",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3441073.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "西部材料：向特定对象发行股票申请获深交所受理",
-"time": "2026-12-11 12:18:24",
-"source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612113953333025.html",
-"sentiment": 0.0,
-"events": [
-"政策"
-],
-"picks": []
-},
-{
-"title": "【开拓药业－Ｂ：附属公司获江苏省药监局颁发药品生产许可证】开拓药业－Ｂ公告，公司间接全资附属公司苏州开禧医药有限公司就核",
-"time": "2026-12-11 12:18:11",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6394309.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "日立与SAKANA AI 在网络安全领域结成战略联盟，目标是网络安全相关业务销售额达到5000亿日元。",
-"time": "2026-12-11 12:17:33",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6393916.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "日立与 SAKANA AI 在网络安全领域结成战略联盟。",
-"time": "2026-12-11 12:16:52",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6393472.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "州长称，无人机袭击导致俄罗斯乌斯季卢加港区域发生火灾。",
-"time": "2026-12-11 12:16:25",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6393053.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "【香港与约旦、马尔代夫及卢旺达的税务协定生效】12月11日，据香港特区政府新闻公报，香港与马尔代夫、约旦及卢旺达分别于去",
-"time": "2026-12-11 12:15:38",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzt5036695.d.html",
-"sentiment": 0.5,
-"events": [
-"订单合作"
-],
-"picks": []
-},
-{
-"title": "【GTA6获TGA年度游戏】在今日（12月11日）举行的TGA 2026颁奖典礼上，《GTA VI》获得年度游戏大奖。国",
-"time": "2026-12-11 12:14:14",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzt5035569.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "【中国15岁滑雪小将首秀夺冠】11日，在河北张家口崇礼云顶滑雪公园举行的2026-2027赛季国际雪联单板滑雪U型场地技",
-"time": "2026-12-11 12:13:19",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3435066.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "香港交易所公告，香港交易所董事会会议将于 2027 年 2 月 25 日（星期四）举行，借以（其中包括）批准刊发香港交易",
-"time": "2026-12-11 12:13:00",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3434771.d.html",
-"sentiment": 0.0,
-"events": [
-"业绩"
-],
-"picks": []
-},
-{
-"title": "30年期日本国债收益率下跌5个基点至3.840%",
-"time": "2026-12-11 12:12:15",
-"source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612113953331114.html",
-"sentiment": -0.866,
-"events": [],
-"picks": []
-},
-{
-"title": "30年期日本国债收益率下跌5.0个基点，至3.840%。20年期日本国债收益率下跌5.5个基点，至3.495%。",
-"time": "2026-12-11 12:11:32",
-"source": "新浪7x24",
-"url": "",
-"sentiment": -1.0,
-"events": [],
-"picks": []
-},
-{
-"title": "港股午评：恒生指数跌1.04% 恒生科技指数跌0.27%",
-"time": "2026-12-11 12:10:10",
-"source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612113953330473.html",
-"sentiment": -0.5,
-"events": [
-"大宗商品"
-],
-"picks": []
-},
-{
-"title": "12月11日港股午盘：恒指跌1.04% 极兔速递-W领跌成分股",
-"time": "2026-12-11 12:10:10",
-"source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612113953330335.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "摩根士丹利基金管理中国公司董事长及总经理变更",
-"time": "2026-12-11 12:10:00",
-"source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612113953330647.html",
-"sentiment": 0.0,
-"events": [
-"监管处罚"
-],
-"picks": []
-},
-{
-"title": "开拓药业：子公司获得江苏省药品监督管理局颁发的 KX-826 药品生产许可证。",
-"time": "2026-12-11 12:09:32",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzt5032012.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "【广发证券郭磊：出口仍有基础，财政蓄力内需，明年经济韧性有支撑】聚焦明年经济韧性，广发证券首席经济学家、董事总经理郭磊指",
-"time": "2026-12-11 12:08:56",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzt5031561.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "英镑 兑美元跌至1.2901美元，创一年多新低。",
-"time": "2026-12-11 12:07:20",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6385895.d.html",
-"sentiment": 0.0,
-"events": [
-"海外宏观"
-],
-"picks": []
-},
-{
-"title": "澳洲国民银行外汇策略主管Ray Attrill表示，日本央行干预可能达到的成效会远低于7月底那一次；如果没有美国的支持，",
-"time": "2026-12-11 12:07:09",
-"source": "新浪7x24",
-"url": "",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6356572.d.html",
 "sentiment": 0.707,
 "events": [
 "政策"
@@ -10014,54 +9695,136 @@
 "picks": []
 },
 {
-"title": "【机构看好“国模”与“国芯”走向相互促进，创业板算力ETF华夏（158041）获净申购2141万元】12月11日，算力板",
-"time": "2026-12-11 12:06:29",
+"title": "美国10年期国债收益率跌至两周低点，报4.8712%。",
+"time": "2026-12-11 14:33:46",
 "source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6385120.d.html",
-"sentiment": 1.0,
-"events": [
-"业绩",
-"政策"
-],
-"picks": []
-},
-{
-"title": "【国泰海通证券：新一代通信网提速 看好算网与天地一体】国泰海通证券发布研报称，工信部召开新一代通信网建设推进会，全面部署",
-"time": "2026-12-11 12:06:20",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6384934.d.html",
-"sentiment": 1.0,
-"events": [
-"政策"
-],
-"picks": []
-},
-{
-"title": "【西部材料向特定对象发行股票申请获深交所受理】西部材料公告，公司于近日收到深交所出具的《关于受理西部金属材料股份有限公司",
-"time": "2026-12-11 12:05:54",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzq6014008.d.html",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvir4995983.d.html",
 "sentiment": 0.0,
-"events": [
-"政策"
-],
-"picks": []
-},
-{
-"title": "【轩竹生物－Ｂ：吡洛西利一线治疗乳腺癌III期研究mPFS达31.31个月】轩竹生物－Ｂ公告，公司于美国当地时间2026",
-"time": "2026-12-11 12:04:53",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6383582.d.html",
-"sentiment": -0.707,
 "events": [],
 "picks": []
 },
 {
-"title": "花旗：随着未来加息预期增强，日本国债的抛售压力可能在2027年初加大。不过，鉴于日本央行的终端利率预计在2%左右，10年",
-"time": "2026-12-11 12:04:50",
+"title": "Tradeweb数据显示，美国30年期国债收益率跌至5.2559%，为两周低点。",
+"time": "2026-12-11 14:33:43",
 "source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzq6012933.d.html",
-"sentiment": -0.408,
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvin5981021.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "澳大利亚股市周五遭遇3月初中东战争爆发以来最大单日跌幅，经济前景疲弱以及一系列网络安全事件打击了投资者信心。",
+"time": "2026-12-11 14:33:22",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvin5980797.d.html",
+"sentiment": 1.0,
+"events": [],
+"picks": []
+},
+{
+"title": "【驻斯里兰卡使馆提醒来斯中国公民避免参加违规旅行团组】近期，斯里兰卡发生违规旅行团组遭“强制购物”“甩客”等案件，引发涉",
+"time": "2026-12-11 14:32:44",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3399436.d.html",
+"sentiment": -0.707,
+"events": [
+"订单合作"
+],
+"picks": []
+},
+{
+"title": "【日本将召开修订安保三文件专家会议】据日本共同社今天（12月11日）报道，日本政府将于当地时间当天18时起在首相官邸召开",
+"time": "2026-12-11 14:32:41",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3399384.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "摩根大通将Birkenstock的目标价从58美元下调至35美元",
+"time": "2026-12-11 14:32:22",
+"source": "东方财富快讯",
+"url": "https://finance.eastmoney.com/a/202612113953391732.html",
+"sentiment": -0.707,
+"events": [
+"海外宏观"
+],
+"picks": []
+},
+{
+"title": "日韩股市集体收跌",
+"time": "2026-12-11 14:32:00",
+"source": "东方财富快讯",
+"url": "https://finance.eastmoney.com/a/202612113953391489.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "集运指数欧线期货连续主力合约日内涨4%，现报3597.50点。",
+"time": "2026-12-11 14:31:42",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvir4994561.d.html",
+"sentiment": 0.0,
+"events": [
+"大宗商品"
+],
+"picks": []
+},
+{
+"title": "【半导体板块局部走高，艾为电子20cm涨停】半导体板块局部走高，艾为电子20cm涨停，领先股份此前封板，恒运昌、艾森股份",
+"time": "2026-12-11 14:31:37",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6354200.d.html",
+"sentiment": 1.0,
+"events": [],
+"picks": []
+},
+{
+"title": "【中指研究院：2027年全国房地产市场预计延续筑底分化态势】12月11日，中指研究院发布《2026中国房地产市场总结&2",
+"time": "2026-12-11 14:31:03",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3397964.d.html",
+"sentiment": -1.0,
+"events": [
+"政策"
+],
+"picks": []
+},
+{
+"title": "【中消协向社会公开征集2027年消费维权年主题】消费是经济增长的主引擎。强化消费者权益保护是释放消费潜力、提升消费品质的",
+"time": "2026-12-11 14:30:21",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3397621.d.html",
+"sentiment": 0.707,
+"events": [],
+"picks": []
+},
+{
+"title": "【华电国际在安徽成立能源公司 注册资本38亿】天眼查App显示，近日，华电（安徽）能源有限公司成立，法定代表人为何辉，注",
+"time": "2026-12-11 14:29:42",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3397340.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "SK集团会长崔泰源表示，未来存储芯片需求必将保持强劲。",
+"time": "2026-12-11 14:29:38",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvin5978616.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "高盛经济学家：日本央行预计将在12月17日至18日举行的货币政策会议上加息25个基点",
+"time": "2026-12-11 14:29:34",
+"source": "东方财富快讯",
+"url": "https://finance.eastmoney.com/a/202612113953391388.html",
+"sentiment": -0.816,
 "events": [
 "政策",
 "海外宏观"
@@ -10069,69 +9832,46 @@
 "picks": []
 },
 {
-"title": "【重庆市经济信息委召开调味品产业链重点企业座谈会】据重庆市经济信息委消息，12月10日，重庆市经济信息委组织召开全市调味",
-"time": "2026-12-11 12:04:29",
+"title": "OpenAI表示，已解决Codex和ChatGPT的错误率升高问题。",
+"time": "2026-12-11 14:29:30",
 "source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzq6012558.d.html",
-"sentiment": 0.707,
-"events": [
-"订单合作",
-"政策"
-],
-"picks": []
-},
-{
-"title": "【网易《燕云十六声》获TGA 2026“最佳移动游戏”】12月11日，TGA 2026颁奖典礼（The Game Awa",
-"time": "2026-12-11 12:04:06",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzt5027076.d.html",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3397245.d.html",
 "sentiment": 0.0,
 "events": [],
 "picks": []
 },
 {
-"title": "【众泰汽车：截至目前公司与百度没有合作】众泰汽车在互动平台表示，截至目前，公司与百度没有合作。",
-"time": "2026-12-11 12:04:00",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3426890.d.html",
-"sentiment": -1.0,
-"events": [
-"订单合作"
-],
-"picks": []
-},
-{
-"title": "【中国政府中东问题特使翟隽出席卡塔尔国庆招待会】据外交部网站消息，2026年12月10日，中国政府中东问题特使翟隽应邀出",
-"time": "2026-12-11 12:02:11",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3425109.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "12月11日午间新闻精选",
-"time": "2026-12-11 12:01:43",
+"title": "12月11日全国农产品批发市场猪肉平均价格为15.02元/公斤 比昨天下降1.1%",
+"time": "2026-12-11 14:28:36",
 "source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612113953327927.html",
+"url": "https://finance.eastmoney.com/a/202612113953391275.html",
+"sentiment": -1.0,
+"events": [],
+"picks": []
+},
+{
+"title": "孟买证券交易所律师表示，香料航空存在一系列不合规行为。",
+"time": "2026-12-11 14:28:12",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6352458.d.html",
 "sentiment": 0.0,
 "events": [],
 "picks": []
 },
 {
-"title": "【12月11日沪深两市涨停分析】创业板指半日跌2.14%，大消费板块逆势走强。西安饮食5连板，一图看懂>>",
-"time": "2026-12-11 12:01:29",
+"title": "【12月11日：“农产品批发价格200指数”比昨天上升0.18个点】据农业农村部监测，12月11日“农产品批发价格200",
+"time": "2026-12-11 14:28:04",
 "source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3424410.d.html",
-"sentiment": 1.0,
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3396546.d.html",
+"sentiment": -1.0,
 "events": [],
 "picks": []
 },
 {
-"title": "【港股午评：恒生指数跌1.04%，恒生科技指数跌0.27%】长飞光纤光缆跌4.18%，老铺黄金跌4.24%，胜宏科技跌4",
-"time": "2026-12-11 12:01:02",
+"title": "【国债期货拉升 30年期主力合约涨0.4%】国债期货拉升，30年期主力合约盘中涨0.40%，现报119.720元。10年",
+"time": "2026-12-11 14:27:38",
 "source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzq6008964.d.html",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3396392.d.html",
 "sentiment": 0.0,
 "events": [
 "大宗商品"
@@ -10139,30 +9879,10 @@
 "picks": []
 },
 {
-"title": "市场消息：Eolian LP公司在得克萨斯州拟投资120亿美元兴建的制造项目，由于该州对向电网申请电力的数据中心进行审计",
-"time": "2026-12-11 12:00:54",
+"title": "【极端天气冲击全球收成，大米价格攀升至近两年高位】受极端天气与生产成本高企影响，全球主要产米国收成受损，大米价格攀升至近",
+"time": "2026-12-11 14:26:10",
 "source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzq6008831.d.html",
-"sentiment": -0.5,
-"events": [
-"海外宏观"
-],
-"picks": []
-},
-{
-"title": "马来西亚10月份工厂产出同比增长6.2%，调查预估为增长5.9%。",
-"time": "2026-12-11 12:00:22",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6379228.d.html",
-"sentiment": 0.408,
-"events": [],
-"picks": []
-},
-{
-"title": "WTI原油失守80美元/桶，日内跌2.33%。",
-"time": "2026-12-11 11:59:54",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6378886.d.html",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3395170.d.html",
 "sentiment": 0.0,
 "events": [
 "海外宏观",
@@ -10171,88 +9891,77 @@
 "picks": []
 },
 {
-"title": "【韩美同意尽快重启核潜艇等领域磋商】据韩联社11日报道，韩国国家安保室室长魏圣洛10日说，韩国和美国已商定尽快重启有关核",
-"time": "2026-12-11 11:59:30",
+"title": "孟买证券交易所法律顾问表示，投资者必须了解香料航空的状况。",
+"time": "2026-12-11 14:25:46",
 "source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzq6007901.d.html",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvir4991183.d.html",
 "sentiment": 0.0,
 "events": [],
 "picks": []
 },
 {
-"title": "【MiniMax内部模型MIM开启小范围内测，面向受信任的机构、企业和研究人员】12月11日，MiniMax宣布内部模型",
-"time": "2026-12-11 11:58:49",
+"title": "日经股指延续跌势，下跌3.7%。",
+"time": "2026-12-11 14:25:29",
 "source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3422356.d.html",
-"sentiment": 0.0,
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvir4990974.d.html",
+"sentiment": -0.707,
 "events": [],
 "picks": []
 },
 {
-"title": "【明治乳品拟关闭京东、天猫店，京东多款产品已“无货”】12月11日，近日，明治乳品天猫旗舰店发布公告称，由于业务策略调整",
-"time": "2026-12-11 11:58:20",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3422017.d.html",
-"sentiment": -0.5,
-"events": [
-"订单合作"
-],
-"picks": []
-},
-{
-"title": "【MiniMax 内部模型（MIM）开启小范围内测】12月11日消息，MiniMax宣布，从今天起，MiniMax 内部",
-"time": "2026-12-11 11:56:57",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3421079.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "【京津冀产融协同服务联盟启动，为企业陪跑赋能】12月10日，一场解锁京津冀顶级产融资源的“重磅盛会”开启。从大模型到人形",
-"time": "2026-12-11 11:56:14",
-"source": "新浪7x24",
-"url": "",
-"sentiment": 0.707,
-"events": [
-"订单合作"
-],
-"picks": []
-},
-{
-"title": "国内多家品牌金饰克价下跌",
-"time": "2026-12-11 11:56:12",
+"title": "中证1000ETF广发异常放量 创天量换手记录",
+"time": "2026-12-11 14:25:22",
 "source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612113953327163.html",
-"sentiment": -0.866,
-"events": [
-"大宗商品"
-],
+"url": "https://finance.eastmoney.com/a/202612113953389184.html",
+"sentiment": 1.0,
+"events": [],
 "picks": []
 },
 {
-"title": "【拼多多人事调整：财务副总裁刘珺因个人原因辞职，李炯接任】据悉，拼多多控股于12月9日向美国证券交易委员会提交了一份公告",
-"time": "2026-12-11 11:54:47",
+"title": "南向资金净买入额达70亿港元。",
+"time": "2026-12-11 14:24:23",
 "source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzt5019554.d.html",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3393835.d.html",
 "sentiment": 0.707,
 "events": [],
 "picks": []
 },
 {
-"title": "【Anthropic最新预测：2028年底AI将超越顶尖人类专家】“人类正处于奇点的山麓。”谷歌母公司Alphabet首",
-"time": "2026-12-11 11:54:11",
+"title": "【国际电信联盟通过通信海缆新决议】国际电信联盟（ITU）近日召开2026年全权代表大会，我国联合巴西等国提交的新决议《通",
+"time": "2026-12-11 14:23:46",
 "source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzt5019085.d.html",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvin5974701.d.html",
 "sentiment": 0.5,
+"events": [
+"订单合作"
+],
+"picks": []
+},
+{
+"title": "亨通光电在江苏成立光芯互联科技公司 注册资本2亿",
+"time": "2026-12-11 14:23:16",
+"source": "东方财富快讯",
+"url": "https://finance.eastmoney.com/a/202612113953389714.html",
+"sentiment": 0.0,
 "events": [],
 "picks": []
 },
 {
-"title": "摩根大通将IBM目标价从269美元上调至293美元",
-"time": "2026-12-11 11:53:44",
+"title": "杰富瑞将Cloudflare的评级从持有上调至买入",
+"time": "2026-12-11 14:22:43",
 "source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612113953326428.html",
+"url": "https://finance.eastmoney.com/a/202612113953389885.html",
+"sentiment": 1.0,
+"events": [
+"海外宏观"
+],
+"picks": []
+},
+{
+"title": "杰富瑞将IBM的目标价从280美元上调至330美元。",
+"time": "2026-12-11 14:22:22",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvir4988450.d.html",
 "sentiment": 0.707,
 "events": [
 "海外宏观"
@@ -10260,24 +9969,309 @@
 "picks": []
 },
 {
-"title": "【国投智能：美亚鉴真相关能力可用于深度伪造内容识别】国投智能12月11日在互动平台表示，公司美亚鉴真相关能力可用于深度伪",
-"time": "2026-12-11 11:52:30",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6373140.d.html",
+"title": "OpenAI首次在中国开了一家子公司",
+"time": "2026-12-11 14:22:15",
+"source": "东方财富快讯",
+"url": "https://finance.eastmoney.com/a/202612113953387032.html",
 "sentiment": 0.5,
 "events": [],
 "picks": []
 },
 {
-"title": "【华电科工：前三季度新签销售合同103.13亿元】华电科工在2026年第三季度业绩说明会上表示，2026年前三季度，公司",
-"time": "2026-12-11 11:52:08",
+"title": "20年期日本国债收益率下降9.5个基点，至3.455%。",
+"time": "2026-12-11 14:21:58",
 "source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3416990.d.html",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvin5973229.d.html",
+"sentiment": -0.707,
+"events": [],
+"picks": []
+},
+{
+"title": "杰富瑞将Cloudflare的评级从持有上调至买入，并将目标价从315美元上调至500美元。",
+"time": "2026-12-11 14:21:44",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6347522.d.html",
+"sentiment": 1.0,
+"events": [
+"海外宏观"
+],
+"picks": []
+},
+{
+"title": "30年期日本国债收益率下跌7.0个基点，至3.820%。",
+"time": "2026-12-11 14:21:29",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6347330.d.html",
+"sentiment": -0.707,
+"events": [],
+"picks": []
+},
+{
+"title": "主力资金监控：华为产业链板块净流出超135亿",
+"time": "2026-12-11 14:20:51",
+"source": "东方财富快讯",
+"url": "https://finance.eastmoney.com/a/202612113953389654.html",
+"sentiment": -0.354,
+"events": [],
+"picks": []
+},
+{
+"title": "【中国科学院与青海省举行科技合作会谈】12月8日，中国科学院与青海省在京举行科技合作会谈。中国科学院院长、党组书记侯建国",
+"time": "2026-12-11 14:19:32",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvir4986660.d.html",
+"sentiment": 1.0,
+"events": [
+"订单合作"
+],
+"picks": []
+},
+{
+"title": "伊朗外长：伊朗在战争和外交两方面都做好了准备",
+"time": "2026-12-11 14:18:47",
+"source": "东方财富快讯",
+"url": "https://finance.eastmoney.com/a/202612113953384656.html",
 "sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "【OpenAI首次在中国开了一家子公司】据了解，美国AI（人工智能）公司OpenAI近期在中国注册成立全资子公司，布局在",
+"time": "2026-12-11 14:18:04",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6345299.d.html",
+"sentiment": 0.707,
+"events": [],
+"picks": []
+},
+{
+"title": "高市早苗：在国防开支问题上未受到美国施压。",
+"time": "2026-12-11 14:15:57",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvin5969628.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "【客服回应“闲鱼150元开山姆会员”：专卡专用，认准官方渠道】今日，“闲鱼150元开山姆会员”话题登上热搜。有网友反馈，",
+"time": "2026-12-11 14:15:21",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvin5969206.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "【货拉拉回应“摩托车被他人下单盗去异地”：案件相关责任以司法机关认定为准，将常态化开展司机安全培训】针对近日媒体报道的“",
+"time": "2026-12-11 14:14:58",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6342916.d.html",
+"sentiment": -0.5,
+"events": [],
+"picks": []
+},
+{
+"title": "【中金：下调思摩尔国际目标价至10港元，维持“跑赢行业”评级】中金发表研报指，展望2027年，思摩尔国际欧美雾化电子有望",
+"time": "2026-12-11 14:14:46",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvin5968835.d.html",
+"sentiment": -0.189,
 "events": [
 "业绩",
 "订单合作"
 ],
+"picks": []
+},
+{
+"title": "【泰国总理回应不信任投票过关：反对党指控缺乏证据】投票结束后，阿努廷接受媒体采访时表示，过去四天的国会辩论中，政府已经就",
+"time": "2026-12-11 14:14:22",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6342505.d.html",
+"sentiment": 0.5,
+"events": [],
+"picks": []
+},
+{
+"title": "【优刻得：乌兰察布数据中心运营情况良好】优刻得在12月11日举行的2026年第三季度业绩说明会上表示，公司乌兰察布智算中",
+"time": "2026-12-11 14:12:34",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6340998.d.html",
+"sentiment": 0.5,
+"events": [
+"业绩",
+"订单合作"
+],
+"picks": []
+},
+{
+"title": "【刘春会长会见玻利维亚外交部外贸、经济一体化和外资副部长阿尔塞一行】2026年12月10日上午，中国机电商会会长刘春会见",
+"time": "2026-12-11 14:11:52",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6340278.d.html",
+"sentiment": 0.707,
+"events": [
+"订单合作"
+],
+"picks": []
+},
+{
+"title": "【招银国际：预计保险板块有望于明年首季迎来重估拐点，H股上行空间优于A股】招银国际发表研报指，2027年将是《保险公司资",
+"time": "2026-12-11 14:10:21",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3383468.d.html",
+"sentiment": 1.0,
+"events": [
+"监管处罚"
+],
+"picks": []
+},
+{
+"title": "【主力资金：融资融券板块净流出超291亿】截至目前，今日主力资金净流出281.46亿；净流入次新股、电力、公用事业等板块",
+"time": "2026-12-11 14:10:03",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvin5965547.d.html",
+"sentiment": -0.289,
+"events": [],
+"picks": []
+},
+{
+"title": "【头部私募“被查”？歌汝资产紧急声明辟谣】近日，多家主观头部私募“被查”的传闻在业内传开。歌汝资产11日发布声明称，经公",
+"time": "2026-12-11 14:09:27",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6338659.d.html",
+"sentiment": -0.707,
+"events": [
+"监管处罚"
+],
+"picks": []
+},
+{
+"title": "【安杰思：中国内镜耗材企业出海意愿明显增强】安杰思在12月11日举行的2026年第三季度业绩说明会上表示，随着国内集采落",
+"time": "2026-12-11 14:09:11",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvin5964973.d.html",
+"sentiment": 0.866,
+"events": [
+"业绩",
+"订单合作"
+],
+"picks": []
+},
+{
+"title": "【小家电板块午后持续走高】小家电板块午后持续走高，北鼎股份、欧圣电气涨超10%，德尔玛、石头科技、德豪润达、科沃斯、九阳",
+"time": "2026-12-11 14:08:38",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6338158.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "【新一轮雨雪冰冻天气即将开启，交通运输部启动低温雨雪冰冻四级防御响应】中央气象台预计，12日起中东部将有低温雨雪冰冻天气",
+"time": "2026-12-11 14:08:11",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3382009.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "【穆迪更新快手信用分析报告 维持A3评级及稳定展望】12月11日，穆迪发布快手科技信用分析更新报告，列示其发行人评级及高",
+"time": "2026-12-11 14:07:08",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6337309.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "【中国驻洪都拉斯使馆将于12月17日正式开通领事证件业务】12月11日，据“领事直通车”公众号消息，为进一步密切中洪两国",
+"time": "2026-12-11 14:06:53",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6337203.d.html",
+"sentiment": 0.5,
+"events": [
+"订单合作"
+],
+"picks": []
+},
+{
+"title": "【陈茂波：香港前11个月130家企业新上市、集资超4100亿港元 可为川企提供全链条资金支持】12月11日，香港财政司司",
+"time": "2026-12-11 14:05:58",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6336636.d.html",
+"sentiment": 0.866,
+"events": [
+"订单合作"
+],
+"picks": []
+},
+{
+"title": "【英国“首次”针对一国全面暂停发放访客签证】据美国有线电视新闻网（CNN）、英国广播公司（BBC）等媒体报道，因与厄立特",
+"time": "2026-12-11 14:04:25",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvir4976916.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "马来西亚国家石油公司（PETRONAS）与仙台市（City of Sendai）通过延长十年协议，加强了长期液化天然气（",
+"time": "2026-12-11 14:03:22",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6334628.d.html",
+"sentiment": 0.5,
+"events": [
+"订单合作"
+],
+"picks": []
+},
+{
+"title": "【内塔尼亚胡发言超时仍拒绝离开讲台，还向议长“叫板”：我不走，叫安保来】综合以色列国家新闻网、《印度斯坦时报》等多家外媒",
+"time": "2026-12-11 14:02:40",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3378326.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "【摩根大通：数据中心建设可能会暂缓 电力扩容却是板上钉钉】摩根大通全球私募市场主管Jed Laskowitz指出，虽然大",
+"time": "2026-12-11 14:02:06",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6333723.d.html",
+"sentiment": 0.5,
+"events": [],
+"picks": []
+},
+{
+"title": "美海军组建第九舰队 加强战略部队指挥",
+"time": "2026-12-11 14:02:03",
+"source": "东方财富快讯",
+"url": "https://finance.eastmoney.com/a/202612113953378994.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "【高盛警告：美国下次加息恐来得更早】高盛日前警告称，美联储下一次加息可能（较其预期）来得更早。该行经济学家David M",
+"time": "2026-12-11 14:01:38",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3377661.d.html",
+"sentiment": -1.0,
+"events": [
+"海外宏观"
+],
+"picks": []
+},
+{
+"title": "美国众议院第4次通过限制对伊朗军事行动决议",
+"time": "2026-12-11 14:01:14",
+"source": "东方财富快讯",
+"url": "https://finance.eastmoney.com/a/202612113953377019.html",
+"sentiment": 0.0,
+"events": [],
 "picks": []
 }
 ],
