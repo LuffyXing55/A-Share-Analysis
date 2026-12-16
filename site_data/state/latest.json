@@ -89,9 +89,9 @@
 "pct": 45.9
 }
 ],
-"pe_ttm": 34.84,
-"pb": 2.02,
-"total_mv_yi": 76.2,
+"pe_ttm": 34.71,
+"pb": 2.01,
+"total_mv_yi": 75.9,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.3316,
@@ -115,9 +115,9 @@
 "dist_ma20": 0.6476,
 "high52": 0.8214,
 "limit_up_5": 0.5234,
-"ep": 0.6479,
-"bp": 0.6061,
-"roe": 0.5958,
+"ep": 0.6476,
+"bp": 0.6057,
+"roe": 0.5953,
 "e_growth": null,
 "e_revision": null,
 "size": 0.4544,
@@ -209,9 +209,9 @@
 "pct": 66.2
 }
 ],
-"pe_ttm": 88.84,
-"pb": 1.82,
-"total_mv_yi": 23.1,
+"pe_ttm": 88.16,
+"pb": 1.81,
+"total_mv_yi": 23.0,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.4522,
@@ -224,7 +224,7 @@
 "maxret_20": 0.1963,
 "amihud_20": 0.8673,
 "turn_20": 0.4489,
-"turn_5": 0.5263,
+"turn_5": 0.5265,
 "abn_turn": 0.7722,
 "vol_ratio_5": 0.7337,
 "pv_corr_20": 0.7935,
@@ -235,12 +235,12 @@
 "dist_ma20": 0.3749,
 "high52": 0.6639,
 "limit_up_5": 0.5234,
-"ep": 0.4444,
-"bp": 0.6624,
-"roe": 0.3881,
+"ep": 0.4442,
+"bp": 0.662,
+"roe": 0.3884,
 "e_growth": null,
 "e_revision": null,
-"size": 0.9347,
+"size": 0.935,
 "ind_mom_20": 0.7441,
 "rel_ind_20": 0.4115,
 "ind_mom_60": 0.7509,
@@ -252,8 +252,8 @@
 "name": "太龙股份",
 "industry": "电子",
 "value": 91.2,
-"short_model": 81.3,
-"total_base": 89.8,
+"short_model": 81.5,
+"total_base": 89.9,
 "price": 9.64,
 "pct_today": 0.0094,
 "suspended": false,
@@ -320,7 +320,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0126,
-"pct": 71.8
+"pct": 72.3
 },
 {
 "factor": "rev_1",
@@ -329,9 +329,9 @@
 "pct": 22.7
 }
 ],
-"pe_ttm": 94.29,
-"pb": 1.64,
-"total_mv_yi": 23.4,
+"pe_ttm": 93.32,
+"pb": 1.62,
+"total_mv_yi": 23.1,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.2268,
@@ -356,7 +356,7 @@
 "high52": 0.7219,
 "limit_up_5": 0.5234,
 "ep": 0.4364,
-"bp": 0.7185,
+"bp": 0.7232,
 "roe": 0.3732,
 "e_growth": null,
 "e_revision": null,
@@ -440,7 +440,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0134,
-"pct": 77.5
+"pct": 77.6
 },
 {
 "factor": "turn_5",
@@ -449,9 +449,9 @@
 "pct": 93.6
 }
 ],
-"pe_ttm": 51.91,
-"pb": 1.44,
-"total_mv_yi": 43.7,
+"pe_ttm": 51.37,
+"pb": 1.43,
+"total_mv_yi": 43.3,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.3671,
@@ -475,12 +475,12 @@
 "dist_ma20": 0.3981,
 "high52": 0.4302,
 "limit_up_5": 0.5234,
-"ep": 0.5482,
-"bp": 0.7749,
-"roe": 0.4305,
+"ep": 0.5513,
+"bp": 0.7763,
+"roe": 0.4312,
 "e_growth": null,
 "e_revision": null,
-"size": 0.6814,
+"size": 0.6812,
 "ind_mom_20": 0.8323,
 "rel_ind_20": 0.1652,
 "ind_mom_60": 0.1116,
@@ -492,8 +492,8 @@
 "name": "国能日新",
 "industry": "计算机",
 "value": 83.3,
-"short_model": 65.4,
-"total_base": 75.6,
+"short_model": 65.5,
+"total_base": 75.7,
 "price": 30.33,
 "pct_today": 0.01,
 "suspended": false,
@@ -569,9 +569,9 @@
 "pct": 60.6
 }
 ],
-"pe_ttm": 34.28,
+"pe_ttm": 34.34,
 "pb": 3.42,
-"total_mv_yi": 55.6,
+"total_mv_yi": 55.7,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.22,
@@ -595,9 +595,9 @@
 "dist_ma20": 0.1947,
 "high52": 0.6173,
 "limit_up_5": 0.5234,
-"ep": 0.6528,
-"bp": 0.315,
-"roe": 0.7881,
+"ep": 0.6504,
+"bp": 0.3131,
+"roe": 0.7874,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5707,
@@ -612,8 +612,8 @@
 "name": "锐明技术",
 "industry": "计算机",
 "value": 92.4,
-"short_model": 85.6,
-"total_base": 92.5,
+"short_model": 85.5,
+"total_base": 92.4,
 "price": 30.25,
 "pct_today": -0.0118,
 "suspended": false,
@@ -689,9 +689,9 @@
 "pct": 71.6
 }
 ],
-"pe_ttm": 21.83,
+"pe_ttm": 21.78,
 "pb": 2.53,
-"total_mv_yi": 56.9,
+"total_mv_yi": 56.8,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.7157,
@@ -703,7 +703,7 @@
 "ivol_20": 0.8212,
 "maxret_20": 0.438,
 "amihud_20": 0.6705,
-"turn_20": 0.509,
+"turn_20": 0.5088,
 "turn_5": 0.6183,
 "abn_turn": 0.8269,
 "vol_ratio_5": 0.1847,
@@ -715,9 +715,9 @@
 "dist_ma20": 0.6064,
 "high52": 0.9198,
 "limit_up_5": 0.5234,
-"ep": 0.7899,
-"bp": 0.4788,
-"roe": 0.8366,
+"ep": 0.7889,
+"bp": 0.475,
+"roe": 0.8373,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5769,
@@ -809,9 +809,9 @@
 "pct": 71.7
 }
 ],
-"pe_ttm": 26.16,
-"pb": 2.44,
-"total_mv_yi": 57.0,
+"pe_ttm": 26.02,
+"pb": 2.43,
+"total_mv_yi": 56.6,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.3586,
@@ -835,9 +835,9 @@
 "dist_ma20": 0.587,
 "high52": 0.5563,
 "limit_up_5": 0.5234,
-"ep": 0.7331,
-"bp": 0.502,
-"roe": 0.7625,
+"ep": 0.7333,
+"bp": 0.5012,
+"roe": 0.7623,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5684,
@@ -852,8 +852,8 @@
 "name": "捷安高科",
 "industry": "计算机",
 "value": 84.2,
-"short_model": 76.0,
-"total_base": 82.3,
+"short_model": 76.4,
+"total_base": 82.7,
 "price": 12.13,
 "pct_today": 0.0075,
 "suspended": false,
@@ -919,7 +919,7 @@
 {
 "factor": "dist_ma20",
 "name": "低于20日均线",
-"contrib": 0.0139,
+"contrib": 0.0138,
 "pct": 90.9
 },
 {
@@ -929,9 +929,9 @@
 "pct": 92.0
 }
 ],
-"pe_ttm": 67.93,
-"pb": 3.16,
-"total_mv_yi": 25.2,
+"pe_ttm": 67.76,
+"pb": 3.15,
+"total_mv_yi": 25.1,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.2635,
@@ -955,9 +955,9 @@
 "dist_ma20": 0.9092,
 "high52": 0.1798,
 "limit_up_5": 0.5234,
-"ep": 0.4886,
-"bp": 0.353,
-"roe": 0.5312,
+"ep": 0.4884,
+"bp": 0.3532,
+"roe": 0.531,
 "e_growth": null,
 "e_revision": null,
 "size": 0.913,
@@ -972,8 +972,8 @@
 "name": "维峰电子",
 "industry": "电子",
 "value": 45.6,
-"short_model": 63.7,
-"total_base": 53.5,
+"short_model": 63.9,
+"total_base": 53.6,
 "price": 39.78,
 "pct_today": 0.0187,
 "suspended": false,
@@ -1049,8 +1049,8 @@
 "pct": 34.1
 }
 ],
-"pe_ttm": 55.0,
-"pb": 3.12,
+"pe_ttm": 55.03,
+"pb": 3.13,
 "total_mv_yi": 63.2,
 "mv_bucket": null,
 "feat_ranks": {
@@ -1064,7 +1064,7 @@
 "maxret_20": 0.154,
 "amihud_20": 0.7933,
 "turn_20": 0.5239,
-"turn_5": 0.4539,
+"turn_5": 0.4541,
 "abn_turn": 0.482,
 "vol_ratio_5": 0.413,
 "pv_corr_20": 0.7278,
@@ -1075,9 +1075,9 @@
 "dist_ma20": 0.1147,
 "high52": 0.7124,
 "limit_up_5": 0.5234,
-"ep": 0.5332,
-"bp": 0.3606,
-"roe": 0.5882,
+"ep": 0.5322,
+"bp": 0.3562,
+"roe": 0.5892,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5211,
@@ -1092,7 +1092,7 @@
 "name": "莱宝高科",
 "industry": "电子",
 "value": 75.5,
-"short_model": 88.7,
+"short_model": 88.8,
 "total_base": 84.8,
 "price": 8.82,
 "pct_today": 0.0,
@@ -1154,7 +1154,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0142,
-"pct": 87.2
+"pct": 87.4
 },
 {
 "factor": "pv_corr_20",
@@ -1169,9 +1169,9 @@
 "pct": 76.7
 }
 ],
-"pe_ttm": 45.79,
-"pb": 1.11,
-"total_mv_yi": 62.5,
+"pe_ttm": 45.59,
+"pb": 1.1,
+"total_mv_yi": 62.2,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.4287,
@@ -1195,9 +1195,9 @@
 "dist_ma20": 0.461,
 "high52": 0.7032,
 "limit_up_5": 0.5234,
-"ep": 0.5781,
-"bp": 0.8716,
-"roe": 0.4111,
+"ep": 0.5776,
+"bp": 0.8736,
+"roe": 0.4096,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5281,
@@ -1280,7 +1280,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0146,
-"pct": 81.2
+"pct": 80.9
 },
 {
 "factor": "rev_1",
@@ -1289,9 +1289,9 @@
 "pct": 63.2
 }
 ],
-"pe_ttm": 18.38,
+"pe_ttm": 18.49,
 "pb": 1.31,
-"total_mv_yi": 33.0,
+"total_mv_yi": 33.2,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.6317,
@@ -1315,9 +1315,9 @@
 "dist_ma20": 0.1561,
 "high52": 0.4998,
 "limit_up_5": 0.5234,
-"ep": 0.8394,
-"bp": 0.8122,
-"roe": 0.6653,
+"ep": 0.8359,
+"bp": 0.8094,
+"roe": 0.6623,
 "e_growth": null,
 "e_revision": null,
 "size": 0.8077,
@@ -1332,7 +1332,7 @@
 "name": "中润光学",
 "industry": "电子",
 "value": 65.0,
-"short_model": 92.4,
+"short_model": 92.3,
 "total_base": 80.7,
 "price": 29.77,
 "pct_today": 0.0078,
@@ -1409,9 +1409,9 @@
 "pct": 24.5
 }
 ],
-"pe_ttm": 43.64,
-"pb": 4.01,
-"total_mv_yi": 37.6,
+"pe_ttm": 43.47,
+"pb": 4.0,
+"total_mv_yi": 37.5,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.2519,
@@ -1435,9 +1435,9 @@
 "dist_ma20": 0.6521,
 "high52": 0.9669,
 "limit_up_5": 0.5234,
-"ep": 0.5911,
-"bp": 0.2442,
-"roe": 0.7561,
+"ep": 0.5908,
+"bp": 0.2437,
+"roe": 0.7569,
 "e_growth": null,
 "e_revision": null,
 "size": 0.7576,
@@ -1529,8 +1529,8 @@
 "pct": 77.7
 }
 ],
-"pe_ttm": 48.87,
-"pb": 2.69,
+"pe_ttm": 48.8,
+"pb": 2.68,
 "total_mv_yi": 40.6,
 "mv_bucket": null,
 "feat_ranks": {
@@ -1543,8 +1543,8 @@
 "ivol_20": 0.6348,
 "maxret_20": 0.4948,
 "amihud_20": 0.7457,
-"turn_20": 0.5605,
-"turn_5": 0.5412,
+"turn_20": 0.5603,
+"turn_5": 0.5409,
 "abn_turn": 0.4998,
 "vol_ratio_5": 0.9882,
 "pv_corr_20": 0.57,
@@ -1555,9 +1555,9 @@
 "dist_ma20": 0.6731,
 "high52": 0.8498,
 "limit_up_5": 0.5234,
-"ep": 0.5632,
-"bp": 0.4449,
-"roe": 0.5792,
+"ep": 0.5629,
+"bp": 0.4444,
+"roe": 0.5778,
 "e_growth": null,
 "e_revision": null,
 "size": 0.72,
@@ -1572,8 +1572,8 @@
 "name": "三维天地",
 "industry": "计算机",
 "value": 95.4,
-"short_model": 97.3,
-"total_base": 99.1,
+"short_model": 98.2,
+"total_base": 99.2,
 "price": 26.73,
 "pct_today": -0.0118,
 "suspended": false,
@@ -1627,19 +1627,19 @@
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0313,
+"contrib": 0.0312,
 "pct": 77.6
 },
 {
 "factor": "limit_up_5",
 "name": "近5日无涨停",
-"contrib": 0.0163,
+"contrib": 0.0162,
 "pct": 52.3
 },
 {
 "factor": "rev_20",
 "name": "20日回调",
-"contrib": 0.0131,
+"contrib": 0.0133,
 "pct": 84.4
 },
 {
@@ -1649,9 +1649,9 @@
 "pct": 15.1
 }
 ],
-"pe_ttm": 59.85,
-"pb": 3.38,
-"total_mv_yi": 20.7,
+"pe_ttm": 59.4,
+"pb": 3.35,
+"total_mv_yi": 20.6,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.7155,
@@ -1663,7 +1663,7 @@
 "ivol_20": 0.7112,
 "maxret_20": 0.1656,
 "amihud_20": 0.7765,
-"turn_20": 0.1509,
+"turn_20": 0.1514,
 "turn_5": 0.2684,
 "abn_turn": 0.5033,
 "vol_ratio_5": 0.4605,
@@ -1675,12 +1675,12 @@
 "dist_ma20": 0.8037,
 "high52": 0.8179,
 "limit_up_5": 0.5234,
-"ep": 0.5149,
-"bp": 0.3205,
+"ep": 0.5154,
+"bp": 0.3216,
 "roe": 0.5859,
 "e_growth": null,
 "e_revision": null,
-"size": 0.9574,
+"size": 0.9577,
 "ind_mom_20": 0.7441,
 "rel_ind_20": 0.0855,
 "ind_mom_60": 0.7509,
@@ -1693,7 +1693,7 @@
 "industry": "通信",
 "value": 82.5,
 "short_model": 53.7,
-"total_base": 69.4,
+"total_base": 69.5,
 "price": 17.1,
 "pct_today": 0.0154,
 "suspended": false,
@@ -1769,9 +1769,9 @@
 "pct": 15.4
 }
 ],
-"pe_ttm": 77.81,
-"pb": 2.61,
-"total_mv_yi": 161.3,
+"pe_ttm": 76.86,
+"pb": 2.58,
+"total_mv_yi": 159.3,
 "mv_bucket": null,
 "feat_ranks": {
 "rev_1": 0.1537,
@@ -1795,9 +1795,9 @@
 "dist_ma20": 0.8645,
 "high52": 0.7209,
 "limit_up_5": 0.5234,
-"ep": 0.4639,
-"bp": 0.4604,
-"roe": 0.4617,
+"ep": 0.4645,
+"bp": 0.4633,
+"roe": 0.4619,
 "e_growth": null,
 "e_revision": null,
 "size": 0.246,
@@ -1876,14 +1876,14 @@
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0306,
+"contrib": 0.0305,
 "pct": 84.2
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0168,
-"pct": 92.9
+"pct": 93.1
 },
 {
 "factor": "turn_5",
@@ -1898,9 +1898,9 @@
 "pct": 95.8
 }
 ],
-"pe_ttm": 23.12,
-"pb": 0.9,
-"total_mv_yi": 31.4,
+"pe_ttm": 23.0,
+"pb": 0.89,
+"total_mv_yi": 31.3,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.3739,
@@ -1924,9 +1924,9 @@
 "dist_ma20": 0.4191,
 "high52": 0.715,
 "limit_up_5": 0.5234,
-"ep": 0.7697,
-"bp": 0.9288,
-"roe": 0.491,
+"ep": 0.7702,
+"bp": 0.9312,
+"roe": 0.4894,
 "e_growth": null,
 "e_revision": null,
 "size": 0.8337,
@@ -2009,7 +2009,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0123,
-"pct": 66.7
+"pct": 67.4
 },
 {
 "factor": "rev_1",
@@ -2018,9 +2018,9 @@
 "pct": 60.6
 }
 ],
-"pe_ttm": 41.25,
-"pb": 1.8,
-"total_mv_yi": 24.0,
+"pe_ttm": 40.74,
+"pb": 1.77,
+"total_mv_yi": 23.7,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.6064,
@@ -2044,9 +2044,9 @@
 "dist_ma20": 0.3777,
 "high52": 0.9976,
 "limit_up_5": 0.5234,
-"ep": 0.6043,
-"bp": 0.6675,
-"roe": 0.5173,
+"ep": 0.6071,
+"bp": 0.6739,
+"roe": 0.5163,
 "e_growth": null,
 "e_revision": null,
 "size": 0.9236,
@@ -2138,9 +2138,9 @@
 "pct": 70.5
 }
 ],
-"pe_ttm": 27.35,
+"pe_ttm": 27.4,
 "pb": 1.24,
-"total_mv_yi": 106.0,
+"total_mv_yi": 106.2,
 "mv_bucket": 3,
 "feat_ranks": {
 "rev_1": 0.7046,
@@ -2164,9 +2164,9 @@
 "dist_ma20": 0.1977,
 "high52": 0.7289,
 "limit_up_5": 0.0286,
-"ep": 0.7178,
-"bp": 0.8333,
-"roe": 0.5255,
+"ep": 0.7149,
+"bp": 0.832,
+"roe": 0.5251,
 "e_growth": null,
 "e_revision": null,
 "size": 0.3344,
@@ -2181,8 +2181,8 @@
 "name": "华峰铝业",
 "industry": "有色金属",
 "value": 90.5,
-"short_model": 55.1,
-"total_base": 80.5,
+"short_model": 55.2,
+"total_base": 80.6,
 "price": 11.63,
 "pct_today": 0.0061,
 "suspended": false,
@@ -2243,13 +2243,13 @@
 "factor": "roe",
 "name": "ROE(PB/PE)",
 "contrib": -0.0136,
-"pct": 92.5
+"pct": 92.6
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.012,
-"pct": 71.1
+"contrib": 0.0122,
+"pct": 71.2
 },
 {
 "factor": "intra_20",
@@ -2258,9 +2258,9 @@
 "pct": 68.2
 }
 ],
-"pe_ttm": 10.22,
-"pb": 1.66,
-"total_mv_yi": 115.7,
+"pe_ttm": 10.14,
+"pb": 1.65,
+"total_mv_yi": 114.8,
 "mv_bucket": 3,
 "feat_ranks": {
 "rev_1": 0.294,
@@ -2284,9 +2284,9 @@
 "dist_ma20": 0.5234,
 "high52": 0.8387,
 "limit_up_5": 0.5234,
-"ep": 0.9643,
-"bp": 0.7112,
-"roe": 0.9253,
+"ep": 0.9645,
+"bp": 0.7122,
+"roe": 0.9257,
 "e_growth": null,
 "e_revision": null,
 "size": 0.316,
@@ -2301,8 +2301,8 @@
 "name": "常青科技",
 "industry": "基础化工",
 "value": 93.7,
-"short_model": 87.0,
-"total_base": 96.2,
+"short_model": 86.9,
+"total_base": 96.1,
 "price": 16.09,
 "pct_today": 0.0063,
 "suspended": false,
@@ -2378,9 +2378,9 @@
 "pct": 30.3
 }
 ],
-"pe_ttm": 28.45,
-"pb": 2.5,
-"total_mv_yi": 65.3,
+"pe_ttm": 28.29,
+"pb": 2.49,
+"total_mv_yi": 64.9,
 "mv_bucket": 2,
 "feat_ranks": {
 "rev_1": 0.2796,
@@ -2404,9 +2404,9 @@
 "dist_ma20": 0.4274,
 "high52": 0.6937,
 "limit_up_5": 0.5234,
-"ep": 0.7053,
-"bp": 0.4859,
-"roe": 0.7396,
+"ep": 0.7058,
+"bp": 0.4847,
+"roe": 0.7398,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5123,
@@ -2488,8 +2488,8 @@
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0185,
-"pct": 94.0
+"contrib": 0.0186,
+"pct": 94.1
 },
 {
 "factor": "turn_5",
@@ -2498,9 +2498,9 @@
 "pct": 83.8
 }
 ],
-"pe_ttm": 24.64,
-"pb": 0.85,
-"total_mv_yi": 33.6,
+"pe_ttm": 24.5,
+"pb": 0.84,
+"total_mv_yi": 33.4,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.4827,
@@ -2524,9 +2524,9 @@
 "dist_ma20": 0.6076,
 "high52": 0.6585,
 "limit_up_5": 0.5234,
-"ep": 0.7502,
-"bp": 0.9399,
-"roe": 0.4669,
+"ep": 0.7507,
+"bp": 0.9413,
+"roe": 0.4655,
 "e_growth": null,
 "e_revision": null,
 "size": 0.7985,
@@ -2603,7 +2603,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0122,
-"pct": 64.6
+"pct": 64.9
 },
 {
 "factor": "turn_5",
@@ -2618,9 +2618,9 @@
 "pct": 20.4
 }
 ],
-"pe_ttm": 44.15,
-"pb": 1.88,
-"total_mv_yi": 32.8,
+"pe_ttm": 43.76,
+"pb": 1.86,
+"total_mv_yi": 32.5,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.4901,
@@ -2644,12 +2644,12 @@
 "dist_ma20": 0.316,
 "high52": 0.7155,
 "limit_up_5": 0.5234,
-"ep": 0.587,
-"bp": 0.6463,
-"roe": 0.513,
+"ep": 0.5887,
+"bp": 0.6486,
+"roe": 0.5123,
 "e_growth": null,
 "e_revision": null,
-"size": 0.8122,
+"size": 0.812,
 "ind_mom_20": 0.3731,
 "rel_ind_20": 0.6179,
 "ind_mom_60": 0.3133,
@@ -2738,9 +2738,9 @@
 "pct": 95.3
 }
 ],
-"pe_ttm": 45.09,
-"pb": 1.71,
-"total_mv_yi": 26.6,
+"pe_ttm": 44.83,
+"pb": 1.7,
+"total_mv_yi": 26.5,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.1984,
@@ -2752,7 +2752,7 @@
 "ivol_20": 0.9366,
 "maxret_20": 0.4529,
 "amihud_20": 0.9868,
-"turn_20": 0.3309,
+"turn_20": 0.3304,
 "turn_5": 0.4196,
 "abn_turn": 0.9527,
 "vol_ratio_5": 0.2405,
@@ -2764,9 +2764,9 @@
 "dist_ma20": 0.3027,
 "high52": 0.7332,
 "limit_up_5": 0.5233,
-"ep": 0.5804,
-"bp": 0.6974,
-"roe": 0.486,
+"ep": 0.5809,
+"bp": 0.697,
+"roe": 0.4858,
 "e_growth": null,
 "e_revision": null,
 "size": 0.8947,
@@ -2858,9 +2858,9 @@
 "pct": 83.4
 }
 ],
-"pe_ttm": 17.47,
-"pb": 2.17,
-"total_mv_yi": 38.4,
+"pe_ttm": 17.33,
+"pb": 2.15,
+"total_mv_yi": 38.0,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.228,
@@ -2884,9 +2884,9 @@
 "dist_ma20": 0.4021,
 "high52": 0.7034,
 "limit_up_5": 0.5233,
-"ep": 0.8553,
-"bp": 0.5669,
-"roe": 0.8569,
+"ep": 0.8569,
+"bp": 0.5698,
+"roe": 0.8567,
 "e_growth": null,
 "e_revision": null,
 "size": 0.746,
@@ -2969,7 +2969,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0115,
-"pct": 59.9
+"pct": 60.2
 },
 {
 "factor": "intra_20",
@@ -2978,9 +2978,9 @@
 "pct": 46.6
 }
 ],
-"pe_ttm": 29.06,
-"pb": 2.04,
-"total_mv_yi": 52.2,
+"pe_ttm": 28.88,
+"pb": 2.02,
+"total_mv_yi": 51.9,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.5412,
@@ -2992,7 +2992,7 @@
 "ivol_20": 0.8742,
 "maxret_20": 0.6147,
 "amihud_20": 0.8368,
-"turn_20": 0.1977,
+"turn_20": 0.1973,
 "turn_5": 0.2176,
 "abn_turn": 0.7514,
 "vol_ratio_5": 0.4198,
@@ -3004,12 +3004,12 @@
 "dist_ma20": 0.4759,
 "high52": 0.6466,
 "limit_up_5": 0.5234,
-"ep": 0.6993,
-"bp": 0.5987,
-"roe": 0.6594,
+"ep": 0.7,
+"bp": 0.6018,
+"roe": 0.657,
 "e_growth": null,
 "e_revision": null,
-"size": 0.6062,
+"size": 0.606,
 "ind_mom_20": 0.3058,
 "rel_ind_20": 0.5301,
 "ind_mom_60": 0.4267,
@@ -3020,9 +3020,9 @@
 "code": "sh688480",
 "name": "赛恩斯",
 "industry": "环保",
-"value": 31.6,
+"value": 31.5,
 "short_model": 65.5,
-"total_base": 42.0,
+"total_base": 41.9,
 "price": 48.99,
 "pct_today": -0.0143,
 "suspended": false,
@@ -3098,9 +3098,9 @@
 "pct": 14.5
 }
 ],
-"pe_ttm": 38.56,
-"pb": 3.68,
-"total_mv_yi": 47.6,
+"pe_ttm": 37.96,
+"pb": 3.62,
+"total_mv_yi": 46.9,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.7684,
@@ -3124,9 +3124,9 @@
 "dist_ma20": 0.1041,
 "high52": 0.9588,
 "limit_up_5": 0.5234,
-"ep": 0.6222,
-"bp": 0.2805,
-"roe": 0.7732,
+"ep": 0.6231,
+"bp": 0.2865,
+"roe": 0.7727,
 "e_growth": null,
 "e_revision": null,
 "size": 0.644,
@@ -3218,9 +3218,9 @@
 "pct": 13.1
 }
 ],
-"pe_ttm": 41.83,
-"pb": 7.91,
-"total_mv_yi": 20.6,
+"pe_ttm": 41.57,
+"pb": 7.86,
+"total_mv_yi": 20.5,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.0956,
@@ -3244,7 +3244,7 @@
 "dist_ma20": 0.1502,
 "high52": 0.6438,
 "limit_up_5": 0.5234,
-"ep": 0.601,
+"ep": 0.6015,
 "bp": 0.0763,
 "roe": 0.9513,
 "e_growth": null,
@@ -3338,9 +3338,9 @@
 "pct": 67.9
 }
 ],
-"pe_ttm": 42.68,
-"pb": 2.44,
-"total_mv_yi": 31.9,
+"pe_ttm": 42.53,
+"pb": 2.43,
+"total_mv_yi": 31.7,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.6793,
@@ -3353,7 +3353,7 @@
 "maxret_20": 0.8266,
 "amihud_20": 0.7597,
 "turn_20": 0.6651,
-"turn_5": 0.6403,
+"turn_5": 0.64,
 "abn_turn": 0.6965,
 "vol_ratio_5": 0.657,
 "pv_corr_20": 0.9477,
@@ -3365,8 +3365,8 @@
 "high52": 0.5688,
 "limit_up_5": 0.5234,
 "ep": 0.5953,
-"bp": 0.502,
-"roe": 0.5915,
+"bp": 0.5012,
+"roe": 0.5908,
 "e_growth": null,
 "e_revision": null,
 "size": 0.8195,
@@ -3443,7 +3443,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0192,
-"pct": 96.3
+"pct": 96.2
 },
 {
 "factor": "rev_1",
@@ -3458,9 +3458,9 @@
 "pct": 94.1
 }
 ],
-"pe_ttm": 15.56,
+"pe_ttm": 15.5,
 "pb": 0.75,
-"total_mv_yi": 58.3,
+"total_mv_yi": 58.0,
 "mv_bucket": 2,
 "feat_ranks": {
 "rev_1": 0.6272,
@@ -3485,8 +3485,8 @@
 "high52": 0.6526,
 "limit_up_5": 0.5234,
 "ep": 0.8826,
-"bp": 0.9629,
-"roe": 0.5416,
+"bp": 0.9621,
+"roe": 0.5427,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5544,
@@ -3574,13 +3574,13 @@
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.019,
-"pct": 89.6
+"contrib": 0.0191,
+"pct": 89.8
 }
 ],
-"pe_ttm": 2.0,
-"pb": 1.03,
-"total_mv_yi": 66.5,
+"pe_ttm": 1.98,
+"pb": 1.02,
+"total_mv_yi": 65.8,
 "mv_bucket": 2,
 "feat_ranks": {
 "rev_1": 0.6918,
@@ -3605,7 +3605,7 @@
 "high52": 0.8314,
 "limit_up_5": 0.5234,
 "ep": 1.0,
-"bp": 0.8962,
+"bp": 0.8981,
 "roe": 0.9967,
 "e_growth": null,
 "e_revision": null,
@@ -3621,7 +3621,7 @@
 "name": "深纺织Ａ",
 "industry": "电子",
 "value": 94.4,
-"short_model": 91.3,
+"short_model": 91.2,
 "total_base": 97.5,
 "price": 8.72,
 "pct_today": 0.0023,
@@ -3689,7 +3689,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0134,
-"pct": 77.5
+"pct": 77.6
 },
 {
 "factor": "turn_5",
@@ -3698,9 +3698,9 @@
 "pct": 93.6
 }
 ],
-"pe_ttm": 51.91,
-"pb": 1.44,
-"total_mv_yi": 43.7,
+"pe_ttm": 51.37,
+"pb": 1.43,
+"total_mv_yi": 43.3,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.3671,
@@ -3724,12 +3724,12 @@
 "dist_ma20": 0.3981,
 "high52": 0.4302,
 "limit_up_5": 0.5234,
-"ep": 0.5482,
-"bp": 0.7749,
-"roe": 0.4305,
+"ep": 0.5513,
+"bp": 0.7763,
+"roe": 0.4312,
 "e_growth": null,
 "e_revision": null,
-"size": 0.6814,
+"size": 0.6812,
 "ind_mom_20": 0.8323,
 "rel_ind_20": 0.1652,
 "ind_mom_60": 0.1116,
@@ -3809,7 +3809,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0136,
-"pct": 79.3
+"pct": 79.1
 },
 {
 "factor": "rev_20",
@@ -3818,9 +3818,9 @@
 "pct": 91.6
 }
 ],
-"pe_ttm": 43.77,
+"pe_ttm": 43.6,
 "pb": 1.38,
-"total_mv_yi": 30.1,
+"total_mv_yi": 30.0,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.4747,
@@ -3833,7 +3833,7 @@
 "maxret_20": 0.8214,
 "amihud_20": 0.8439,
 "turn_20": 0.6429,
-"turn_5": 0.7313,
+"turn_5": 0.7316,
 "abn_turn": 0.8508,
 "vol_ratio_5": 0.4087,
 "pv_corr_20": 0.7784,
@@ -3844,9 +3844,9 @@
 "dist_ma20": 0.6062,
 "high52": 0.6682,
 "limit_up_5": 0.5234,
-"ep": 0.5896,
-"bp": 0.793,
-"roe": 0.4513,
+"ep": 0.5895,
+"bp": 0.7915,
+"roe": 0.4515,
 "e_growth": null,
 "e_revision": null,
 "size": 0.8465,
@@ -3862,7 +3862,7 @@
 "industry": "医药生物",
 "value": 59.3,
 "short_model": 64.2,
-"total_base": 61.5,
+"total_base": 61.6,
 "price": 12.16,
 "pct_today": -0.0106,
 "suspended": false,
@@ -3917,7 +3917,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": -0.0264,
-"pct": 16.4
+"pct": 16.5
 },
 {
 "factor": "vol_20",
@@ -3938,9 +3938,9 @@
 "pct": 39.1
 }
 ],
-"pe_ttm": 54.16,
-"pb": 5.08,
-"total_mv_yi": 51.6,
+"pe_ttm": 53.63,
+"pb": 5.03,
+"total_mv_yi": 51.1,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.6911,
@@ -3964,9 +3964,9 @@
 "dist_ma20": 0.2878,
 "high52": 0.7297,
 "limit_up_5": 0.5234,
-"ep": 0.5378,
-"bp": 0.1642,
-"roe": 0.7653,
+"ep": 0.5393,
+"bp": 0.1651,
+"roe": 0.7651,
 "e_growth": null,
 "e_revision": null,
 "size": 0.614,
@@ -4058,9 +4058,9 @@
 "pct": 62.5
 }
 ],
-"pe_ttm": 11.65,
-"pb": 1.76,
-"total_mv_yi": 97.0,
+"pe_ttm": 11.58,
+"pb": 1.75,
+"total_mv_yi": 96.3,
 "mv_bucket": 3,
 "feat_ranks": {
 "rev_1": 0.316,
@@ -4084,9 +4084,9 @@
 "dist_ma20": 0.6171,
 "high52": 0.5603,
 "limit_up_5": 0.5234,
-"ep": 0.9428,
-"bp": 0.6808,
-"roe": 0.9094,
+"ep": 0.943,
+"bp": 0.6805,
+"roe": 0.9096,
 "e_growth": null,
 "e_revision": null,
 "size": 0.3678,
@@ -4101,7 +4101,7 @@
 "name": "锐明技术",
 "industry": "计算机",
 "value": 86.1,
-"short_model": 85.7,
+"short_model": 85.6,
 "total_base": 91.7,
 "price": 30.25,
 "pct_today": -0.0118,
@@ -4178,9 +4178,9 @@
 "pct": 71.6
 }
 ],
-"pe_ttm": 21.83,
+"pe_ttm": 21.78,
 "pb": 2.53,
-"total_mv_yi": 56.9,
+"total_mv_yi": 56.8,
 "mv_bucket": 2,
 "feat_ranks": {
 "rev_1": 0.7157,
@@ -4192,7 +4192,7 @@
 "ivol_20": 0.8212,
 "maxret_20": 0.438,
 "amihud_20": 0.6705,
-"turn_20": 0.509,
+"turn_20": 0.5088,
 "turn_5": 0.6183,
 "abn_turn": 0.8269,
 "vol_ratio_5": 0.1847,
@@ -4204,9 +4204,9 @@
 "dist_ma20": 0.6064,
 "high52": 0.9198,
 "limit_up_5": 0.5234,
-"ep": 0.7899,
-"bp": 0.4788,
-"roe": 0.8366,
+"ep": 0.7889,
+"bp": 0.475,
+"roe": 0.8373,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5769,
@@ -4221,8 +4221,8 @@
 "name": "吉宏股份",
 "industry": "商贸零售",
 "value": 89.8,
-"short_model": 89.0,
-"total_base": 94.9,
+"short_model": 89.1,
+"total_base": 94.8,
 "price": 13.27,
 "pct_today": -0.0023,
 "suspended": false,
@@ -4283,7 +4283,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0099,
-"pct": 57.7
+"pct": 57.8
 },
 {
 "factor": "intra_20",
@@ -4298,9 +4298,9 @@
 "pct": 81.9
 }
 ],
-"pe_ttm": 23.1,
-"pb": 2.13,
-"total_mv_yi": 60.6,
+"pe_ttm": 23.07,
+"pb": 2.12,
+"total_mv_yi": 60.5,
 "mv_bucket": 2,
 "feat_ranks": {
 "rev_1": 0.4842,
@@ -4324,9 +4324,9 @@
 "dist_ma20": 0.5227,
 "high52": 0.6999,
 "limit_up_5": 0.5234,
-"ep": 0.7703,
-"bp": 0.5771,
-"roe": 0.7569,
+"ep": 0.7689,
+"bp": 0.578,
+"roe": 0.7564,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5388,
@@ -4418,9 +4418,9 @@
 "pct": 39.4
 }
 ],
-"pe_ttm": 21.33,
+"pe_ttm": 21.28,
 "pb": 3.02,
-"total_mv_yi": 213.1,
+"total_mv_yi": 212.5,
 "mv_bucket": 4,
 "feat_ranks": {
 "rev_1": 0.3825,
@@ -4432,7 +4432,7 @@
 "ivol_20": 0.311,
 "maxret_20": 0.4373,
 "amihud_20": 0.2656,
-"turn_20": 0.5859,
+"turn_20": 0.5861,
 "turn_5": 0.8467,
 "abn_turn": 0.2843,
 "vol_ratio_5": 0.7133,
@@ -4444,9 +4444,9 @@
 "dist_ma20": 0.685,
 "high52": 0.609,
 "limit_up_5": 0.5234,
-"ep": 0.7961,
-"bp": 0.3775,
-"roe": 0.895,
+"ep": 0.7954,
+"bp": 0.3764,
+"roe": 0.8952,
 "e_growth": null,
 "e_revision": null,
 "size": 0.1809,
@@ -4535,12 +4535,12 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0125,
-"pct": 77.5
+"pct": 77.3
 }
 ],
-"pe_ttm": 44.98,
+"pe_ttm": 44.68,
 "pb": 1.44,
-"total_mv_yi": 27.2,
+"total_mv_yi": 27.1,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.6213,
@@ -4553,7 +4553,7 @@
 "maxret_20": 0.7573,
 "amihud_20": 0.8264,
 "turn_20": 0.5286,
-"turn_5": 0.5277,
+"turn_5": 0.5279,
 "abn_turn": 0.6873,
 "vol_ratio_5": 0.8642,
 "pv_corr_20": 0.9186,
@@ -4564,12 +4564,12 @@
 "dist_ma20": 0.1772,
 "high52": 0.4844,
 "limit_up_5": 0.5234,
-"ep": 0.5816,
-"bp": 0.7749,
-"roe": 0.4536,
+"ep": 0.5818,
+"bp": 0.7734,
+"roe": 0.4544,
 "e_growth": null,
 "e_revision": null,
-"size": 0.8817,
+"size": 0.8815,
 "ind_mom_20": 0.691,
 "rel_ind_20": 0.2491,
 "ind_mom_60": 0.9878,
@@ -4642,8 +4642,8 @@
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0159,
-"pct": 86.8
+"contrib": 0.0158,
+"pct": 87.0
 },
 {
 "factor": "vol_20",
@@ -4658,9 +4658,9 @@
 "pct": 50.7
 }
 ],
-"pe_ttm": 50.99,
-"pb": 1.12,
-"total_mv_yi": 17.9,
+"pe_ttm": 50.69,
+"pb": 1.11,
+"total_mv_yi": 17.8,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.6459,
@@ -4672,7 +4672,7 @@
 "ivol_20": 0.8243,
 "maxret_20": 0.5414,
 "amihud_20": 0.9496,
-"turn_20": 0.5338,
+"turn_20": 0.5341,
 "turn_5": 0.5069,
 "abn_turn": 0.3971,
 "vol_ratio_5": 0.802,
@@ -4684,12 +4684,12 @@
 "dist_ma20": 0.3453,
 "high52": 0.3493,
 "limit_up_5": 0.5234,
-"ep": 0.5535,
-"bp": 0.8677,
-"roe": 0.399,
+"ep": 0.5537,
+"bp": 0.8701,
+"roe": 0.3983,
 "e_growth": null,
 "e_revision": null,
-"size": 0.9801,
+"size": 0.9799,
 "ind_mom_20": 0.6058,
 "rel_ind_20": 0.1364,
 "ind_mom_60": 0.8473,
@@ -4756,8 +4756,14 @@
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0336,
+"contrib": 0.0332,
 "pct": 80.6
+},
+{
+"factor": "bp",
+"name": "账面市值比 B/P",
+"contrib": 0.0146,
+"pct": 89.4
 },
 {
 "factor": "vol_20",
@@ -4766,21 +4772,15 @@
 "pct": 53.9
 },
 {
-"factor": "bp",
-"name": "账面市值比 B/P",
-"contrib": 0.0143,
-"pct": 89.3
-},
-{
 "factor": "mom_250_20",
 "name": "长期超跌",
 "contrib": -0.0116,
 "pct": 86.4
 }
 ],
-"pe_ttm": 48.42,
-"pb": 1.04,
-"total_mv_yi": 33.8,
+"pe_ttm": 48.01,
+"pb": 1.03,
+"total_mv_yi": 33.5,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.6623,
@@ -4804,9 +4804,9 @@
 "dist_ma20": 0.4697,
 "high52": 0.7864,
 "limit_up_5": 0.5234,
-"ep": 0.565,
-"bp": 0.8928,
-"roe": 0.3943,
+"ep": 0.5653,
+"bp": 0.8944,
+"roe": 0.394,
 "e_growth": null,
 "e_revision": null,
 "size": 0.7949,
@@ -4822,7 +4822,7 @@
 "industry": "医药生物",
 "value": 54.4,
 "short_model": 68.9,
-"total_base": 60.2,
+"total_base": 60.1,
 "price": 28.96,
 "pct_today": -0.0086,
 "suspended": false,
@@ -4898,9 +4898,9 @@
 "pct": 95.8
 }
 ],
-"pe_ttm": 44.84,
-"pb": 2.16,
-"total_mv_yi": 31.6,
+"pe_ttm": 44.61,
+"pb": 2.15,
+"total_mv_yi": 31.4,
 "mv_bucket": 0,
 "feat_ranks": {
 "rev_1": 0.6436,
@@ -4912,7 +4912,7 @@
 "ivol_20": 0.2044,
 "maxret_20": 0.1684,
 "amihud_20": 0.6395,
-"turn_20": 0.1965,
+"turn_20": 0.1963,
 "turn_5": 0.2862,
 "abn_turn": 0.1433,
 "vol_ratio_5": 0.943,
@@ -4924,12 +4924,12 @@
 "dist_ma20": 0.9579,
 "high52": 0.6786,
 "limit_up_5": 0.5234,
-"ep": 0.5833,
-"bp": 0.5698,
-"roe": 0.5414,
+"ep": 0.5824,
+"bp": 0.5699,
+"roe": 0.5412,
 "e_growth": null,
 "e_revision": null,
-"size": 0.8328,
+"size": 0.833,
 "ind_mom_20": 0.121,
 "rel_ind_20": 0.0365,
 "ind_mom_60": 0.6728,
@@ -4942,7 +4942,7 @@
 "industry": "医药生物",
 "value": 71.2,
 "short_model": 96.3,
-"total_base": 86.6,
+"total_base": 86.7,
 "price": 9.0,
 "pct_today": -0.0121,
 "suspended": false,
@@ -5003,7 +5003,7 @@
 "factor": "bp",
 "name": "账面市值比 B/P",
 "contrib": 0.0175,
-"pct": 89.9
+"pct": 89.8
 },
 {
 "factor": "rev_1",
@@ -5018,9 +5018,9 @@
 "pct": 57.6
 }
 ],
-"pe_ttm": 12.61,
+"pe_ttm": 12.56,
 "pb": 1.02,
-"total_mv_yi": 34.5,
+"total_mv_yi": 34.3,
 "mv_bucket": 1,
 "feat_ranks": {
 "rev_1": 0.7254,
@@ -5044,9 +5044,9 @@
 "dist_ma20": 0.3238,
 "high52": 0.9515,
 "limit_up_5": 0.5234,
-"ep": 0.9313,
-"bp": 0.8994,
-"roe": 0.7103,
+"ep": 0.9312,
+"bp": 0.8981,
+"roe": 0.7107,
 "e_growth": null,
 "e_revision": null,
 "size": 0.7833,
@@ -5164,8 +5164,8 @@
 "dist_ma20": 0.3366,
 "high52": 0.9016,
 "limit_up_5": 0.5234,
-"ep": 0.794,
-"bp": 0.3965,
+"ep": 0.793,
+"bp": 0.3938,
 "roe": 0.8851,
 "e_growth": null,
 "e_revision": null,
@@ -5258,9 +5258,9 @@
 "pct": 79.5
 }
 ],
-"pe_ttm": 41.42,
-"pb": 2.58,
-"total_mv_yi": 64.8,
+"pe_ttm": 41.16,
+"pb": 2.57,
+"total_mv_yi": 64.4,
 "mv_bucket": 2,
 "feat_ranks": {
 "rev_1": 0.6592,
@@ -5273,7 +5273,7 @@
 "maxret_20": 0.2098,
 "amihud_20": 0.755,
 "turn_20": 0.671,
-"turn_5": 0.7952,
+"turn_5": 0.7954,
 "abn_turn": 0.9286,
 "vol_ratio_5": 0.5572,
 "pv_corr_20": 0.8032,
@@ -5284,8 +5284,8 @@
 "dist_ma20": 0.9581,
 "high52": 0.5109,
 "limit_up_5": 0.5234,
-"ep": 0.6026,
-"bp": 0.4655,
+"ep": 0.6031,
+"bp": 0.4654,
 "roe": 0.6157,
 "e_growth": null,
 "e_revision": null,
@@ -5378,9 +5378,9 @@
 "pct": 72.5
 }
 ],
-"pe_ttm": 25.49,
-"pb": 1.62,
-"total_mv_yi": 61.6,
+"pe_ttm": 25.35,
+"pb": 1.61,
+"total_mv_yi": 61.2,
 "mv_bucket": 2,
 "feat_ranks": {
 "rev_1": 0.6658,
@@ -5404,9 +5404,9 @@
 "dist_ma20": 0.5731,
 "high52": 0.8919,
 "limit_up_5": 0.5233,
-"ep": 0.7389,
+"ep": 0.7396,
 "bp": 0.7251,
-"roe": 0.6235,
+"roe": 0.6225,
 "e_growth": null,
 "e_revision": null,
 "size": 0.5307,
