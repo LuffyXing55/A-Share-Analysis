@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26 01:54",
+"generated_at": "2026-12-26 03:18",
 "mode": "close",
 "data_date": "2026-12-21",
 "month": "2026-12",
@@ -157,7 +157,7 @@
 "score": 1,
 "text": "全A等权近20日 +8.5%；融资余额5日 -0.9%；涨停86/跌停10。状态偏弱时短线分的参考价值下降，宜更看重价值分。"
 },
-"time": "2026-12-26 01:54"
+"time": "2026-12-26 03:18"
 },
 "picks": [
 {
@@ -10627,6 +10627,131 @@
 },
 "news": [
 {
+"title": "【伊朗战争迫使航司绕飞，行业年度燃油账单激增1200亿美元】报道称，为避开冲突区域，航空公司累计额外飞行4600万英里，",
+"time": "2026-12-26 03:11:42",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqq6912934.d.html",
+"sentiment": -0.707,
+"events": [
+"海外宏观"
+],
+"picks": []
+},
+{
+"title": "【Ilya旗下SSI被曝在欧盟申请三个商标】据媒体报道，Ilya Sutskever的公司SSI近期在欧盟申请了“法国安",
+"time": "2026-12-26 03:11:18",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqq6912781.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "在岸人民币兑美元（CNY）北京时间03:00收报6.6809元，较周四夜盘收盘跌24点。成交量326.07亿美元。",
+"time": "2026-12-26 03:10:18",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqq6912408.d.html",
+"sentiment": 0.0,
+"events": [
+"海外宏观"
+],
+"picks": []
+},
+{
+"title": "塞尔维亚总统热门候选人萨伊契奇表示，爆炸原因仍不清楚，现在归咎俄罗斯为时过早。",
+"time": "2026-12-26 03:06:57",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqx6886833.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "埃隆·马斯克解释了SpaceX为何需要建造星舰。虽然猎鹰9号的助推器可以重复飞行，但其价值1000万美元的上面级在每次飞",
+"time": "2026-12-26 02:47:20",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqq6900185.d.html",
+"sentiment": 0.0,
+"events": [
+"海外宏观"
+],
+"picks": []
+},
+{
+"title": "【Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元】《Entrepreneur》杂志出版商EntrepreneurM",
+"time": "2026-12-26 02:30:22",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqq6892729.d.html",
+"sentiment": -0.5,
+"events": [
+"订单合作",
+"海外宏观"
+],
+"picks": []
+},
+{
+"title": "上期所原油期货夜盘收涨1.06%，报573.10元人民币/桶。沪金夜盘收涨0.45%，沪银收涨1.42%。",
+"time": "2026-12-26 02:30:02",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqq6892574.d.html",
+"sentiment": 0.0,
+"events": [
+"大宗商品"
+],
+"picks": []
+},
+{
+"title": "【上期能源：本月29日结算时起国债作为保证金业务的折扣比率调整为90%】上海国际能源交易中心发布关于有价证券作为保证金业",
+"time": "2026-12-26 02:26:54",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqv6288243.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "白银连续主力合约日内涨1%，现报10242.00元。",
+"time": "2026-12-26 02:23:26",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqh0711382.d.html",
+"sentiment": 0.0,
+"events": [],
+"picks": []
+},
+{
+"title": "八部门联合发文 为民企参与国家重大项目“划重点”",
+"time": "2026-12-26 02:07:06",
+"source": "东方财富快讯",
+"url": "https://finance.eastmoney.com/a/202612263964699521.html",
+"sentiment": 0.5,
+"events": [
+"监管处罚"
+],
+"picks": []
+},
+{
+"title": "【报告：培育钻石价格暴跌30%，准新娘们盯上5000美元以内的五克拉钻戒】随着三克拉培育钻石（实验室合成钻石）的价格在过",
+"time": "2026-12-26 02:05:37",
+"source": "新浪7x24",
+"url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfksqq6881488.d.html",
+"sentiment": -1.0,
+"events": [
+"海外宏观"
+],
+"picks": []
+},
+{
+"title": "全国粮食和物资储备工作会议召开 抓好粮食保供稳价 提升流通质效",
+"time": "2026-12-26 01:59:09",
+"source": "东方财富快讯",
+"url": "https://finance.eastmoney.com/a/202612263964695769.html",
+"sentiment": 0.707,
+"events": [
+"订单合作"
+],
+"picks": []
+},
+{
 "title": "美国联邦众议员卡纳表示，古巴对美国不构成威胁，不需要再打一场战争。",
 "time": "2026-12-26 01:47:31",
 "source": "新浪7x24",
@@ -11078,116 +11203,6 @@
 "source": "新浪7x24",
 "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfknhk0759579.d.html",
 "sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "【湖北省纪委监委通报6起违反中央八项规定精神典型问题】\n湖北省纪委监委通报6起违反中央八项规定精神典型问题。\n湖北开放大",
-"time": "2026-12-25 23:14:25",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfknhk0758500.d.html",
-"sentiment": -0.5,
-"events": [],
-"picks": []
-},
-{
-"title": "加密货币交易所Coinbase因存款处理漏洞被盗逾8,000万美元。",
-"time": "2026-12-25 23:13:41",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfknhk0758256.d.html",
-"sentiment": 0.0,
-"events": [
-"海外宏观"
-],
-"picks": []
-},
-{
-"title": "【韩国有望摘掉“全球最低生育率国家”帽子】韩国国家数据处23日发布的“2026年10月人口动向”资料显示，今年前10个月",
-"time": "2026-12-25 23:06:25",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfknhx6338845.d.html",
-"sentiment": 0.5,
-"events": [],
-"picks": []
-},
-{
-"title": "国内商品期市夜盘收盘多数上涨",
-"time": "2026-12-25 23:04:56",
-"source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612253964669262.html",
-"sentiment": 1.0,
-"events": [],
-"picks": []
-},
-{
-"title": "新疆克孜勒苏州阿克陶县发生3.4级地震，震源深度10千米",
-"time": "2026-12-25 23:00:08",
-"source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612253964668188.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "沙特朱拜勒附近一艘油轮遭不明飞行物袭击并起火 船员均安全",
-"time": "2026-12-25 22:58:47",
-"source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612253964667440.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "英国海事贸易行动办公室：所有船员安全，未报告环境影响。",
-"time": "2026-12-25 22:56:25",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfknhs6927511.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "英国海事贸易行动办公室：第三方报告称，一艘油轮被不明弹药击中并起火，火势已被扑灭。",
-"time": "2026-12-25 22:56:06",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfknhs6927311.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "英国海事贸易行动办公室收到报告称，沙特阿拉伯朱拜勒附近海域发生一起事件。",
-"time": "2026-12-25 22:55:56",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfknhz6914791.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "ST联光：公司涉及重大诉讼，涉案20.29亿元，可能被叠加实施其他风险警示",
-"time": "2026-12-25 22:55:00",
-"source": "东方财富快讯",
-"url": "https://finance.eastmoney.com/a/202612253964667894.html",
-"sentiment": -1.0,
-"events": [],
-"picks": []
-},
-{
-"title": "孟加拉国驻新德里大使馆官员表示，如果前孟加拉国总理哈西娜以任何理由“非法进入孟加拉国”，执法机构将采取必要行动。",
-"time": "2026-12-25 22:54:55",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfknhx6333466.d.html",
-"sentiment": 0.0,
-"events": [],
-"picks": []
-},
-{
-"title": "【ST联光：公司股票可能被叠加实施其他风险警示，违规担保本金余额20.29亿元】ST联光公告，公司存在违反规定决策程序对",
-"time": "2026-12-25 22:54:12",
-"source": "新浪7x24",
-"url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfknhz6914060.d.html",
-"sentiment": -1.0,
 "events": [],
 "picks": []
 }
