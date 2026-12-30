@@ -1,5 +1,5 @@
 {
-"data_date": "2026-12-29",
+"data_date": "2026-12-30",
 "month": "2026-12",
 "pick_date": "2026-11-30",
 "tech": {
@@ -11,49 +11,49 @@
 "code": "sz300650",
 "name": "太龙股份",
 "industry": "电子",
-"value": 98.7,
-"short_model": 97.4,
-"total_base": 99.3,
-"price": 8.65,
-"pct_today": 0.0117,
+"value": 98.3,
+"short_model": 96.6,
+"total_base": 99.0,
+"price": 8.39,
+"pct_today": -0.0301,
 "suspended": false,
-"ret_since_pick": 0.0117,
+"ret_since_pick": -0.0187,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "intra_20",
-"contrib": 0.0893,
-"pct": 86.9,
+"contrib": 0.0967,
+"pct": 89.9,
 "name": "日内未追高"
 },
 {
 "factor": "pv_corr_20",
-"contrib": 0.0647,
-"pct": 83.5,
+"contrib": 0.0586,
+"pct": 80.4,
 "name": "量价背离"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0487,
+"contrib": 0.0488,
 "pct": 89.8,
 "name": "非流动性溢价"
 },
 {
 "factor": "ivol_20",
-"contrib": 0.0343,
-"pct": 76.0,
+"contrib": 0.0332,
+"pct": 75.2,
 "name": "低特质波动"
 },
 {
 "factor": "rev_20",
-"contrib": 0.0213,
-"pct": 70.6,
+"contrib": 0.0233,
+"pct": 72.5,
 "name": "20日回调"
 },
 {
 "factor": "abn_turn",
-"contrib": 0.0193,
-"pct": 67.9,
+"contrib": 0.0178,
+"pct": 66.6,
 "name": "换手未异常放大"
 }
 ],
@@ -61,119 +61,119 @@
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0479,
+"contrib": 0.0468,
 "pct": 89.8
 },
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0342,
-"pct": 76.0
+"contrib": 0.0334,
+"pct": 75.2
 },
 {
 "factor": "mom_250_20",
 "name": "长期超跌",
-"contrib": -0.0234,
-"pct": 91.4
+"contrib": -0.0247,
+"pct": 91.2
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0154,
-"pct": 57.4
+"contrib": -0.016,
+"pct": 57.0
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0143,
-"pct": 75.9
+"contrib": 0.0146,
+"pct": 76.6
 }
 ],
-"pe_ttm": 84.17,
-"pb": 1.46,
-"total_mv_yi": 20.9,
+"pe_ttm": 81.64,
+"pb": 1.42,
+"total_mv_yi": 20.2,
 "mv_bucket": null,
 "feat_ranks": {
-"rev_1": 0.3724,
-"rev_5": 0.9166,
-"rev_20": 0.7058,
-"mom_250_20": 0.9139,
-"vol_20": 0.5738,
-"vol_60": 0.5376,
-"ivol_20": 0.76,
-"maxret_20": 0.6032,
-"amihud_20": 0.8978,
-"turn_20": 0.3551,
-"turn_5": 0.4077,
-"abn_turn": 0.6786,
-"vol_ratio_5": 0.2502,
-"pv_corr_20": 0.8352,
-"ovn_20": 0.9367,
-"intra_20": 0.8689,
-"gap_1": 0.8047,
-"close_pos_1": 0.7271,
-"dist_ma20": 0.7975,
-"high52": 0.7718,
-"limit_up_5": 0.5215,
-"ep": 0.4392,
-"bp": 0.7586,
-"roe": 0.3688,
+"rev_1": 0.7004,
+"rev_5": 0.9001,
+"rev_20": 0.7246,
+"mom_250_20": 0.9124,
+"vol_20": 0.5695,
+"vol_60": 0.5384,
+"ivol_20": 0.7516,
+"maxret_20": 0.5834,
+"amihud_20": 0.8985,
+"turn_20": 0.3481,
+"turn_5": 0.3786,
+"abn_turn": 0.6656,
+"vol_ratio_5": 0.2578,
+"pv_corr_20": 0.8041,
+"ovn_20": 0.9654,
+"intra_20": 0.8992,
+"gap_1": 0.9188,
+"close_pos_1": 0.7012,
+"dist_ma20": 0.8215,
+"high52": 0.7779,
+"limit_up_5": 0.5219,
+"ep": 0.4391,
+"bp": 0.7657,
+"roe": 0.3677,
 "e_growth": null,
 "e_revision": null,
-"size": 0.9463,
+"size": 0.947,
 "ind_mom_20": 0.0548,
-"rel_ind_20": 0.6207,
+"rel_ind_20": 0.5865,
 "ind_mom_60": 0.0548,
-"rel_ind_60": 0.5007
+"rel_ind_60": 0.4765
 }
 },
 "sz300884": {
 "code": "sz300884",
 "name": "狄耐克",
 "industry": "计算机",
-"value": 98.9,
-"short_model": 97.1,
-"total_base": 99.2,
-"price": 8.66,
-"pct_today": 0.0261,
+"value": 98.6,
+"short_model": 99.2,
+"total_base": 99.8,
+"price": 8.54,
+"pct_today": -0.0139,
 "suspended": false,
-"ret_since_pick": 0.0261,
+"ret_since_pick": 0.0118,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "pv_corr_20",
-"contrib": 0.0736,
-"pct": 88.2,
+"contrib": 0.0706,
+"pct": 86.6,
 "name": "量价背离"
 },
 {
 "factor": "ivol_20",
-"contrib": 0.062,
-"pct": 96.9,
+"contrib": 0.0621,
+"pct": 97.1,
 "name": "低特质波动"
 },
 {
 "factor": "intra_20",
-"contrib": 0.0553,
-"pct": 72.8,
+"contrib": 0.0542,
+"pct": 72.4,
 "name": "日内未追高"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0521,
-"pct": 92.6,
+"contrib": 0.0514,
+"pct": 91.9,
 "name": "非流动性溢价"
 },
 {
 "factor": "abn_turn",
-"contrib": 0.0299,
-"pct": 77.7,
+"contrib": 0.03,
+"pct": 77.8,
 "name": "换手未异常放大"
 },
 {
 "factor": "vol_20",
-"contrib": 0.0177,
-"pct": 67.9,
+"contrib": 0.0185,
+"pct": 68.8,
 "name": "20日低波动"
 }
 ],
@@ -182,88 +182,88 @@
 "factor": "ivol_20",
 "name": "低特质波动",
 "contrib": 0.0474,
-"pct": 96.9
+"pct": 97.1
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0408,
-"pct": 92.6
-},
-{
-"factor": "rev_1",
-"name": "昨日回调",
-"contrib": -0.021,
-"pct": 16.2
+"contrib": 0.0436,
+"pct": 91.9
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0192,
-"pct": 67.9
+"contrib": -0.0195,
+"pct": 68.8
+},
+{
+"factor": "bp",
+"name": "账面市值比 B/P",
+"contrib": 0.0134,
+"pct": 67.0
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0129,
-"pct": 50.3
+"contrib": 0.0127,
+"pct": 50.0
 }
 ],
-"pe_ttm": 84.36,
-"pb": 1.73,
-"total_mv_yi": 22.0,
+"pe_ttm": 83.19,
+"pb": 1.71,
+"total_mv_yi": 21.7,
 "mv_bucket": null,
 "feat_ranks": {
-"rev_1": 0.1623,
-"rev_5": 0.5684,
-"rev_20": 0.5429,
-"mom_250_20": 0.811,
-"vol_20": 0.6788,
-"vol_60": 0.6071,
-"ivol_20": 0.9694,
-"maxret_20": 0.7975,
-"amihud_20": 0.9255,
-"turn_20": 0.5222,
-"turn_5": 0.5025,
-"abn_turn": 0.777,
-"vol_ratio_5": 0.2519,
-"pv_corr_20": 0.8816,
-"ovn_20": 0.8749,
-"intra_20": 0.7283,
-"gap_1": 0.432,
-"close_pos_1": 0.5184,
-"dist_ma20": 0.5313,
-"high52": 0.6574,
-"limit_up_5": 0.5215,
-"ep": 0.4388,
-"bp": 0.6773,
-"roe": 0.3829,
+"rev_1": 0.4399,
+"rev_5": 0.4962,
+"rev_20": 0.5547,
+"mom_250_20": 0.8081,
+"vol_20": 0.6875,
+"vol_60": 0.611,
+"ivol_20": 0.9706,
+"maxret_20": 0.7871,
+"amihud_20": 0.9195,
+"turn_20": 0.5244,
+"turn_5": 0.5005,
+"abn_turn": 0.7778,
+"vol_ratio_5": 0.4661,
+"pv_corr_20": 0.8662,
+"ovn_20": 0.908,
+"intra_20": 0.7238,
+"gap_1": 0.9419,
+"close_pos_1": 0.6855,
+"dist_ma20": 0.5074,
+"high52": 0.6554,
+"limit_up_5": 0.5219,
+"ep": 0.4374,
+"bp": 0.6704,
+"roe": 0.3825,
 "e_growth": null,
 "e_revision": null,
-"size": 0.9355,
-"ind_mom_20": 0.9647,
-"rel_ind_20": 0.1985,
-"ind_mom_60": 0.872,
-"rel_ind_60": 0.1126
+"size": 0.9317,
+"ind_mom_20": 0.8834,
+"rel_ind_20": 0.3079,
+"ind_mom_60": 0.8905,
+"rel_ind_60": 0.1133
 }
 },
 "sz002137": {
 "code": "sz002137",
 "name": "实益达",
 "industry": "电子",
-"value": 97.2,
-"short_model": 98.9,
+"value": 98.1,
+"short_model": 98.0,
 "total_base": 99.3,
-"price": 6.14,
-"pct_today": 0.0149,
+"price": 5.94,
+"pct_today": -0.0326,
 "suspended": false,
-"ret_since_pick": 0.0149,
+"ret_since_pick": -0.0182,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "pv_corr_20",
-"contrib": 0.0682,
-"pct": 85.4,
+"contrib": 0.0727,
+"pct": 87.7,
 "name": "量价背离"
 },
 {
@@ -274,110 +274,110 @@
 },
 {
 "factor": "abn_turn",
-"contrib": 0.0509,
-"pct": 97.3,
+"contrib": 0.0513,
+"pct": 97.5,
 "name": "换手未异常放大"
 },
 {
 "factor": "intra_20",
-"contrib": 0.0267,
-"pct": 61.0,
+"contrib": 0.0369,
+"pct": 65.2,
 "name": "日内未追高"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0217,
-"pct": 67.7,
+"contrib": 0.0227,
+"pct": 68.5,
 "name": "非流动性溢价"
 },
 {
-"factor": "vol_20",
-"contrib": 0.0163,
-"pct": 66.5,
-"name": "20日低波动"
+"factor": "rev_20",
+"contrib": 0.0205,
+"pct": 69.8,
+"name": "20日回调"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0548,
+"contrib": 0.0537,
 "pct": 98.1
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0206,
-"pct": 66.5
+"contrib": -0.0211,
+"pct": 66.9
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.015,
-"pct": 67.7
-},
-{
-"factor": "turn_5",
-"name": "5日低换手",
-"contrib": 0.0119,
-"pct": 39.8
+"contrib": 0.0147,
+"pct": 68.5
 },
 {
 "factor": "pv_corr_20",
 "name": "量价背离",
-"contrib": 0.0111,
-"pct": 85.4
+"contrib": 0.0124,
+"pct": 87.7
+},
+{
+"factor": "turn_5",
+"name": "5日低换手",
+"contrib": 0.0123,
+"pct": 40.4
 }
 ],
-"pe_ttm": 52.34,
-"pb": 2.29,
-"total_mv_yi": 35.5,
+"pe_ttm": 50.63,
+"pb": 2.21,
+"total_mv_yi": 34.3,
 "mv_bucket": null,
 "feat_ranks": {
-"rev_1": 0.3149,
-"rev_5": 0.7779,
-"rev_20": 0.637,
-"mom_250_20": 0.5573,
-"vol_20": 0.6645,
-"vol_60": 0.6787,
-"ivol_20": 0.9807,
-"maxret_20": 0.6987,
-"amihud_20": 0.6772,
-"turn_20": 0.4568,
-"turn_5": 0.3977,
-"abn_turn": 0.9725,
-"vol_ratio_5": 0.7483,
-"pv_corr_20": 0.8539,
-"ovn_20": 0.3785,
-"intra_20": 0.6101,
-"gap_1": 0.2277,
-"close_pos_1": 0.3671,
-"dist_ma20": 0.6936,
-"high52": 0.6135,
-"limit_up_5": 0.5215,
-"ep": 0.5284,
-"bp": 0.5196,
-"roe": 0.5116,
+"rev_1": 0.7307,
+"rev_5": 0.8071,
+"rev_20": 0.698,
+"mom_250_20": 0.537,
+"vol_20": 0.6694,
+"vol_60": 0.6803,
+"ivol_20": 0.9806,
+"maxret_20": 0.6849,
+"amihud_20": 0.6851,
+"turn_20": 0.4591,
+"turn_5": 0.4044,
+"abn_turn": 0.9754,
+"vol_ratio_5": 0.4216,
+"pv_corr_20": 0.877,
+"ovn_20": 0.2468,
+"intra_20": 0.6522,
+"gap_1": 0.1032,
+"close_pos_1": 0.673,
+"dist_ma20": 0.7377,
+"high52": 0.6294,
+"limit_up_5": 0.5219,
+"ep": 0.5298,
+"bp": 0.5284,
+"roe": 0.5107,
 "e_growth": null,
 "e_revision": null,
-"size": 0.7585,
+"size": 0.7619,
 "ind_mom_20": 0.0548,
-"rel_ind_20": 0.6964,
+"rel_ind_20": 0.6245,
 "ind_mom_60": 0.0548,
-"rel_ind_60": 0.6625
+"rel_ind_60": 0.6775
 }
 },
 "sz300303": {
 "code": "sz300303",
 "name": "聚飞光电",
 "industry": "电子",
-"value": 94.8,
-"short_model": 96.9,
-"total_base": 97.6,
-"price": 4.98,
-"pct_today": 0.0061,
+"value": 92.7,
+"short_model": 94.1,
+"total_base": 95.3,
+"price": 4.89,
+"pct_today": -0.0181,
 "suspended": false,
-"ret_since_pick": 0.0061,
+"ret_since_pick": -0.0121,
 "is_st": false,
 "reasons_value": [
 {
@@ -387,27 +387,27 @@
 "name": "低特质波动"
 },
 {
-"factor": "intra_20",
-"contrib": 0.0621,
-"pct": 75.6,
-"name": "日内未追高"
-},
-{
 "factor": "abn_turn",
-"contrib": 0.0529,
+"contrib": 0.0528,
 "pct": 99.0,
 "name": "换手未异常放大"
 },
 {
+"factor": "intra_20",
+"contrib": 0.0518,
+"pct": 71.4,
+"name": "日内未追高"
+},
+{
 "factor": "vol_20",
-"contrib": 0.0245,
-"pct": 74.8,
+"contrib": 0.0251,
+"pct": 75.4,
 "name": "20日低波动"
 },
 {
 "factor": "pv_corr_20",
-"contrib": 0.0144,
-"pct": 57.5,
+"contrib": 0.0229,
+"pct": 61.9,
 "name": "量价背离"
 },
 {
@@ -421,445 +421,211 @@
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0654,
+"contrib": 0.0652,
 "pct": 99.9
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0266,
-"pct": 74.8
+"contrib": -0.0264,
+"pct": 75.4
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0119,
+"contrib": 0.0117,
 "pct": 60.6
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0115,
-"pct": 62.7
+"contrib": 0.0114,
+"pct": 62.5
 },
 {
 "factor": "vol_60",
 "name": "60日低波动",
-"contrib": 0.0108,
-"pct": 69.7
+"contrib": 0.0102,
+"pct": 69.4
 }
 ],
-"pe_ttm": 32.25,
-"pb": 1.87,
-"total_mv_yi": 70.6,
+"pe_ttm": 31.67,
+"pb": 1.84,
+"total_mv_yi": 69.3,
 "mv_bucket": null,
 "feat_ranks": {
-"rev_1": 0.5039,
-"rev_5": 0.5632,
-"rev_20": 0.6389,
-"mom_250_20": 0.542,
-"vol_20": 0.7476,
-"vol_60": 0.6968,
+"rev_1": 0.5066,
+"rev_5": 0.5538,
+"rev_20": 0.6388,
+"mom_250_20": 0.5269,
+"vol_20": 0.7539,
+"vol_60": 0.6939,
 "ivol_20": 0.9988,
-"maxret_20": 0.586,
-"amihud_20": 0.4198,
-"turn_20": 0.6079,
-"turn_5": 0.6061,
-"abn_turn": 0.9904,
-"vol_ratio_5": 0.3923,
-"pv_corr_20": 0.5747,
-"ovn_20": 0.8064,
-"intra_20": 0.7562,
-"gap_1": 0.7675,
-"close_pos_1": 0.5156,
-"dist_ma20": 0.6005,
-"high52": 0.8236,
-"limit_up_5": 0.5215,
-"ep": 0.6553,
-"bp": 0.6271,
-"roe": 0.5906,
+"maxret_20": 0.5659,
+"amihud_20": 0.4219,
+"turn_20": 0.6108,
+"turn_5": 0.6058,
+"abn_turn": 0.99,
+"vol_ratio_5": 0.3254,
+"pv_corr_20": 0.6187,
+"ovn_20": 0.7274,
+"intra_20": 0.714,
+"gap_1": 0.2401,
+"close_pos_1": 0.5153,
+"dist_ma20": 0.5874,
+"high52": 0.8178,
+"limit_up_5": 0.5219,
+"ep": 0.6571,
+"bp": 0.6251,
+"roe": 0.5905,
 "e_growth": null,
 "e_revision": null,
-"size": 0.4669,
+"size": 0.4649,
 "ind_mom_20": 0.0548,
-"rel_ind_20": 0.6941,
+"rel_ind_20": 0.6966,
 "ind_mom_60": 0.0548,
-"rel_ind_60": 0.6582
+"rel_ind_60": 0.6479
 }
 },
 "sz002970": {
 "code": "sz002970",
 "name": "锐明技术",
 "industry": "计算机",
-"value": 88.7,
-"short_model": 94.0,
-"total_base": 92.9,
-"price": 28.93,
-"pct_today": 0.0066,
+"value": 93.9,
+"short_model": 91.1,
+"total_base": 94.1,
+"price": 27.98,
+"pct_today": -0.0328,
 "suspended": false,
-"ret_since_pick": 0.0066,
+"ret_since_pick": -0.0264,
 "is_st": false,
 "reasons_value": [
 {
-"factor": "ivol_20",
-"contrib": 0.0445,
-"pct": 83.7,
-"name": "低特质波动"
-},
-{
-"factor": "abn_turn",
-"contrib": 0.0376,
-"pct": 84.8,
-"name": "换手未异常放大"
-},
-{
 "factor": "intra_20",
-"contrib": 0.0298,
-"pct": 62.3,
+"contrib": 0.0478,
+"pct": 69.8,
 "name": "日内未追高"
 },
 {
+"factor": "ivol_20",
+"contrib": 0.0474,
+"pct": 85.9,
+"name": "低特质波动"
+},
+{
 "factor": "pv_corr_20",
-"contrib": 0.028,
-"pct": 64.5,
+"contrib": 0.0446,
+"pct": 73.1,
 "name": "量价背离"
 },
 {
+"factor": "abn_turn",
+"contrib": 0.0382,
+"pct": 85.5,
+"name": "换手未异常放大"
+},
+{
 "factor": "amihud_20",
-"contrib": 0.0269,
-"pct": 71.9,
+"contrib": 0.0273,
+"pct": 72.3,
 "name": "非流动性溢价"
 },
 {
-"factor": "vol_20",
-"contrib": 0.0065,
-"pct": 56.5,
-"name": "20日低波动"
+"factor": "rev_20",
+"contrib": 0.0171,
+"pct": 66.5,
+"name": "20日回调"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0472,
-"pct": 83.7
+"contrib": 0.047,
+"pct": 85.9
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0173,
-"pct": 71.9
+"contrib": 0.0167,
+"pct": 72.3
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0152,
-"pct": 56.5
+"contrib": -0.0163,
+"pct": 57.9
 },
 {
 "factor": "mom_250_20",
 "name": "长期超跌",
-"contrib": -0.0123,
-"pct": 85.0
+"contrib": -0.0139,
+"pct": 83.2
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0114,
-"pct": 51.1
+"contrib": 0.0115,
+"pct": 50.3
 }
 ],
-"pe_ttm": 20.5,
-"pb": 2.38,
-"total_mv_yi": 53.5,
+"pe_ttm": 19.82,
+"pb": 2.3,
+"total_mv_yi": 51.7,
 "mv_bucket": null,
 "feat_ranks": {
-"rev_1": 0.4891,
-"rev_5": 0.4478,
-"rev_20": 0.556,
-"mom_250_20": 0.8497,
-"vol_20": 0.5654,
-"vol_60": 0.5061,
-"ivol_20": 0.8372,
-"maxret_20": 0.7333,
-"amihud_20": 0.7192,
-"turn_20": 0.5449,
-"turn_5": 0.5109,
-"abn_turn": 0.8484,
-"vol_ratio_5": 0.4828,
-"pv_corr_20": 0.6454,
-"ovn_20": 0.6822,
-"intra_20": 0.623,
-"gap_1": 0.4579,
-"close_pos_1": 0.8901,
-"dist_ma20": 0.5516,
-"high52": 0.9002,
-"limit_up_5": 0.5215,
-"ep": 0.7953,
-"bp": 0.4958,
-"roe": 0.8348,
+"rev_1": 0.7369,
+"rev_5": 0.5182,
+"rev_20": 0.6646,
+"mom_250_20": 0.8323,
+"vol_20": 0.5791,
+"vol_60": 0.5112,
+"ivol_20": 0.8591,
+"maxret_20": 0.7217,
+"amihud_20": 0.7231,
+"turn_20": 0.5502,
+"turn_5": 0.5026,
+"abn_turn": 0.8548,
+"vol_ratio_5": 0.4133,
+"pv_corr_20": 0.7312,
+"ovn_20": 0.596,
+"intra_20": 0.6976,
+"gap_1": 0.2619,
+"close_pos_1": 0.6491,
+"dist_ma20": 0.6206,
+"high52": 0.9045,
+"limit_up_5": 0.5219,
+"ep": 0.8054,
+"bp": 0.5044,
+"roe": 0.8338,
 "e_growth": null,
 "e_revision": null,
-"size": 0.5789,
-"ind_mom_20": 0.9647,
-"rel_ind_20": 0.1901,
-"ind_mom_60": 0.872,
-"rel_ind_60": 0.0973
+"size": 0.5831,
+"ind_mom_20": 0.8834,
+"rel_ind_20": 0.2031,
+"ind_mom_60": 0.8905,
+"rel_ind_60": 0.0614
 }
 },
 "sz300845": {
 "code": "sz300845",
 "name": "捷安高科",
 "industry": "计算机",
-"value": 97.5,
-"short_model": 86.4,
-"total_base": 94.0,
-"price": 10.9,
-"pct_today": -0.0037,
+"value": 93.4,
+"short_model": 50.1,
+"total_base": 74.9,
+"price": 9.42,
+"pct_today": -0.1358,
 "suspended": false,
-"ret_since_pick": -0.0037,
+"ret_since_pick": -0.1389,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "intra_20",
-"contrib": 0.1024,
-"pct": 92.3,
+"contrib": 0.1186,
+"pct": 98.9,
 "name": "日内未追高"
 },
-{
-"factor": "pv_corr_20",
-"contrib": 0.0807,
-"pct": 91.8,
-"name": "量价背离"
-},
-{
-"factor": "rev_20",
-"contrib": 0.0365,
-"pct": 85.2,
-"name": "20日回调"
-},
-{
-"factor": "amihud_20",
-"contrib": 0.0216,
-"pct": 67.6,
-"name": "非流动性溢价"
-},
-{
-"factor": "vol_20",
-"contrib": 0.0081,
-"pct": 58.1,
-"name": "20日低波动"
-},
-{
-"factor": "ivol_20",
-"contrib": 0.0074,
-"pct": 55.6,
-"name": "低特质波动"
-}
-],
-"reasons_short": [
-{
-"factor": "amihud_20",
-"name": "非流动性溢价",
-"contrib": 0.016,
-"pct": 67.6
-},
-{
-"factor": "vol_20",
-"name": "20日低波动",
-"contrib": -0.016,
-"pct": 58.1
-},
-{
-"factor": "rev_20",
-"name": "20日回调",
-"contrib": 0.0147,
-"pct": 85.2
-},
-{
-"factor": "rev_1",
-"name": "昨日回调",
-"contrib": 0.0131,
-"pct": 72.9
-},
-{
-"factor": "limit_up_5",
-"name": "近5日无涨停",
-"contrib": -0.0126,
-"pct": 52.1
-}
-],
-"pe_ttm": 60.49,
-"pb": 2.82,
-"total_mv_yi": 22.4,
-"mv_bucket": null,
-"feat_ranks": {
-"rev_1": 0.7291,
-"rev_5": 0.8801,
-"rev_20": 0.8519,
-"mom_250_20": 0.14,
-"vol_20": 0.5814,
-"vol_60": 0.343,
-"ivol_20": 0.5559,
-"maxret_20": 0.7233,
-"amihud_20": 0.6762,
-"turn_20": 0.2703,
-"turn_5": 0.1786,
-"abn_turn": 0.5635,
-"vol_ratio_5": 0.51,
-"pv_corr_20": 0.9183,
-"ovn_20": 0.8653,
-"intra_20": 0.9229,
-"gap_1": 0.8279,
-"close_pos_1": 0.7281,
-"dist_ma20": 0.846,
-"high52": 0.2631,
-"limit_up_5": 0.5215,
-"ep": 0.5001,
-"bp": 0.3932,
-"roe": 0.5257,
-"e_growth": null,
-"e_revision": null,
-"size": 0.9305,
-"ind_mom_20": 0.9647,
-"rel_ind_20": 0.0459,
-"ind_mom_60": 0.872,
-"rel_ind_60": 0.1565
-}
-},
-"sz002106": {
-"code": "sz002106",
-"name": "莱宝高科",
-"industry": "电子",
-"value": 83.6,
-"short_model": 97.7,
-"total_base": 92.2,
-"price": 8.38,
-"pct_today": 0.0084,
-"suspended": false,
-"ret_since_pick": 0.0084,
-"is_st": false,
-"reasons_value": [
-{
-"factor": "ivol_20",
-"contrib": 0.0618,
-"pct": 96.8,
-"name": "低特质波动"
-},
-{
-"factor": "abn_turn",
-"contrib": 0.0455,
-"pct": 92.2,
-"name": "换手未异常放大"
-},
-{
-"factor": "vol_20",
-"contrib": 0.0215,
-"pct": 71.8,
-"name": "20日低波动"
-},
-{
-"factor": "pv_corr_20",
-"contrib": 0.0197,
-"pct": 60.2,
-"name": "量价背离"
-},
-{
-"factor": "intra_20",
-"contrib": -0.018,
-"pct": 42.6,
-"name": "日内未追高"
-},
-{
-"factor": "amihud_20",
-"contrib": 0.0144,
-"pct": 61.7,
-"name": "非流动性溢价"
-}
-],
-"reasons_short": [
-{
-"factor": "ivol_20",
-"name": "低特质波动",
-"contrib": 0.0605,
-"pct": 96.8
-},
-{
-"factor": "vol_20",
-"name": "20日低波动",
-"contrib": -0.0235,
-"pct": 71.8
-},
-{
-"factor": "bp",
-"name": "账面市值比 B/P",
-"contrib": 0.0168,
-"pct": 88.1
-},
-{
-"factor": "vol_60",
-"name": "60日低波动",
-"contrib": 0.0112,
-"pct": 71.5
-},
-{
-"factor": "intra_20",
-"name": "日内未追高",
-"contrib": 0.0105,
-"pct": 42.6
-}
-],
-"pe_ttm": 43.36,
-"pb": 1.05,
-"total_mv_yi": 59.1,
-"mv_bucket": null,
-"feat_ranks": {
-"rev_1": 0.4514,
-"rev_5": 0.4772,
-"rev_20": 0.5288,
-"mom_250_20": 0.4846,
-"vol_20": 0.7178,
-"vol_60": 0.715,
-"ivol_20": 0.9682,
-"maxret_20": 0.7443,
-"amihud_20": 0.6172,
-"turn_20": 0.7371,
-"turn_5": 0.8124,
-"abn_turn": 0.9222,
-"vol_ratio_5": 0.6404,
-"pv_corr_20": 0.602,
-"ovn_20": 0.2216,
-"intra_20": 0.4257,
-"gap_1": 0.3359,
-"close_pos_1": 0.29,
-"dist_ma20": 0.505,
-"high52": 0.6985,
-"limit_up_5": 0.5215,
-"ep": 0.5751,
-"bp": 0.8813,
-"roe": 0.4046,
-"e_growth": null,
-"e_revision": null,
-"size": 0.5345,
-"ind_mom_20": 0.0548,
-"rel_ind_20": 0.7817,
-"ind_mom_60": 0.0548,
-"rel_ind_60": 0.4613
-}
-},
-"sz002605": {
-"code": "sz002605",
-"name": "姚记科技",
-"industry": "传媒",
-"value": 91.9,
-"short_model": 69.9,
-"total_base": 83.4,
-"price": 14.04,
-"pct_today": 0.0189,
-"suspended": false,
-"ret_since_pick": 0.0189,
-"is_st": false,
-"reasons_value": [
 {
 "factor": "pv_corr_20",
 "contrib": 0.096,
@@ -867,599 +633,839 @@
 "name": "量价背离"
 },
 {
+"factor": "rev_20",
+"contrib": 0.0487,
+"pct": 96.9,
+"name": "20日回调"
+},
+{
+"factor": "ivol_20",
+"contrib": -0.0369,
+"pct": 22.0,
+"name": "低特质波动"
+},
+{
+"factor": "amihud_20",
+"contrib": 0.0251,
+"pct": 70.5,
+"name": "非流动性溢价"
+},
+{
+"factor": "vol_20",
+"contrib": -0.0239,
+"pct": 25.8,
+"name": "20日低波动"
+}
+],
+"reasons_short": [
+{
+"factor": "ivol_20",
+"name": "低特质波动",
+"contrib": -0.0545,
+"pct": 22.0
+},
+{
+"factor": "turn_5",
+"name": "5日低换手",
+"contrib": -0.0249,
+"pct": 11.1
+},
+{
+"factor": "rev_20",
+"name": "20日回调",
+"contrib": 0.0218,
+"pct": 96.9
+},
+{
+"factor": "vol_20",
+"name": "20日低波动",
+"contrib": 0.0196,
+"pct": 25.8
+},
+{
+"factor": "amihud_20",
+"name": "非流动性溢价",
+"contrib": 0.0184,
+"pct": 70.5
+}
+],
+"pe_ttm": 52.28,
+"pb": 2.43,
+"total_mv_yi": 19.4,
+"mv_bucket": null,
+"feat_ranks": {
+"rev_1": 0.9995,
+"rev_5": 0.9878,
+"rev_20": 0.9694,
+"mom_250_20": 0.1397,
+"vol_20": 0.2585,
+"vol_60": 0.2736,
+"ivol_20": 0.2203,
+"maxret_20": 0.823,
+"amihud_20": 0.7052,
+"turn_20": 0.2446,
+"turn_5": 0.1111,
+"abn_turn": 0.5105,
+"vol_ratio_5": 0.0277,
+"pv_corr_20": 0.9978,
+"ovn_20": 0.8352,
+"intra_20": 0.9895,
+"gap_1": 0.2803,
+"close_pos_1": 0.7555,
+"dist_ma20": 0.9869,
+"high52": 0.4081,
+"limit_up_5": 0.5219,
+"ep": 0.5235,
+"bp": 0.471,
+"roe": 0.5241,
+"e_growth": null,
+"e_revision": null,
+"size": 0.9549,
+"ind_mom_20": 0.8834,
+"rel_ind_20": 0.0129,
+"ind_mom_60": 0.8905,
+"rel_ind_60": 0.0492
+}
+},
+"sz002106": {
+"code": "sz002106",
+"name": "莱宝高科",
+"industry": "电子",
+"value": 80.4,
+"short_model": 96.2,
+"total_base": 90.2,
+"price": 8.26,
+"pct_today": -0.0143,
+"suspended": false,
+"ret_since_pick": -0.006,
+"is_st": false,
+"reasons_value": [
+{
+"factor": "ivol_20",
+"contrib": 0.062,
+"pct": 96.9,
+"name": "低特质波动"
+},
+{
+"factor": "abn_turn",
+"contrib": 0.0461,
+"pct": 92.8,
+"name": "换手未异常放大"
+},
+{
+"factor": "vol_20",
+"contrib": 0.0217,
+"pct": 71.9,
+"name": "20日低波动"
+},
+{
+"factor": "amihud_20",
+"contrib": 0.0142,
+"pct": 61.6,
+"name": "非流动性溢价"
+},
+{
 "factor": "intra_20",
-"contrib": 0.0472,
-"pct": 69.5,
+"contrib": -0.0138,
+"pct": 44.3,
+"name": "日内未追高"
+},
+{
+"factor": "pv_corr_20",
+"contrib": 0.0122,
+"pct": 56.3,
+"name": "量价背离"
+}
+],
+"reasons_short": [
+{
+"factor": "ivol_20",
+"name": "低特质波动",
+"contrib": 0.0609,
+"pct": 96.9
+},
+{
+"factor": "vol_20",
+"name": "20日低波动",
+"contrib": -0.0236,
+"pct": 71.9
+},
+{
+"factor": "bp",
+"name": "账面市值比 B/P",
+"contrib": 0.0168,
+"pct": 88.2
+},
+{
+"factor": "turn_5",
+"name": "5日低换手",
+"contrib": 0.0107,
+"pct": 83.4
+},
+{
+"factor": "intra_20",
+"name": "日内未追高",
+"contrib": 0.0106,
+"pct": 44.3
+}
+],
+"pe_ttm": 42.74,
+"pb": 1.04,
+"total_mv_yi": 58.3,
+"mv_bucket": null,
+"feat_ranks": {
+"rev_1": 0.4511,
+"rev_5": 0.4775,
+"rev_20": 0.5248,
+"mom_250_20": 0.4846,
+"vol_20": 0.7193,
+"vol_60": 0.7135,
+"ivol_20": 0.9692,
+"maxret_20": 0.7336,
+"amihud_20": 0.6159,
+"turn_20": 0.7427,
+"turn_5": 0.8342,
+"abn_turn": 0.9276,
+"vol_ratio_5": 0.4376,
+"pv_corr_20": 0.5633,
+"ovn_20": 0.2102,
+"intra_20": 0.4431,
+"gap_1": 0.5061,
+"close_pos_1": 0.402,
+"dist_ma20": 0.495,
+"high52": 0.6929,
+"limit_up_5": 0.5219,
+"ep": 0.5721,
+"bp": 0.8822,
+"roe": 0.4047,
+"e_growth": null,
+"e_revision": null,
+"size": 0.532,
+"ind_mom_20": 0.0548,
+"rel_ind_20": 0.7991,
+"ind_mom_60": 0.0548,
+"rel_ind_60": 0.4597
+}
+},
+"sz002605": {
+"code": "sz002605",
+"name": "姚记科技",
+"industry": "传媒",
+"value": 84.3,
+"short_model": 69.9,
+"total_base": 80.0,
+"price": 13.92,
+"pct_today": -0.0085,
+"suspended": false,
+"ret_since_pick": 0.0102,
+"is_st": false,
+"reasons_value": [
+{
+"factor": "pv_corr_20",
+"contrib": 0.0948,
+"pct": 99.2,
+"name": "量价背离"
+},
+{
+"factor": "intra_20",
+"contrib": 0.0229,
+"pct": 59.5,
 "name": "日内未追高"
 },
 {
 "factor": "rev_20",
-"contrib": 0.0317,
-"pct": 80.6,
+"contrib": 0.0193,
+"pct": 68.7,
 "name": "20日回调"
 },
 {
 "factor": "abn_turn",
-"contrib": 0.0189,
-"pct": 67.6,
+"contrib": 0.0185,
+"pct": 67.2,
 "name": "换手未异常放大"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0165,
-"pct": 63.4,
+"contrib": 0.0157,
+"pct": 62.8,
 "name": "非流动性溢价"
 },
 {
 "factor": "ivol_20",
-"contrib": -0.0095,
-"pct": 42.8,
+"contrib": -0.0088,
+"pct": 43.3,
 "name": "低特质波动"
 }
 ],
 "reasons_short": [
 {
-"factor": "gap_1",
-"name": "今日跳空",
-"contrib": -0.0158,
-"pct": 3.6
-},
-{
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0145,
-"pct": 72.6
+"contrib": 0.0152,
+"pct": 72.1
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0135,
-"pct": 51.2
-},
-{
-"factor": "intra_20",
-"name": "日内未追高",
-"contrib": 0.0113,
-"pct": 69.5
+"contrib": 0.011,
+"pct": 49.2
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0108,
-"pct": 63.4
+"contrib": 0.0107,
+"pct": 62.8
+},
+{
+"factor": "intra_20",
+"name": "日内未追高",
+"contrib": 0.0095,
+"pct": 59.5
+},
+{
+"factor": "turn_20",
+"name": "20日低换手",
+"contrib": -0.0094,
+"pct": 66.7
 }
 ],
-"pe_ttm": 15.49,
-"pb": 1.56,
-"total_mv_yi": 58.7,
+"pe_ttm": 15.35,
+"pb": 1.55,
+"total_mv_yi": 58.2,
 "mv_bucket": null,
 "feat_ranks": {
-"rev_1": 0.2468,
-"rev_5": 0.9455,
-"rev_20": 0.8061,
-"mom_250_20": 0.6703,
-"vol_20": 0.5076,
-"vol_60": 0.6247,
-"ivol_20": 0.4284,
-"maxret_20": 0.7978,
-"amihud_20": 0.6344,
-"turn_20": 0.6679,
-"turn_5": 0.5123,
-"abn_turn": 0.6755,
-"vol_ratio_5": 0.0485,
-"pv_corr_20": 0.9976,
-"ovn_20": 0.1514,
-"intra_20": 0.6951,
-"gap_1": 0.0356,
-"close_pos_1": 0.0729,
-"dist_ma20": 0.8546,
-"high52": 0.6357,
-"limit_up_5": 0.5215,
-"ep": 0.8792,
-"bp": 0.7261,
-"roe": 0.7894,
+"rev_1": 0.3713,
+"rev_5": 0.9235,
+"rev_20": 0.6866,
+"mom_250_20": 0.7258,
+"vol_20": 0.5012,
+"vol_60": 0.6256,
+"ivol_20": 0.4331,
+"maxret_20": 0.7874,
+"amihud_20": 0.6278,
+"turn_20": 0.6667,
+"turn_5": 0.4916,
+"abn_turn": 0.6715,
+"vol_ratio_5": 0.822,
+"pv_corr_20": 0.9916,
+"ovn_20": 0.1667,
+"intra_20": 0.5946,
+"gap_1": 0.2937,
+"close_pos_1": 0.3506,
+"dist_ma20": 0.7754,
+"high52": 0.6258,
+"limit_up_5": 0.5219,
+"ep": 0.882,
+"bp": 0.7208,
+"roe": 0.7918,
 "e_growth": null,
 "e_revision": null,
-"size": 0.5402,
-"ind_mom_20": 0.1235,
-"rel_ind_20": 0.3549,
-"ind_mom_60": 0.7165,
-"rel_ind_60": 0.4589
+"size": 0.5327,
+"ind_mom_20": 0.1517,
+"rel_ind_20": 0.4563,
+"ind_mom_60": 0.7351,
+"rel_ind_60": 0.4399
 }
 },
 "sh688307": {
 "code": "sh688307",
 "name": "中润光学",
 "industry": "电子",
-"value": 92.0,
-"short_model": 63.9,
-"total_base": 81.0,
-"price": 28.18,
-"pct_today": 0.0126,
+"value": 91.6,
+"short_model": 55.1,
+"total_base": 77.1,
+"price": 26.77,
+"pct_today": -0.05,
 "suspended": false,
-"ret_since_pick": 0.0126,
+"ret_since_pick": -0.0381,
 "is_st": false,
 "reasons_value": [
 {
-"factor": "pv_corr_20",
-"contrib": 0.0814,
-"pct": 92.2,
-"name": "量价背离"
-},
-{
 "factor": "intra_20",
-"contrib": 0.0778,
-"pct": 82.1,
+"contrib": 0.0846,
+"pct": 84.9,
 "name": "日内未追高"
 },
 {
+"factor": "pv_corr_20",
+"contrib": 0.0778,
+"pct": 90.3,
+"name": "量价背离"
+},
+{
 "factor": "rev_20",
-"contrib": 0.0278,
-"pct": 76.9,
+"contrib": 0.0339,
+"pct": 82.8,
 "name": "20日回调"
 },
 {
-"factor": "abn_turn",
-"contrib": 0.0193,
-"pct": 67.9,
-"name": "换手未异常放大"
-},
-{
 "factor": "vol_20",
-"contrib": -0.0193,
-"pct": 30.5,
+"contrib": -0.0216,
+"pct": 28.2,
 "name": "20日低波动"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0178,
-"pct": 64.5,
+"contrib": 0.0203,
+"pct": 66.6,
 "name": "非流动性溢价"
+},
+{
+"factor": "abn_turn",
+"contrib": 0.0185,
+"pct": 67.2,
+"name": "换手未异常放大"
 }
 ],
 "reasons_short": [
 {
-"factor": "limit_up_5",
-"name": "近5日无涨停",
-"contrib": -0.0195,
-"pct": 52.1
+"factor": "gap_1",
+"name": "今日跳空",
+"contrib": -0.0222,
+"pct": 6.5
 },
 {
-"factor": "amihud_20",
-"name": "非流动性溢价",
-"contrib": 0.0136,
-"pct": 64.5
+"factor": "limit_up_5",
+"name": "近5日无涨停",
+"contrib": -0.0185,
+"pct": 52.2
+},
+{
+"factor": "rev_1",
+"name": "昨日回调",
+"contrib": 0.0141,
+"pct": 90.8
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": -0.0134,
-"pct": 25.5
+"contrib": -0.014,
+"pct": 26.5
 },
 {
-"factor": "vol_60",
-"name": "60日低波动",
-"contrib": -0.013,
-"pct": 16.9
-},
-{
-"factor": "pv_corr_20",
-"name": "量价背离",
-"contrib": 0.0109,
-"pct": 92.2
+"factor": "amihud_20",
+"name": "非流动性溢价",
+"contrib": 0.0134,
+"pct": 66.6
 }
 ],
-"pe_ttm": 40.9,
-"pb": 3.76,
-"total_mv_yi": 35.2,
+"pe_ttm": 38.85,
+"pb": 3.57,
+"total_mv_yi": 33.5,
 "mv_bucket": null,
 "feat_ranks": {
-"rev_1": 0.3626,
-"rev_5": 0.3301,
-"rev_20": 0.7686,
-"mom_250_20": 0.308,
-"vol_20": 0.3047,
-"vol_60": 0.169,
-"ivol_20": 0.4785,
-"maxret_20": 0.4974,
-"amihud_20": 0.6454,
-"turn_20": 0.3393,
-"turn_5": 0.2146,
-"abn_turn": 0.6788,
-"vol_ratio_5": 0.5585,
-"pv_corr_20": 0.9219,
-"ovn_20": 0.8085,
-"intra_20": 0.8212,
-"gap_1": 0.8159,
-"close_pos_1": 0.7155,
-"dist_ma20": 0.6051,
-"high52": 0.9558,
-"limit_up_5": 0.5215,
-"ep": 0.5911,
-"bp": 0.2552,
-"roe": 0.7544,
+"rev_1": 0.9078,
+"rev_5": 0.5827,
+"rev_20": 0.8275,
+"mom_250_20": 0.28,
+"vol_20": 0.2819,
+"vol_60": 0.1669,
+"ivol_20": 0.4479,
+"maxret_20": 0.4797,
+"amihud_20": 0.6656,
+"turn_20": 0.3373,
+"turn_5": 0.2449,
+"abn_turn": 0.672,
+"vol_ratio_5": 0.903,
+"pv_corr_20": 0.9032,
+"ovn_20": 0.6906,
+"intra_20": 0.8493,
+"gap_1": 0.0652,
+"close_pos_1": 0.7402,
+"dist_ma20": 0.7465,
+"high52": 0.9608,
+"limit_up_5": 0.5219,
+"ep": 0.599,
+"bp": 0.2652,
+"roe": 0.7543,
 "e_growth": null,
 "e_revision": null,
-"size": 0.7622,
+"size": 0.7729,
 "ind_mom_20": 0.0548,
-"rel_ind_20": 0.5195,
+"rel_ind_20": 0.4267,
 "ind_mom_60": 0.0548,
-"rel_ind_60": 0.294
+"rel_ind_60": 0.2563
 }
 },
 "sh600037": {
 "code": "sh600037",
 "name": "歌华有线",
 "industry": "传媒",
-"value": 72.9,
-"short_model": 92.1,
-"total_base": 84.8,
-"price": 5.97,
-"pct_today": 0.0153,
+"value": 64.1,
+"short_model": 81.0,
+"total_base": 75.8,
+"price": 6.06,
+"pct_today": 0.0151,
 "suspended": false,
-"ret_since_pick": 0.0153,
+"ret_since_pick": 0.0306,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "ivol_20",
-"contrib": 0.0639,
-"pct": 98.4,
+"contrib": 0.0588,
+"pct": 94.5,
 "name": "低特质波动"
 },
 {
-"factor": "vol_20",
-"contrib": 0.0366,
-"pct": 87.0,
-"name": "20日低波动"
-},
-{
 "factor": "intra_20",
-"contrib": -0.0267,
-"pct": 39.0,
+"contrib": -0.0417,
+"pct": 32.8,
 "name": "日内未追高"
 },
 {
+"factor": "vol_20",
+"contrib": 0.0357,
+"pct": 86.1,
+"name": "20日低波动"
+},
+{
 "factor": "pv_corr_20",
-"contrib": 0.0228,
-"pct": 61.8,
+"contrib": 0.0285,
+"pct": 64.8,
 "name": "量价背离"
 },
 {
-"factor": "abn_turn",
-"contrib": 0.0024,
-"pct": 52.3,
-"name": "换手未异常放大"
+"factor": "rev_20",
+"contrib": -0.0124,
+"pct": 38.1,
+"name": "20日回调"
 },
 {
-"factor": "rev_20",
-"contrib": 0.0003,
-"pct": 50.3,
-"name": "20日回调"
+"factor": "abn_turn",
+"contrib": 0.0041,
+"pct": 53.8,
+"name": "换手未异常放大"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0803,
-"pct": 98.4
+"contrib": 0.0796,
+"pct": 94.5
+},
+{
+"factor": "rev_1",
+"name": "昨日回调",
+"contrib": -0.0322,
+"pct": 10.6
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0263,
-"pct": 87.0
+"contrib": -0.0291,
+"pct": 86.1
 },
 {
-"factor": "close_pos_1",
-"name": "收盘未在高位",
-"contrib": -0.0179,
-"pct": 1.6
-},
-{
-"factor": "turn_5",
-"name": "5日低换手",
-"contrib": 0.0131,
-"pct": 80.0
+"factor": "vol_60",
+"name": "60日低波动",
+"contrib": 0.012,
+"pct": 74.5
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.013,
-"pct": 97.2
+"contrib": 0.0119,
+"pct": 97.1
 }
 ],
-"pe_ttm": 52.93,
-"pb": 0.65,
-"total_mv_yi": 83.1,
+"pe_ttm": 53.72,
+"pb": 0.66,
+"total_mv_yi": 84.3,
 "mv_bucket": null,
 "feat_ranks": {
-"rev_1": 0.307,
-"rev_5": 0.3358,
-"rev_20": 0.5032,
-"mom_250_20": 0.4326,
-"vol_20": 0.8703,
-"vol_60": 0.7491,
-"ivol_20": 0.9842,
-"maxret_20": 0.8161,
-"amihud_20": 0.4988,
-"turn_20": 0.8195,
-"turn_5": 0.8,
-"abn_turn": 0.5227,
-"vol_ratio_5": 0.5778,
-"pv_corr_20": 0.6182,
-"ovn_20": 0.1936,
-"intra_20": 0.3899,
-"gap_1": 0.7367,
-"close_pos_1": 0.0164,
-"dist_ma20": 0.4279,
-"high52": 0.2146,
-"limit_up_5": 0.5215,
-"ep": 0.5261,
-"bp": 0.9724,
-"roe": 0.339,
+"rev_1": 0.1059,
+"rev_5": 0.242,
+"rev_20": 0.3806,
+"mom_250_20": 0.4398,
+"vol_20": 0.8612,
+"vol_60": 0.7447,
+"ivol_20": 0.9453,
+"maxret_20": 0.8058,
+"amihud_20": 0.5105,
+"turn_20": 0.8273,
+"turn_5": 0.7888,
+"abn_turn": 0.5377,
+"vol_ratio_5": 0.2957,
+"pv_corr_20": 0.6479,
+"ovn_20": 0.2544,
+"intra_20": 0.3278,
+"gap_1": 0.8631,
+"close_pos_1": 0.1076,
+"dist_ma20": 0.2938,
+"high52": 0.1934,
+"limit_up_5": 0.5219,
+"ep": 0.5167,
+"bp": 0.9714,
+"roe": 0.3376,
 "e_growth": null,
 "e_revision": null,
-"size": 0.408,
-"ind_mom_20": 0.1235,
-"rel_ind_20": 0.7347,
-"ind_mom_60": 0.7165,
-"rel_ind_60": 0.4364
+"size": 0.3985,
+"ind_mom_20": 0.1517,
+"rel_ind_20": 0.7936,
+"ind_mom_60": 0.7351,
+"rel_ind_60": 0.4705
 }
 },
 "sz301091": {
 "code": "sz301091",
 "name": "深城交",
 "industry": "计算机",
-"value": 70.9,
-"short_model": 88.2,
-"total_base": 82.7,
-"price": 14.7,
-"pct_today": 0.0187,
+"value": 71.9,
+"short_model": 84.2,
+"total_base": 81.0,
+"price": 14.39,
+"pct_today": -0.0211,
 "suspended": false,
-"ret_since_pick": 0.0187,
+"ret_since_pick": -0.0028,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "ivol_20",
-"contrib": 0.0422,
+"contrib": 0.0421,
 "pct": 81.9,
 "name": "低特质波动"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0374,
-"pct": 80.6,
+"contrib": 0.0377,
+"pct": 80.8,
 "name": "非流动性溢价"
 },
 {
-"factor": "abn_turn",
-"contrib": 0.0241,
-"pct": 72.3,
-"name": "换手未异常放大"
-},
-{
 "factor": "pv_corr_20",
-"contrib": -0.021,
-"pct": 39.1,
+"contrib": -0.0259,
+"pct": 36.6,
 "name": "量价背离"
 },
 {
+"factor": "abn_turn",
+"contrib": 0.0249,
+"pct": 73.1,
+"name": "换手未异常放大"
+},
+{
 "factor": "intra_20",
-"contrib": 0.0112,
-"pct": 54.6,
+"contrib": 0.022,
+"pct": 59.1,
 "name": "日内未追高"
 },
 {
-"factor": "rev_20",
-"contrib": -0.011,
-"pct": 39.4,
-"name": "20日回调"
+"factor": "vol_20",
+"contrib": 0.0071,
+"pct": 57.2,
+"name": "20日低波动"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0458,
+"contrib": 0.0432,
 "pct": 81.9
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0386,
-"pct": 80.6
+"contrib": 0.0372,
+"pct": 80.8
 },
 {
 "factor": "mom_250_20",
 "name": "长期超跌",
-"contrib": -0.0157,
-"pct": 89.1
+"contrib": -0.0237,
+"pct": 89.6
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0149,
+"contrib": -0.0137,
 "pct": 57.2
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.012,
-"pct": 93.9
+"contrib": 0.0119,
+"pct": 94.5
 }
 ],
-"pe_ttm": 85.06,
-"pb": 3.15,
-"total_mv_yi": 77.5,
+"pe_ttm": 83.26,
+"pb": 3.08,
+"total_mv_yi": 75.9,
 "mv_bucket": null,
 "feat_ranks": {
-"rev_1": 0.2478,
-"rev_5": 0.4834,
-"rev_20": 0.3938,
-"mom_250_20": 0.8911,
-"vol_20": 0.5723,
-"vol_60": 0.4481,
-"ivol_20": 0.8195,
-"maxret_20": 0.5888,
-"amihud_20": 0.8056,
-"turn_20": 0.915,
-"turn_5": 0.9391,
-"abn_turn": 0.7235,
-"vol_ratio_5": 0.3792,
-"pv_corr_20": 0.3914,
-"ovn_20": 0.7884,
-"intra_20": 0.5463,
-"gap_1": 0.5442,
-"close_pos_1": 0.3937,
-"dist_ma20": 0.4097,
-"high52": 0.608,
-"limit_up_5": 0.5215,
-"ep": 0.4378,
-"bp": 0.3317,
-"roe": 0.4746,
+"rev_1": 0.5493,
+"rev_5": 0.4443,
+"rev_20": 0.4859,
+"mom_250_20": 0.8964,
+"vol_20": 0.5719,
+"vol_60": 0.4499,
+"ivol_20": 0.8189,
+"maxret_20": 0.5686,
+"amihud_20": 0.8077,
+"turn_20": 0.92,
+"turn_5": 0.9446,
+"abn_turn": 0.7308,
+"vol_ratio_5": 0.4183,
+"pv_corr_20": 0.3655,
+"ovn_20": 0.779,
+"intra_20": 0.5908,
+"gap_1": 0.3049,
+"close_pos_1": 0.8394,
+"dist_ma20": 0.463,
+"high52": 0.6094,
+"limit_up_5": 0.5219,
+"ep": 0.4372,
+"bp": 0.3323,
+"roe": 0.4733,
 "e_growth": null,
 "e_revision": null,
-"size": 0.4341,
-"ind_mom_20": 0.9647,
-"rel_ind_20": 0.2935,
-"ind_mom_60": 0.872,
-"rel_ind_60": 0.1147
+"size": 0.4346,
+"ind_mom_20": 0.8834,
+"rel_ind_20": 0.3696,
+"ind_mom_60": 0.8905,
+"rel_ind_60": 0.109
 }
 },
 "sz300226": {
 "code": "sz300226",
 "name": "上海钢联",
 "industry": "计算机",
-"value": 69.2,
-"short_model": 82.8,
-"total_base": 78.2,
-"price": 14.83,
-"pct_today": 0.0178,
+"value": 70.6,
+"short_model": 81.9,
+"total_base": 79.2,
+"price": 14.57,
+"pct_today": -0.0175,
 "suspended": false,
-"ret_since_pick": 0.0178,
+"ret_since_pick": 0.0,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "ivol_20",
-"contrib": 0.065,
-"pct": 99.2,
+"contrib": 0.0649,
+"pct": 99.1,
 "name": "低特质波动"
 },
 {
-"factor": "intra_20",
-"contrib": -0.0586,
-"pct": 25.8,
-"name": "日内未追高"
+"factor": "abn_turn",
+"contrib": 0.0439,
+"pct": 90.7,
+"name": "换手未异常放大"
 },
 {
-"factor": "abn_turn",
-"contrib": 0.0435,
-"pct": 90.3,
-"name": "换手未异常放大"
+"factor": "intra_20",
+"contrib": -0.0417,
+"pct": 32.8,
+"name": "日内未追高"
 },
 {
 "factor": "vol_20",
 "contrib": 0.031,
-"pct": 81.4,
+"pct": 81.3,
 "name": "20日低波动"
 },
 {
 "factor": "rev_20",
-"contrib": -0.0195,
-"pct": 31.2,
+"contrib": -0.0116,
+"pct": 38.8,
 "name": "20日回调"
 },
 {
-"factor": "pv_corr_20",
-"contrib": 0.0151,
-"pct": 57.8,
-"name": "量价背离"
+"factor": "amihud_20",
+"contrib": 0.0073,
+"pct": 55.9,
+"name": "非流动性溢价"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0647,
-"pct": 99.2
+"contrib": 0.0641,
+"pct": 99.1
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0296,
-"pct": 81.4
+"contrib": -0.0285,
+"pct": 81.3
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0115,
-"pct": 61.9
+"contrib": 0.0107,
+"pct": 66.4
 },
 {
 "factor": "turn_20",
 "name": "20日低换手",
-"contrib": -0.009,
-"pct": 71.0
+"contrib": -0.0094,
+"pct": 71.4
 },
 {
-"factor": "vol_60",
-"name": "60日低波动",
-"contrib": 0.0087,
-"pct": 51.7
+"factor": "intra_20",
+"name": "日内未追高",
+"contrib": 0.0094,
+"pct": 32.8
 }
 ],
-"pe_ttm": 26.05,
-"pb": 2.43,
-"total_mv_yi": 56.7,
+"pe_ttm": 25.6,
+"pb": 2.39,
+"total_mv_yi": 55.7,
 "mv_bucket": null,
 "feat_ranks": {
-"rev_1": 0.2624,
-"rev_5": 0.3661,
-"rev_20": 0.3117,
-"mom_250_20": 0.6396,
-"vol_20": 0.8138,
-"vol_60": 0.5166,
-"ivol_20": 0.9919,
-"maxret_20": 0.8355,
-"amihud_20": 0.554,
-"turn_20": 0.7099,
-"turn_5": 0.6192,
-"abn_turn": 0.9033,
-"vol_ratio_5": 0.7366,
-"pv_corr_20": 0.5783,
-"ovn_20": 0.2576,
-"intra_20": 0.2579,
-"gap_1": 0.1547,
-"close_pos_1": 0.4116,
-"dist_ma20": 0.281,
-"high52": 0.4994,
-"limit_up_5": 0.5215,
-"ep": 0.7182,
-"bp": 0.4848,
-"roe": 0.7598,
+"rev_1": 0.4996,
+"rev_5": 0.5167,
+"rev_20": 0.3877,
+"mom_250_20": 0.6336,
+"vol_20": 0.8134,
+"vol_60": 0.5198,
+"ivol_20": 0.9912,
+"maxret_20": 0.8275,
+"amihud_20": 0.5592,
+"turn_20": 0.7136,
+"turn_5": 0.6639,
+"abn_turn": 0.9068,
+"vol_ratio_5": 0.9092,
+"pv_corr_20": 0.5351,
+"ovn_20": 0.2525,
+"intra_20": 0.328,
+"gap_1": 0.2707,
+"close_pos_1": 0.7314,
+"dist_ma20": 0.3473,
+"high52": 0.4957,
+"limit_up_5": 0.5219,
+"ep": 0.7194,
+"bp": 0.4819,
+"roe": 0.76,
 "e_growth": null,
 "e_revision": null,
-"size": 0.5526,
-"ind_mom_20": 0.9647,
-"rel_ind_20": 0.3771,
-"ind_mom_60": 0.872,
-"rel_ind_60": 0.392
+"size": 0.5511,
+"ind_mom_20": 0.8834,
+"rel_ind_20": 0.4907,
+"ind_mom_60": 0.8905,
+"rel_ind_60": 0.4057
 }
 },
 "sz300241": {
 "code": "sz300241",
 "name": "瑞丰光电",
 "industry": "电子",
-"value": 98.5,
-"short_model": 99.3,
-"total_base": 99.7,
-"price": 4.67,
-"pct_today": 0.0065,
+"value": 98.2,
+"short_model": 97.8,
+"total_base": 99.2,
+"price": 4.6,
+"pct_today": -0.015,
 "suspended": false,
-"ret_since_pick": 0.0065,
+"ret_since_pick": -0.0086,
 "is_st": false,
 "reasons_value": [
+{
+"factor": "pv_corr_20",
+"contrib": 0.069,
+"pct": 85.8,
+"name": "量价背离"
+},
 {
 "factor": "ivol_20",
 "contrib": 0.066,
@@ -1467,32 +1473,26 @@
 "name": "低特质波动"
 },
 {
-"factor": "pv_corr_20",
-"contrib": 0.0556,
-"pct": 78.8,
-"name": "量价背离"
-},
-{
 "factor": "abn_turn",
-"contrib": 0.0525,
-"pct": 98.7,
+"contrib": 0.0527,
+"pct": 98.9,
 "name": "换手未异常放大"
 },
 {
 "factor": "intra_20",
-"contrib": 0.0386,
-"pct": 65.9,
+"contrib": 0.0303,
+"pct": 62.5,
 "name": "日内未追高"
 },
 {
 "factor": "vol_20",
-"contrib": 0.0283,
-"pct": 78.6,
+"contrib": 0.0287,
+"pct": 79.0,
 "name": "20日低波动"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0247,
+"contrib": 0.0248,
 "pct": 70.2,
 "name": "非流动性溢价"
 }
@@ -1501,119 +1501,119 @@
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0591,
+"contrib": 0.0609,
 "pct": 100.0
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0261,
-"pct": 78.6
-},
-{
-"factor": "bp",
-"name": "账面市值比 B/P",
-"contrib": 0.0141,
-"pct": 77.6
+"contrib": -0.0262,
+"pct": 79.0
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.014,
+"contrib": 0.0138,
 "pct": 70.2
+},
+{
+"factor": "bp",
+"name": "账面市值比 B/P",
+"contrib": 0.0137,
+"pct": 77.5
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0122,
-"pct": 60.1
+"contrib": 0.0126,
+"pct": 58.5
 }
 ],
-"pe_ttm": 29.24,
-"pb": 1.4,
-"total_mv_yi": 33.5,
+"pe_ttm": 28.8,
+"pb": 1.38,
+"total_mv_yi": 33.0,
 "mv_bucket": null,
 "feat_ranks": {
-"rev_1": 0.4977,
-"rev_5": 0.6482,
-"rev_20": 0.6599,
-"mom_250_20": 0.3431,
-"vol_20": 0.7858,
-"vol_60": 0.7723,
-"ivol_20": 0.9998,
-"maxret_20": 0.7082,
-"amihud_20": 0.7018,
-"turn_20": 0.6094,
-"turn_5": 0.6009,
-"abn_turn": 0.9871,
-"vol_ratio_5": 0.3049,
-"pv_corr_20": 0.7882,
-"ovn_20": 0.4303,
-"intra_20": 0.6593,
-"gap_1": 0.4123,
-"close_pos_1": 0.3552,
-"dist_ma20": 0.602,
-"high52": 0.4323,
-"limit_up_5": 0.5215,
-"ep": 0.6847,
-"bp": 0.7757,
-"roe": 0.5333,
+"rev_1": 0.4595,
+"rev_5": 0.6687,
+"rev_20": 0.6304,
+"mom_250_20": 0.3606,
+"vol_20": 0.7905,
+"vol_60": 0.7696,
+"ivol_20": 1.0,
+"maxret_20": 0.6945,
+"amihud_20": 0.7021,
+"turn_20": 0.6161,
+"turn_5": 0.5848,
+"abn_turn": 0.9888,
+"vol_ratio_5": 0.2475,
+"pv_corr_20": 0.8576,
+"ovn_20": 0.3989,
+"intra_20": 0.6252,
+"gap_1": 0.6026,
+"close_pos_1": 0.308,
+"dist_ma20": 0.5693,
+"high52": 0.4303,
+"limit_up_5": 0.5219,
+"ep": 0.6867,
+"bp": 0.7747,
+"roe": 0.5327,
 "e_growth": null,
 "e_revision": null,
-"size": 0.7837,
+"size": 0.78,
 "ind_mom_20": 0.0548,
-"rel_ind_20": 0.6683,
+"rel_ind_20": 0.7069,
 "ind_mom_60": 0.0548,
-"rel_ind_60": 0.7467
+"rel_ind_60": 0.7394
 }
 },
 "sz300148": {
 "code": "sz300148",
 "name": "天舟文化",
 "industry": "传媒",
-"value": 90.8,
-"short_model": 96.4,
-"total_base": 95.8,
-"price": 2.94,
-"pct_today": 0.0138,
+"value": 89.2,
+"short_model": 95.4,
+"total_base": 93.8,
+"price": 2.9,
+"pct_today": -0.0136,
 "suspended": false,
-"ret_since_pick": 0.0138,
+"ret_since_pick": 0.0,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "ivol_20",
-"contrib": 0.0581,
-"pct": 94.0,
+"contrib": 0.0585,
+"pct": 94.3,
 "name": "低特质波动"
 },
 {
 "factor": "intra_20",
-"contrib": 0.0567,
-"pct": 73.4,
+"contrib": 0.048,
+"pct": 69.8,
 "name": "日内未追高"
 },
 {
-"factor": "rev_20",
-"contrib": 0.0289,
-"pct": 77.9,
-"name": "20日回调"
-},
-{
 "factor": "amihud_20",
-"contrib": 0.0262,
-"pct": 71.4,
+"contrib": 0.0259,
+"pct": 71.2,
 "name": "非流动性溢价"
 },
 {
+"factor": "rev_20",
+"contrib": 0.025,
+"pct": 74.2,
+"name": "20日回调"
+},
+{
 "factor": "abn_turn",
-"contrib": 0.0176,
-"pct": 66.3,
+"contrib": 0.0195,
+"pct": 68.1,
 "name": "换手未异常放大"
 },
 {
 "factor": "vol_20",
-"contrib": 0.0101,
-"pct": 60.2,
+"contrib": 0.0111,
+"pct": 61.2,
 "name": "20日低波动"
 }
 ],
@@ -1621,107 +1621,107 @@
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0544,
-"pct": 94.0
+"contrib": 0.0538,
+"pct": 94.3
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0196,
-"pct": 71.4
+"contrib": 0.019,
+"pct": 71.2
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0192,
-"pct": 60.2
+"contrib": -0.0184,
+"pct": 61.2
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0123,
-"pct": 37.8
+"contrib": 0.0126,
+"pct": 38.1
 },
 {
 "factor": "intra_20",
 "name": "日内未追高",
-"contrib": 0.0092,
-"pct": 73.4
+"contrib": 0.0097,
+"pct": 69.8
 }
 ],
-"pe_ttm": 40.46,
-"pb": 2.31,
-"total_mv_yi": 24.9,
+"pe_ttm": 39.91,
+"pb": 2.28,
+"total_mv_yi": 24.6,
 "mv_bucket": null,
 "feat_ranks": {
-"rev_1": 0.3337,
-"rev_5": 0.8815,
-"rev_20": 0.7791,
-"mom_250_20": 0.5913,
-"vol_20": 0.6017,
-"vol_60": 0.4765,
-"ivol_20": 0.9403,
-"maxret_20": 0.696,
-"amihud_20": 0.7137,
-"turn_20": 0.3906,
-"turn_5": 0.3784,
-"abn_turn": 0.6633,
-"vol_ratio_5": 0.734,
-"pv_corr_20": 0.4828,
-"ovn_20": 0.3092,
-"intra_20": 0.734,
-"gap_1": 0.5619,
-"close_pos_1": 0.3473,
-"dist_ma20": 0.8135,
-"high52": 0.6025,
-"limit_up_5": 0.5215,
-"ep": 0.5939,
-"bp": 0.5157,
-"roe": 0.5853,
+"rev_1": 0.4423,
+"rev_5": 0.825,
+"rev_20": 0.7415,
+"mom_250_20": 0.5786,
+"vol_20": 0.6123,
+"vol_60": 0.4795,
+"ivol_20": 0.9431,
+"maxret_20": 0.682,
+"amihud_20": 0.7117,
+"turn_20": 0.4009,
+"turn_5": 0.3808,
+"abn_turn": 0.6811,
+"vol_ratio_5": 0.6063,
+"pv_corr_20": 0.5134,
+"ovn_20": 0.2513,
+"intra_20": 0.6983,
+"gap_1": 0.1243,
+"close_pos_1": 0.4118,
+"dist_ma20": 0.7516,
+"high52": 0.5953,
+"limit_up_5": 0.5219,
+"ep": 0.5906,
+"bp": 0.5101,
+"roe": 0.5855,
 "e_growth": null,
 "e_revision": null,
-"size": 0.8985,
-"ind_mom_20": 0.1235,
-"rel_ind_20": 0.402,
-"ind_mom_60": 0.7165,
-"rel_ind_60": 0.3638
+"size": 0.8957,
+"ind_mom_20": 0.1517,
+"rel_ind_20": 0.3679,
+"ind_mom_60": 0.7351,
+"rel_ind_60": 0.3808
 }
 },
 "sh603999": {
 "code": "sh603999",
 "name": "读者传媒",
 "industry": "传媒",
-"value": 97.7,
-"short_model": 91.9,
-"total_base": 97.0,
-"price": 5.35,
-"pct_today": 0.0229,
+"value": 97.3,
+"short_model": 96.9,
+"total_base": 98.7,
+"price": 5.28,
+"pct_today": -0.0131,
 "suspended": false,
-"ret_since_pick": 0.0229,
+"ret_since_pick": 0.0096,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "pv_corr_20",
-"contrib": 0.073,
-"pct": 87.8,
+"contrib": 0.0848,
+"pct": 94.0,
 "name": "量价背离"
 },
 {
 "factor": "ivol_20",
-"contrib": 0.0569,
-"pct": 93.1,
+"contrib": 0.057,
+"pct": 93.2,
 "name": "低特质波动"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0469,
-"pct": 88.3,
+"contrib": 0.0456,
+"pct": 87.2,
 "name": "非流动性溢价"
 },
 {
 "factor": "intra_20",
-"contrib": 0.0361,
-"pct": 64.9,
+"contrib": 0.031,
+"pct": 62.8,
 "name": "日内未追高"
 },
 {
@@ -1732,8 +1732,8 @@
 },
 {
 "factor": "vol_20",
-"contrib": 0.0146,
-"pct": 64.8,
+"contrib": 0.0151,
+"pct": 65.3,
 "name": "20日低波动"
 }
 ],
@@ -1741,70 +1741,70 @@
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0474,
-"pct": 93.1
+"contrib": 0.0479,
+"pct": 93.2
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0345,
-"pct": 88.3
-},
-{
-"factor": "rev_1",
-"name": "昨日回调",
-"contrib": -0.0225,
-"pct": 19.0
+"contrib": 0.0347,
+"pct": 87.2
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.019,
-"pct": 64.8
+"contrib": -0.0183,
+"pct": 65.3
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0139,
-"pct": 75.5
+"contrib": 0.0158,
+"pct": 75.6
+},
+{
+"factor": "turn_5",
+"name": "5日低换手",
+"contrib": 0.0132,
+"pct": 59.8
 }
 ],
-"pe_ttm": 45.21,
-"pb": 1.47,
-"total_mv_yi": 30.8,
+"pe_ttm": 44.62,
+"pb": 1.45,
+"total_mv_yi": 30.4,
 "mv_bucket": null,
 "feat_ranks": {
-"rev_1": 0.19,
-"rev_5": 0.4199,
-"rev_20": 0.5816,
-"mom_250_20": 0.4889,
-"vol_20": 0.6476,
-"vol_60": 0.2638,
-"ivol_20": 0.9305,
-"maxret_20": 0.8493,
-"amihud_20": 0.883,
-"turn_20": 0.7187,
-"turn_5": 0.6161,
-"abn_turn": 0.7691,
-"vol_ratio_5": 0.2259,
-"pv_corr_20": 0.8785,
-"ovn_20": 0.6626,
-"intra_20": 0.6492,
-"gap_1": 0.6675,
-"close_pos_1": 0.2879,
-"dist_ma20": 0.49,
-"high52": 0.3593,
-"limit_up_5": 0.5215,
-"ep": 0.5662,
-"bp": 0.7552,
-"roe": 0.4507,
+"rev_1": 0.4324,
+"rev_5": 0.3939,
+"rev_20": 0.5626,
+"mom_250_20": 0.4965,
+"vol_20": 0.6527,
+"vol_60": 0.2696,
+"ivol_20": 0.9317,
+"maxret_20": 0.8435,
+"amihud_20": 0.872,
+"turn_20": 0.7174,
+"turn_5": 0.5982,
+"abn_turn": 0.7692,
+"vol_ratio_5": 0.3416,
+"pv_corr_20": 0.9396,
+"ovn_20": 0.6732,
+"intra_20": 0.628,
+"gap_1": 0.2686,
+"close_pos_1": 0.489,
+"dist_ma20": 0.4749,
+"high52": 0.3563,
+"limit_up_5": 0.5219,
+"ep": 0.5626,
+"bp": 0.7556,
+"roe": 0.4499,
 "e_growth": null,
 "e_revision": null,
-"size": 0.8214,
-"ind_mom_20": 0.1235,
-"rel_ind_20": 0.6735,
-"ind_mom_60": 0.7165,
-"rel_ind_60": 0.3339
+"size": 0.817,
+"ind_mom_20": 0.1517,
+"rel_ind_20": 0.6187,
+"ind_mom_60": 0.7351,
+"rel_ind_60": 0.2783
 }
 }
 },
@@ -1820,493 +1820,13 @@
 "code": "sh603681",
 "name": "永冠新材",
 "industry": "基础化工",
-"value": 96.2,
-"short_model": 99.1,
-"total_base": 99.4,
-"price": 12.12,
-"pct_today": 0.0,
+"value": 91.5,
+"short_model": 98.9,
+"total_base": 97.7,
+"price": 11.9,
+"pct_today": -0.0182,
 "suspended": false,
-"ret_since_pick": -0.0811,
-"is_st": false,
-"reasons_value": [
-{
-"factor": "pv_corr_20",
-"contrib": 0.0802,
-"pct": 91.6,
-"name": "量价背离"
-},
-{
-"factor": "intra_20",
-"contrib": 0.0645,
-"pct": 76.6,
-"name": "日内未追高"
-},
-{
-"factor": "ivol_20",
-"contrib": 0.0532,
-"pct": 90.3,
-"name": "低特质波动"
-},
-{
-"factor": "abn_turn",
-"contrib": 0.0425,
-"pct": 89.4,
-"name": "换手未异常放大"
-},
-{
-"factor": "amihud_20",
-"contrib": 0.0417,
-"pct": 84.0,
-"name": "非流动性溢价"
-},
-{
-"factor": "rev_20",
-"contrib": 0.0162,
-"pct": 65.6,
-"name": "20日回调"
-}
-],
-"reasons_short": [
-{
-"factor": "ivol_20",
-"name": "低特质波动",
-"contrib": 0.0478,
-"pct": 90.3
-},
-{
-"factor": "amihud_20",
-"name": "非流动性溢价",
-"contrib": 0.0276,
-"pct": 84.0
-},
-{
-"factor": "bp",
-"name": "账面市值比 B/P",
-"contrib": 0.0217,
-"pct": 94.1
-},
-{
-"factor": "vol_20",
-"name": "20日低波动",
-"contrib": -0.0145,
-"pct": 55.7
-},
-{
-"factor": "rev_1",
-"name": "昨日回调",
-"contrib": 0.014,
-"pct": 65.3
-}
-],
-"pe_ttm": 21.2,
-"pb": 0.82,
-"total_mv_yi": 28.8,
-"mv_bucket": 0,
-"feat_ranks": {
-"rev_1": 0.653,
-"rev_5": 0.7927,
-"rev_20": 0.6563,
-"mom_250_20": 0.6896,
-"vol_20": 0.5568,
-"vol_60": 0.5727,
-"ivol_20": 0.9028,
-"maxret_20": 0.3857,
-"amihud_20": 0.8405,
-"turn_20": 0.6578,
-"turn_5": 0.6164,
-"abn_turn": 0.8937,
-"vol_ratio_5": 0.2292,
-"pv_corr_20": 0.916,
-"ovn_20": 0.8197,
-"intra_20": 0.7665,
-"gap_1": 0.4815,
-"close_pos_1": 0.7009,
-"dist_ma20": 0.6779,
-"high52": 0.7453,
-"limit_up_5": 0.5215,
-"ep": 0.7859,
-"bp": 0.9413,
-"roe": 0.4827,
-"e_growth": null,
-"e_revision": null,
-"size": 0.8494,
-"ind_mom_20": 0.2577,
-"rel_ind_20": 0.4029,
-"ind_mom_60": 0.3083,
-"rel_ind_60": 0.158
-}
-},
-"sz300658": {
-"code": "sz300658",
-"name": "延江股份",
-"industry": "美容护理",
-"value": 97.1,
-"short_model": 98.4,
-"total_base": 99.6,
-"price": 6.34,
-"pct_today": 0.0016,
-"suspended": false,
-"ret_since_pick": -0.1096,
-"is_st": false,
-"reasons_value": [
-{
-"factor": "intra_20",
-"contrib": 0.0926,
-"pct": 88.3,
-"name": "日内未追高"
-},
-{
-"factor": "pv_corr_20",
-"contrib": 0.0787,
-"pct": 90.8,
-"name": "量价背离"
-},
-{
-"factor": "amihud_20",
-"contrib": 0.0451,
-"pct": 86.8,
-"name": "非流动性溢价"
-},
-{
-"factor": "abn_turn",
-"contrib": 0.0416,
-"pct": 88.6,
-"name": "换手未异常放大"
-},
-{
-"factor": "ivol_20",
-"contrib": 0.0359,
-"pct": 77.2,
-"name": "低特质波动"
-},
-{
-"factor": "rev_20",
-"contrib": 0.0267,
-"pct": 75.8,
-"name": "20日回调"
-}
-],
-"reasons_short": [
-{
-"factor": "ivol_20",
-"name": "低特质波动",
-"contrib": 0.038,
-"pct": 77.2
-},
-{
-"factor": "amihud_20",
-"name": "非流动性溢价",
-"contrib": 0.0354,
-"pct": 86.8
-},
-{
-"factor": "mom_250_20",
-"name": "长期超跌",
-"contrib": -0.0177,
-"pct": 88.3
-},
-{
-"factor": "bp",
-"name": "账面市值比 B/P",
-"contrib": 0.015,
-"pct": 72.0
-},
-{
-"factor": "pv_corr_20",
-"name": "量价背离",
-"contrib": 0.0123,
-"pct": 90.8
-}
-],
-"pe_ttm": 36.22,
-"pb": 1.58,
-"total_mv_yi": 21.1,
-"mv_bucket": 0,
-"feat_ranks": {
-"rev_1": 0.6147,
-"rev_5": 0.8462,
-"rev_20": 0.7576,
-"mom_250_20": 0.8825,
-"vol_20": 0.3976,
-"vol_60": 0.5603,
-"ivol_20": 0.772,
-"maxret_20": 0.3773,
-"amihud_20": 0.8684,
-"turn_20": 0.3307,
-"turn_5": 0.2588,
-"abn_turn": 0.8859,
-"vol_ratio_5": 0.2944,
-"pv_corr_20": 0.9083,
-"ovn_20": 0.9224,
-"intra_20": 0.8825,
-"gap_1": 0.4999,
-"close_pos_1": 0.569,
-"dist_ma20": 0.8281,
-"high52": 0.9967,
-"limit_up_5": 0.5215,
-"ep": 0.624,
-"bp": 0.7196,
-"roe": 0.5109,
-"e_growth": null,
-"e_revision": null,
-"size": 0.9444,
-"ind_mom_20": 0.6392,
-"rel_ind_20": 0.1894,
-"ind_mom_60": 0.5719,
-"rel_ind_60": 0.0545
-}
-},
-"sh600475": {
-"code": "sh600475",
-"name": "华光环能",
-"industry": "公用事业",
-"value": 52.5,
-"short_model": 69.2,
-"total_base": 59.7,
-"price": 10.17,
-"pct_today": -0.0145,
-"suspended": false,
-"ret_since_pick": -0.0755,
-"is_st": false,
-"reasons_value": [
-{
-"factor": "pv_corr_20",
-"contrib": -0.0512,
-"pct": 23.4,
-"name": "量价背离"
-},
-{
-"factor": "intra_20",
-"contrib": 0.0305,
-"pct": 62.6,
-"name": "日内未追高"
-},
-{
-"factor": "amihud_20",
-"contrib": 0.0266,
-"pct": 71.7,
-"name": "非流动性溢价"
-},
-{
-"factor": "ivol_20",
-"contrib": -0.0218,
-"pct": 33.5,
-"name": "低特质波动"
-},
-{
-"factor": "abn_turn",
-"contrib": 0.017,
-"pct": 65.8,
-"name": "换手未异常放大"
-},
-{
-"factor": "rev_20",
-"contrib": 0.0103,
-"pct": 59.9,
-"name": "20日回调"
-}
-],
-"reasons_short": [
-{
-"factor": "bp",
-"name": "账面市值比 B/P",
-"contrib": 0.0174,
-"pct": 85.9
-},
-{
-"factor": "ivol_20",
-"name": "低特质波动",
-"contrib": -0.0168,
-"pct": 33.5
-},
-{
-"factor": "rev_1",
-"name": "昨日回调",
-"contrib": 0.0162,
-"pct": 89.4
-},
-{
-"factor": "amihud_20",
-"name": "非流动性溢价",
-"contrib": 0.0121,
-"pct": 71.7
-},
-{
-"factor": "mom_250_20",
-"name": "长期超跌",
-"contrib": -0.0113,
-"pct": 81.6
-}
-],
-"pe_ttm": 24.94,
-"pb": 1.13,
-"total_mv_yi": 96.7,
-"mv_bucket": 3,
-"feat_ranks": {
-"rev_1": 0.8942,
-"rev_5": 0.6193,
-"rev_20": 0.5992,
-"mom_250_20": 0.8155,
-"vol_20": 0.4035,
-"vol_60": 0.661,
-"ivol_20": 0.3352,
-"maxret_20": 0.1502,
-"amihud_20": 0.7173,
-"turn_20": 0.8216,
-"turn_5": 0.872,
-"abn_turn": 0.6578,
-"vol_ratio_5": 0.8474,
-"pv_corr_20": 0.2345,
-"ovn_20": 0.5955,
-"intra_20": 0.6258,
-"gap_1": 0.724,
-"close_pos_1": 0.6605,
-"dist_ma20": 0.6242,
-"high52": 0.7811,
-"limit_up_5": 0.5215,
-"ep": 0.7324,
-"bp": 0.8589,
-"roe": 0.5185,
-"e_growth": null,
-"e_revision": null,
-"size": 0.3625,
-"ind_mom_20": 0.4614,
-"rel_ind_20": 0.4,
-"ind_mom_60": 0.6882,
-"rel_ind_60": 0.1671
-}
-},
-"sh601702": {
-"code": "sh601702",
-"name": "华峰铝业",
-"industry": "有色金属",
-"value": 97.1,
-"short_model": 78.0,
-"total_base": 93.4,
-"price": 10.72,
-"pct_today": -0.0074,
-"suspended": false,
-"ret_since_pick": -0.053,
-"is_st": false,
-"reasons_value": [
-{
-"factor": "pv_corr_20",
-"contrib": 0.0535,
-"pct": 77.7,
-"name": "量价背离"
-},
-{
-"factor": "ivol_20",
-"contrib": 0.05,
-"pct": 87.8,
-"name": "低特质波动"
-},
-{
-"factor": "vol_20",
-"contrib": 0.0385,
-"pct": 88.9,
-"name": "20日低波动"
-},
-{
-"factor": "abn_turn",
-"contrib": 0.0301,
-"pct": 78.0,
-"name": "换手未异常放大"
-},
-{
-"factor": "intra_20",
-"contrib": 0.0176,
-"pct": 57.3,
-"name": "日内未追高"
-},
-{
-"factor": "rev_20",
-"contrib": 0.0144,
-"pct": 63.9,
-"name": "20日回调"
-}
-],
-"reasons_short": [
-{
-"factor": "ivol_20",
-"name": "低特质波动",
-"contrib": 0.0646,
-"pct": 87.8
-},
-{
-"factor": "mom_250_20",
-"name": "长期超跌",
-"contrib": -0.0338,
-"pct": 91.2
-},
-{
-"factor": "vol_20",
-"name": "20日低波动",
-"contrib": -0.032,
-"pct": 88.9
-},
-{
-"factor": "rev_1",
-"name": "昨日回调",
-"contrib": 0.0191,
-"pct": 81.1
-},
-{
-"factor": "bp",
-"name": "账面市值比 B/P",
-"contrib": 0.0147,
-"pct": 73.7
-}
-],
-"pe_ttm": 9.45,
-"pb": 1.53,
-"total_mv_yi": 107.0,
-"mv_bucket": 3,
-"feat_ranks": {
-"rev_1": 0.8111,
-"rev_5": 0.3707,
-"rev_20": 0.6386,
-"mom_250_20": 0.9124,
-"vol_20": 0.889,
-"vol_60": 0.8131,
-"ivol_20": 0.8785,
-"maxret_20": 0.9119,
-"amihud_20": 0.5829,
-"turn_20": 0.9508,
-"turn_5": 0.942,
-"abn_turn": 0.7796,
-"vol_ratio_5": 0.5864,
-"pv_corr_20": 0.7772,
-"ovn_20": 0.2498,
-"intra_20": 0.5728,
-"gap_1": 0.3948,
-"close_pos_1": 0.698,
-"dist_ma20": 0.5972,
-"high52": 0.8434,
-"limit_up_5": 0.5215,
-"ep": 0.9692,
-"bp": 0.7367,
-"roe": 0.9234,
-"e_growth": null,
-"e_revision": null,
-"size": 0.3294,
-"ind_mom_20": 0.3273,
-"rel_ind_20": 0.3826,
-"ind_mom_60": 0.1669,
-"rel_ind_60": 0.3542
-}
-},
-"sh603125": {
-"code": "sh603125",
-"name": "常青科技",
-"industry": "基础化工",
-"value": 96.9,
-"short_model": 93.6,
-"total_base": 98.4,
-"price": 15.47,
-"pct_today": -0.009,
-"suspended": false,
-"ret_since_pick": -0.0385,
+"ret_since_pick": -0.0978,
 "is_st": false,
 "reasons_value": [
 {
@@ -2317,33 +1837,513 @@
 },
 {
 "factor": "ivol_20",
+"contrib": 0.0534,
+"pct": 90.5,
+"name": "低特质波动"
+},
+{
+"factor": "intra_20",
+"contrib": 0.0521,
+"pct": 71.5,
+"name": "日内未追高"
+},
+{
+"factor": "abn_turn",
+"contrib": 0.0419,
+"pct": 88.8,
+"name": "换手未异常放大"
+},
+{
+"factor": "amihud_20",
+"contrib": 0.0416,
+"pct": 84.0,
+"name": "非流动性溢价"
+},
+{
+"factor": "rev_20",
+"contrib": 0.0134,
+"pct": 63.0,
+"name": "20日回调"
+}
+],
+"reasons_short": [
+{
+"factor": "ivol_20",
+"name": "低特质波动",
+"contrib": 0.0482,
+"pct": 90.5
+},
+{
+"factor": "amihud_20",
+"name": "非流动性溢价",
+"contrib": 0.0281,
+"pct": 84.0
+},
+{
+"factor": "bp",
+"name": "账面市值比 B/P",
+"contrib": 0.0193,
+"pct": 94.3
+},
+{
+"factor": "vol_20",
+"name": "20日低波动",
+"contrib": -0.0139,
+"pct": 54.8
+},
+{
+"factor": "turn_5",
+"name": "5日低换手",
+"contrib": 0.0112,
+"pct": 61.6
+}
+],
+"pe_ttm": 20.81,
+"pb": 0.81,
+"total_mv_yi": 28.3,
+"mv_bucket": 0,
+"feat_ranks": {
+"rev_1": 0.5004,
+"rev_5": 0.7765,
+"rev_20": 0.6297,
+"mom_250_20": 0.6688,
+"vol_20": 0.5485,
+"vol_60": 0.5783,
+"ivol_20": 0.9047,
+"maxret_20": 0.3694,
+"amihud_20": 0.8397,
+"turn_20": 0.6565,
+"turn_5": 0.6161,
+"abn_turn": 0.8884,
+"vol_ratio_5": 0.4895,
+"pv_corr_20": 0.8822,
+"ovn_20": 0.78,
+"intra_20": 0.715,
+"gap_1": 0.6186,
+"close_pos_1": 0.6814,
+"dist_ma20": 0.6498,
+"high52": 0.7414,
+"limit_up_5": 0.5219,
+"ep": 0.7867,
+"bp": 0.9433,
+"roe": 0.484,
+"e_growth": null,
+"e_revision": null,
+"size": 0.8467,
+"ind_mom_20": 0.2881,
+"rel_ind_20": 0.3829,
+"ind_mom_60": 0.2955,
+"rel_ind_60": 0.1805
+}
+},
+"sz300658": {
+"code": "sz300658",
+"name": "延江股份",
+"industry": "美容护理",
+"value": 96.9,
+"short_model": 99.8,
+"total_base": 99.7,
+"price": 6.16,
+"pct_today": -0.0284,
+"suspended": false,
+"ret_since_pick": -0.1348,
+"is_st": false,
+"reasons_value": [
+{
+"factor": "intra_20",
+"contrib": 0.0881,
+"pct": 86.4,
+"name": "日内未追高"
+},
+{
+"factor": "pv_corr_20",
+"contrib": 0.0754,
+"pct": 89.1,
+"name": "量价背离"
+},
+{
+"factor": "amihud_20",
+"contrib": 0.0448,
+"pct": 86.6,
+"name": "非流动性溢价"
+},
+{
+"factor": "abn_turn",
+"contrib": 0.0408,
+"pct": 87.9,
+"name": "换手未异常放大"
+},
+{
+"factor": "ivol_20",
+"contrib": 0.037,
+"pct": 78.0,
+"name": "低特质波动"
+},
+{
+"factor": "rev_20",
+"contrib": 0.028,
+"pct": 77.0,
+"name": "20日回调"
+}
+],
+"reasons_short": [
+{
+"factor": "ivol_20",
+"name": "低特质波动",
+"contrib": 0.04,
+"pct": 78.0
+},
+{
+"factor": "amihud_20",
+"name": "非流动性溢价",
+"contrib": 0.0348,
+"pct": 86.6
+},
+{
+"factor": "bp",
+"name": "账面市值比 B/P",
+"contrib": 0.0151,
+"pct": 72.9
+},
+{
+"factor": "pv_corr_20",
+"name": "量价背离",
+"contrib": 0.012,
+"pct": 89.1
+},
+{
+"factor": "rev_1",
+"name": "昨日回调",
+"contrib": 0.0113,
+"pct": 66.5
+}
+],
+"pe_ttm": 35.2,
+"pb": 1.53,
+"total_mv_yi": 20.5,
+"mv_bucket": 0,
+"feat_ranks": {
+"rev_1": 0.6645,
+"rev_5": 0.7906,
+"rev_20": 0.7697,
+"mom_250_20": 0.8488,
+"vol_20": 0.4037,
+"vol_60": 0.5616,
+"ivol_20": 0.7805,
+"maxret_20": 0.3612,
+"amihud_20": 0.8655,
+"turn_20": 0.3242,
+"turn_5": 0.2527,
+"abn_turn": 0.8786,
+"vol_ratio_5": 0.6056,
+"pv_corr_20": 0.8911,
+"ovn_20": 0.8875,
+"intra_20": 0.8638,
+"gap_1": 0.3556,
+"close_pos_1": 0.6054,
+"dist_ma20": 0.8356,
+"high52": 0.9967,
+"limit_up_5": 0.5219,
+"ep": 0.6246,
+"bp": 0.7293,
+"roe": 0.5098,
+"e_growth": null,
+"e_revision": null,
+"size": 0.9441,
+"ind_mom_20": 0.6014,
+"rel_ind_20": 0.1601,
+"ind_mom_60": 0.5488,
+"rel_ind_60": 0.0643
+}
+},
+"sh600475": {
+"code": "sh600475",
+"name": "华光环能",
+"industry": "公用事业",
+"value": 37.5,
+"short_model": 63.3,
+"total_base": 46.7,
+"price": 10.25,
+"pct_today": 0.0079,
+"suspended": false,
+"ret_since_pick": -0.0682,
+"is_st": false,
+"reasons_value": [
+{
+"factor": "pv_corr_20",
+"contrib": -0.0557,
+"pct": 21.1,
+"name": "量价背离"
+},
+{
+"factor": "amihud_20",
+"contrib": 0.0243,
+"pct": 69.8,
+"name": "非流动性溢价"
+},
+{
+"factor": "ivol_20",
+"contrib": -0.0185,
+"pct": 36.0,
+"name": "低特质波动"
+},
+{
+"factor": "abn_turn",
+"contrib": 0.0171,
+"pct": 65.8,
+"name": "换手未异常放大"
+},
+{
+"factor": "intra_20",
+"contrib": -0.0146,
+"pct": 44.0,
+"name": "日内未追高"
+},
+{
+"factor": "rev_20",
+"contrib": -0.012,
+"pct": 38.5,
+"name": "20日回调"
+}
+],
+"reasons_short": [
+{
+"factor": "rev_1",
+"name": "昨日回调",
+"contrib": -0.0203,
+"pct": 17.8
+},
+{
+"factor": "bp",
+"name": "账面市值比 B/P",
+"contrib": 0.0152,
+"pct": 85.3
+},
+{
+"factor": "vol_60",
+"name": "60日低波动",
+"contrib": 0.0117,
+"pct": 66.3
+},
+{
+"factor": "mom_250_20",
+"name": "长期超跌",
+"contrib": -0.0116,
+"pct": 83.4
+},
+{
+"factor": "amihud_20",
+"name": "非流动性溢价",
+"contrib": 0.0109,
+"pct": 69.8
+}
+],
+"pe_ttm": 25.14,
+"pb": 1.14,
+"total_mv_yi": 97.5,
+"mv_bucket": 3,
+"feat_ranks": {
+"rev_1": 0.1778,
+"rev_5": 0.4142,
+"rev_20": 0.3846,
+"mom_250_20": 0.8344,
+"vol_20": 0.4104,
+"vol_60": 0.6633,
+"ivol_20": 0.3602,
+"maxret_20": 0.146,
+"amihud_20": 0.698,
+"turn_20": 0.8235,
+"turn_5": 0.8973,
+"abn_turn": 0.6581,
+"vol_ratio_5": 0.6574,
+"pv_corr_20": 0.2114,
+"ovn_20": 0.6832,
+"intra_20": 0.4398,
+"gap_1": 0.8722,
+"close_pos_1": 0.2529,
+"dist_ma20": 0.4826,
+"high52": 0.7572,
+"limit_up_5": 0.5219,
+"ep": 0.7259,
+"bp": 0.8529,
+"roe": 0.5181,
+"e_growth": null,
+"e_revision": null,
+"size": 0.3555,
+"ind_mom_20": 0.6186,
+"rel_ind_20": 0.5686,
+"ind_mom_60": 0.7067,
+"rel_ind_60": 0.218
+}
+},
+"sh601702": {
+"code": "sh601702",
+"name": "华峰铝业",
+"industry": "有色金属",
+"value": 94.5,
+"short_model": 59.8,
+"total_base": 84.9,
+"price": 10.84,
+"pct_today": 0.0112,
+"suspended": false,
+"ret_since_pick": -0.0424,
+"is_st": false,
+"reasons_value": [
+{
+"factor": "pv_corr_20",
+"contrib": 0.0512,
+"pct": 76.5,
+"name": "量价背离"
+},
+{
+"factor": "ivol_20",
 "contrib": 0.0435,
 "pct": 82.9,
 "name": "低特质波动"
 },
 {
+"factor": "vol_20",
+"contrib": 0.0379,
+"pct": 88.3,
+"name": "20日低波动"
+},
+{
 "factor": "abn_turn",
-"contrib": 0.042,
-"pct": 88.9,
+"contrib": 0.0301,
+"pct": 78.0,
 "name": "换手未异常放大"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0366,
-"pct": 79.9,
+"contrib": 0.0112,
+"pct": 59.2,
 "name": "非流动性溢价"
 },
 {
 "factor": "intra_20",
-"contrib": 0.0327,
-"pct": 63.5,
+"contrib": -0.0024,
+"pct": 49.0,
 "name": "日内未追高"
+}
+],
+"reasons_short": [
+{
+"factor": "ivol_20",
+"name": "低特质波动",
+"contrib": 0.0696,
+"pct": 82.9
 },
 {
 "factor": "vol_20",
-"contrib": 0.0205,
-"pct": 70.7,
+"name": "20日低波动",
+"contrib": -0.0369,
+"pct": 88.3
+},
+{
+"factor": "rev_1",
+"name": "昨日回调",
+"contrib": -0.0282,
+"pct": 14.0
+},
+{
+"factor": "mom_250_20",
+"name": "长期超跌",
+"contrib": -0.0275,
+"pct": 91.1
+},
+{
+"factor": "bp",
+"name": "账面市值比 B/P",
+"contrib": 0.0138,
+"pct": 72.1
+}
+],
+"pe_ttm": 9.56,
+"pb": 1.55,
+"total_mv_yi": 108.2,
+"mv_bucket": 3,
+"feat_ranks": {
+"rev_1": 0.1404,
+"rev_5": 0.3026,
+"rev_20": 0.5012,
+"mom_250_20": 0.9105,
+"vol_20": 0.8829,
+"vol_60": 0.8102,
+"ivol_20": 0.8292,
+"maxret_20": 0.9123,
+"amihud_20": 0.5917,
+"turn_20": 0.9537,
+"turn_5": 0.9548,
+"abn_turn": 0.7795,
+"vol_ratio_5": 0.4331,
+"pv_corr_20": 0.7654,
+"ovn_20": 0.377,
+"intra_20": 0.49,
+"gap_1": 0.9329,
+"close_pos_1": 0.3348,
+"dist_ma20": 0.4305,
+"high52": 0.8176,
+"limit_up_5": 0.5219,
+"ep": 0.9693,
+"bp": 0.7208,
+"roe": 0.9238,
+"e_growth": null,
+"e_revision": null,
+"size": 0.3221,
+"ind_mom_20": 0.5839,
+"rel_ind_20": 0.44,
+"ind_mom_60": 0.2441,
+"rel_ind_60": 0.3622
+}
+},
+"sh603125": {
+"code": "sh603125",
+"name": "常青科技",
+"industry": "基础化工",
+"value": 94.2,
+"short_model": 89.6,
+"total_base": 96.1,
+"price": 15.22,
+"pct_today": -0.0162,
+"suspended": false,
+"ret_since_pick": -0.0541,
+"is_st": false,
+"reasons_value": [
+{
+"factor": "pv_corr_20",
+"contrib": 0.0644,
+"pct": 83.4,
+"name": "量价背离"
+},
+{
+"factor": "ivol_20",
+"contrib": 0.0475,
+"pct": 86.0,
+"name": "低特质波动"
+},
+{
+"factor": "abn_turn",
+"contrib": 0.0418,
+"pct": 88.7,
+"name": "换手未异常放大"
+},
+{
+"factor": "amihud_20",
+"contrib": 0.0385,
+"pct": 81.4,
+"name": "非流动性溢价"
+},
+{
+"factor": "vol_20",
+"contrib": 0.02,
+"pct": 70.2,
 "name": "20日低波动"
+},
+{
+"factor": "intra_20",
+"contrib": 0.0167,
+"pct": 56.9,
+"name": "日内未追高"
 }
 ],
 "reasons_short": [
@@ -2351,238 +2351,238 @@
 "factor": "ivol_20",
 "name": "低特质波动",
 "contrib": 0.0431,
-"pct": 82.9
+"pct": 86.0
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0297,
-"pct": 79.9
+"contrib": 0.0306,
+"pct": 81.4
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.023,
-"pct": 70.7
-},
-{
-"factor": "rev_1",
-"name": "昨日回调",
-"contrib": 0.0137,
-"pct": 82.8
+"contrib": -0.0219,
+"pct": 70.2
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0135,
-"pct": 92.7
+"contrib": 0.0109,
+"pct": 94.2
+},
+{
+"factor": "turn_20",
+"name": "20日低换手",
+"contrib": -0.0095,
+"pct": 93.9
 }
 ],
-"pe_ttm": 27.29,
-"pb": 2.4,
-"total_mv_yi": 62.6,
+"pe_ttm": 26.84,
+"pb": 2.36,
+"total_mv_yi": 61.6,
 "mv_bucket": 2,
 "feat_ranks": {
-"rev_1": 0.8282,
-"rev_5": 0.4368,
-"rev_20": 0.5154,
-"mom_250_20": 0.3486,
-"vol_20": 0.7068,
-"vol_60": 0.6257,
-"ivol_20": 0.8293,
-"maxret_20": 0.5998,
-"amihud_20": 0.7989,
-"turn_20": 0.937,
-"turn_5": 0.9274,
-"abn_turn": 0.8892,
-"vol_ratio_5": 0.4255,
-"pv_corr_20": 0.8823,
-"ovn_20": 0.7445,
-"intra_20": 0.6351,
-"gap_1": 0.4743,
-"close_pos_1": 0.7473,
-"dist_ma20": 0.4169,
-"high52": 0.6804,
-"limit_up_5": 0.5215,
-"ep": 0.7018,
-"bp": 0.4911,
-"roe": 0.7376,
+"rev_1": 0.4777,
+"rev_5": 0.5244,
+"rev_20": 0.4603,
+"mom_250_20": 0.3472,
+"vol_20": 0.7019,
+"vol_60": 0.6266,
+"ivol_20": 0.86,
+"maxret_20": 0.5798,
+"amihud_20": 0.8139,
+"turn_20": 0.9388,
+"turn_5": 0.9419,
+"abn_turn": 0.8875,
+"vol_ratio_5": 0.7817,
+"pv_corr_20": 0.8337,
+"ovn_20": 0.7468,
+"intra_20": 0.5688,
+"gap_1": 0.6886,
+"close_pos_1": 0.4493,
+"dist_ma20": 0.4441,
+"high52": 0.6788,
+"limit_up_5": 0.5219,
+"ep": 0.7027,
+"bp": 0.4888,
+"roe": 0.7378,
 "e_growth": null,
 "e_revision": null,
-"size": 0.5129,
-"ind_mom_20": 0.2577,
-"rel_ind_20": 0.5828,
-"ind_mom_60": 0.3083,
-"rel_ind_60": 0.3566
+"size": 0.5113,
+"ind_mom_20": 0.2881,
+"rel_ind_20": 0.5951,
+"ind_mom_60": 0.2955,
+"rel_ind_60": 0.3409
 }
 },
 "sz002986": {
 "code": "sz002986",
 "name": "宇新股份",
 "industry": "石油石化",
-"value": 95.5,
-"short_model": 99.5,
+"value": 90.0,
+"short_model": 97.2,
 "total_base": null,
-"price": 8.27,
-"pct_today": 0.0024,
+"price": 8.3,
+"pct_today": 0.0036,
 "suspended": false,
-"ret_since_pick": -0.0613,
+"ret_since_pick": -0.0579,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "pv_corr_20",
-"contrib": 0.0695,
-"pct": 86.0,
+"contrib": 0.0713,
+"pct": 87.0,
 "name": "量价背离"
 },
 {
 "factor": "ivol_20",
-"contrib": 0.0601,
-"pct": 95.5,
+"contrib": 0.0599,
+"pct": 95.4,
 "name": "低特质波动"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0547,
-"pct": 94.7,
+"contrib": 0.0536,
+"pct": 93.7,
 "name": "非流动性溢价"
 },
 {
 "factor": "abn_turn",
-"contrib": 0.0401,
-"pct": 87.2,
+"contrib": 0.0397,
+"pct": 86.8,
 "name": "换手未异常放大"
-},
-{
-"factor": "intra_20",
-"contrib": 0.0321,
-"pct": 63.3,
-"name": "日内未追高"
 },
 {
 "factor": "vol_20",
 "contrib": 0.0206,
 "pct": 70.8,
 "name": "20日低波动"
+},
+{
+"factor": "intra_20",
+"contrib": -0.0055,
+"pct": 47.7,
+"name": "日内未追高"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0502,
-"pct": 95.5
+"contrib": 0.0514,
+"pct": 95.4
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0358,
-"pct": 94.7
+"contrib": 0.0388,
+"pct": 93.7
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0215,
+"contrib": -0.0217,
 "pct": 70.8
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0183,
-"pct": 94.5
+"contrib": 0.0177,
+"pct": 94.6
 },
 {
 "factor": "rev_1",
 "name": "昨日回调",
-"contrib": 0.0142,
-"pct": 58.9
+"contrib": -0.0134,
+"pct": 22.9
 }
 ],
-"pe_ttm": 23.08,
+"pe_ttm": 23.16,
 "pb": 0.8,
-"total_mv_yi": 31.4,
-"mv_bucket": 0,
+"total_mv_yi": 31.6,
+"mv_bucket": 1,
 "feat_ranks": {
-"rev_1": 0.5889,
-"rev_5": 0.5558,
-"rev_20": 0.6628,
-"mom_250_20": 0.4154,
-"vol_20": 0.708,
-"vol_60": 0.8236,
-"ivol_20": 0.9549,
-"maxret_20": 0.7032,
-"amihud_20": 0.9465,
-"turn_20": 0.7834,
-"turn_5": 0.683,
-"abn_turn": 0.872,
-"vol_ratio_5": 0.4365,
-"pv_corr_20": 0.8603,
-"ovn_20": 0.3479,
-"intra_20": 0.6325,
-"gap_1": 0.6216,
-"close_pos_1": 0.1954,
-"dist_ma20": 0.5819,
-"high52": 0.6832,
-"limit_up_5": 0.5214,
-"ep": 0.7607,
-"bp": 0.9452,
-"roe": 0.4624,
+"rev_1": 0.2287,
+"rev_5": 0.4089,
+"rev_20": 0.5184,
+"mom_250_20": 0.4726,
+"vol_20": 0.7083,
+"vol_60": 0.8216,
+"ivol_20": 0.9539,
+"maxret_20": 0.6894,
+"amihud_20": 0.9374,
+"turn_20": 0.7843,
+"turn_5": 0.7016,
+"abn_turn": 0.8679,
+"vol_ratio_5": 0.591,
+"pv_corr_20": 0.8696,
+"ovn_20": 0.3063,
+"intra_20": 0.4773,
+"gap_1": 0.3527,
+"close_pos_1": 0.1554,
+"dist_ma20": 0.4537,
+"high52": 0.6571,
+"limit_up_5": 0.5217,
+"ep": 0.7541,
+"bp": 0.9457,
+"roe": 0.4608,
 "e_growth": null,
 "e_revision": null,
-"size": 0.8128,
-"ind_mom_20": 0.3461,
-"rel_ind_20": 0.3547,
-"ind_mom_60": 0.5316,
-"rel_ind_60": 0.1133
+"size": 0.7991,
+"ind_mom_20": 0.6371,
+"rel_ind_20": 0.398,
+"ind_mom_60": 0.5559,
+"rel_ind_60": 0.1183
 }
 },
 "sh603150": {
 "code": "sh603150",
 "name": "万朗磁塑",
 "industry": "家用电器",
-"value": 83.9,
-"short_model": 92.1,
-"total_base": 91.0,
-"price": 35.29,
-"pct_today": 0.0118,
+"value": 78.4,
+"short_model": 97.3,
+"total_base": 90.9,
+"price": 34.18,
+"pct_today": -0.0315,
 "suspended": false,
-"ret_since_pick": -0.0831,
+"ret_since_pick": -0.112,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "intra_20",
-"contrib": 0.0915,
-"pct": 87.8,
+"contrib": 0.0866,
+"pct": 85.8,
 "name": "日内未追高"
 },
 {
 "factor": "pv_corr_20",
-"contrib": 0.077,
-"pct": 89.9,
+"contrib": 0.0748,
+"pct": 88.8,
 "name": "量价背离"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0409,
-"pct": 83.4,
+"contrib": 0.042,
+"pct": 84.3,
 "name": "非流动性溢价"
 },
 {
 "factor": "rev_20",
-"contrib": 0.0223,
-"pct": 71.5,
+"contrib": 0.0202,
+"pct": 69.4,
 "name": "20日回调"
 },
 {
 "factor": "vol_20",
-"contrib": -0.0185,
-"pct": 31.3,
+"contrib": -0.0202,
+"pct": 29.6,
 "name": "20日低波动"
 },
 {
 "factor": "abn_turn",
-"contrib": 0.0124,
-"pct": 61.5,
+"contrib": 0.0122,
+"pct": 61.3,
 "name": "换手未异常放大"
 }
 ],
@@ -2590,239 +2590,239 @@
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0389,
-"pct": 83.4
+"contrib": 0.0375,
+"pct": 84.3
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0149,
-"pct": 67.7
+"contrib": 0.0147,
+"pct": 68.2
+},
+{
+"factor": "rev_1",
+"name": "昨日回调",
+"contrib": 0.0131,
+"pct": 71.8
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0118,
-"pct": 47.7
+"contrib": 0.0115,
+"pct": 47.5
 },
 {
-"factor": "limit_up_5",
-"name": "近5日无涨停",
-"contrib": -0.0108,
-"pct": 52.1
-},
-{
-"factor": "ivol_20",
-"name": "低特质波动",
-"contrib": 0.0106,
-"pct": 55.9
+"factor": "mom_250_20",
+"name": "长期超跌",
+"contrib": 0.0112,
+"pct": 22.4
 }
 ],
-"pe_ttm": 40.55,
-"pb": 1.73,
-"total_mv_yi": 30.2,
+"pe_ttm": 39.28,
+"pb": 1.67,
+"total_mv_yi": 29.2,
 "mv_bucket": 0,
 "feat_ranks": {
-"rev_1": 0.3769,
-"rev_5": 0.6955,
-"rev_20": 0.7151,
-"mom_250_20": 0.2048,
-"vol_20": 0.3133,
-"vol_60": 0.3765,
-"ivol_20": 0.5595,
-"maxret_20": 0.2622,
-"amihud_20": 0.8338,
-"turn_20": 0.5444,
-"turn_5": 0.4772,
-"abn_turn": 0.6151,
-"vol_ratio_5": 0.6371,
-"pv_corr_20": 0.8995,
-"ovn_20": 0.9446,
-"intra_20": 0.878,
-"gap_1": 0.3867,
-"close_pos_1": 0.2014,
-"dist_ma20": 0.6411,
-"high52": 0.7477,
-"limit_up_5": 0.5215,
-"ep": 0.5936,
-"bp": 0.6773,
-"roe": 0.5066,
+"rev_1": 0.7176,
+"rev_5": 0.6546,
+"rev_20": 0.6945,
+"mom_250_20": 0.2245,
+"vol_20": 0.2955,
+"vol_60": 0.3775,
+"ivol_20": 0.5495,
+"maxret_20": 0.2535,
+"amihud_20": 0.8426,
+"turn_20": 0.5418,
+"turn_5": 0.4754,
+"abn_turn": 0.613,
+"vol_ratio_5": 0.5311,
+"pv_corr_20": 0.888,
+"ovn_20": 0.9484,
+"intra_20": 0.8576,
+"gap_1": 0.2122,
+"close_pos_1": 0.7706,
+"dist_ma20": 0.6916,
+"high52": 0.7557,
+"limit_up_5": 0.5219,
+"ep": 0.5974,
+"bp": 0.6824,
+"roe": 0.5053,
 "e_growth": null,
 "e_revision": null,
-"size": 0.8318,
-"ind_mom_20": 0.6516,
-"rel_ind_20": 0.1958,
-"ind_mom_60": 0.917,
-"rel_ind_60": 0.006
+"size": 0.8345,
+"ind_mom_20": 0.5599,
+"rel_ind_20": 0.2446,
+"ind_mom_60": 0.8455,
+"rel_ind_60": 0.0074
 }
 },
 "sz301329": {
 "code": "sz301329",
 "name": "信音电子",
 "industry": "电子",
-"value": 95.0,
-"short_model": 98.2,
+"value": 95.6,
+"short_model": 99.7,
 "total_base": null,
-"price": 14.49,
-"pct_today": 0.0098,
+"price": 14.2,
+"pct_today": -0.02,
 "suspended": false,
-"ret_since_pick": -0.0615,
+"ret_since_pick": -0.0803,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "intra_20",
-"contrib": 0.0599,
-"pct": 74.7,
+"contrib": 0.0612,
+"pct": 75.3,
 "name": "日内未追高"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0597,
-"pct": 98.7,
+"contrib": 0.0596,
+"pct": 98.6,
 "name": "非流动性溢价"
 },
 {
 "factor": "ivol_20",
-"contrib": 0.0588,
-"pct": 94.6,
+"contrib": 0.0592,
+"pct": 94.8,
 "name": "低特质波动"
 },
 {
-"factor": "abn_turn",
-"contrib": 0.049,
-"pct": 95.5,
-"name": "换手未异常放大"
-},
-{
 "factor": "pv_corr_20",
-"contrib": 0.0449,
-"pct": 73.3,
+"contrib": 0.0513,
+"pct": 76.6,
 "name": "量价背离"
 },
 {
-"factor": "vol_20",
-"contrib": 0.0087,
-"pct": 58.8,
-"name": "20日低波动"
+"factor": "abn_turn",
+"contrib": 0.0496,
+"pct": 96.0,
+"name": "换手未异常放大"
+},
+{
+"factor": "rev_20",
+"contrib": 0.0114,
+"pct": 61.0,
+"name": "20日回调"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0466,
-"pct": 94.6
+"contrib": 0.0467,
+"pct": 94.8
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0402,
-"pct": 98.7
+"contrib": 0.0404,
+"pct": 98.6
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0136,
-"pct": 58.8
-},
-{
-"factor": "turn_5",
-"name": "5日低换手",
-"contrib": 0.0122,
-"pct": 42.3
+"contrib": -0.0158,
+"pct": 59.3
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0113,
-"pct": 71.9
+"contrib": 0.0143,
+"pct": 72.1
+},
+{
+"factor": "turn_5",
+"name": "5日低换手",
+"contrib": 0.0132,
+"pct": 43.4
 }
 ],
-"pe_ttm": 41.75,
-"pb": 1.58,
-"total_mv_yi": 24.7,
+"pe_ttm": 40.91,
+"pb": 1.55,
+"total_mv_yi": 24.2,
 "mv_bucket": 0,
 "feat_ranks": {
-"rev_1": 0.4138,
-"rev_5": 0.7406,
-"rev_20": 0.583,
-"mom_250_20": 0.7167,
-"vol_20": 0.5883,
-"vol_60": 0.6042,
-"ivol_20": 0.9456,
-"maxret_20": 0.489,
-"amihud_20": 0.9871,
-"turn_20": 0.4095,
-"turn_5": 0.4235,
-"abn_turn": 0.9549,
-"vol_ratio_5": 0.7077,
-"pv_corr_20": 0.7328,
-"ovn_20": 0.8715,
-"intra_20": 0.7474,
-"gap_1": 0.5994,
-"close_pos_1": 0.6675,
-"dist_ma20": 0.5907,
-"high52": 0.7532,
-"limit_up_5": 0.5214,
-"ep": 0.5847,
-"bp": 0.7194,
-"roe": 0.4796,
+"rev_1": 0.5367,
+"rev_5": 0.7122,
+"rev_20": 0.6101,
+"mom_250_20": 0.7286,
+"vol_20": 0.5932,
+"vol_60": 0.6079,
+"ivol_20": 0.9482,
+"maxret_20": 0.472,
+"amihud_20": 0.9864,
+"turn_20": 0.4193,
+"turn_5": 0.4341,
+"abn_turn": 0.9596,
+"vol_ratio_5": 0.3526,
+"pv_corr_20": 0.7661,
+"ovn_20": 0.8978,
+"intra_20": 0.7525,
+"gap_1": 0.7145,
+"close_pos_1": 0.468,
+"dist_ma20": 0.5917,
+"high52": 0.7505,
+"limit_up_5": 0.5217,
+"ep": 0.5848,
+"bp": 0.7207,
+"roe": 0.4787,
 "e_growth": null,
 "e_revision": null,
-"size": 0.9022,
+"size": 0.9004,
 "ind_mom_20": 0.0547,
-"rel_ind_20": 0.7425,
+"rel_ind_20": 0.726,
 "ind_mom_60": 0.0547,
-"rel_ind_60": 0.4732
+"rel_ind_60": 0.4726
 }
 },
 "sz301028": {
 "code": "sz301028",
 "name": "鼎熔岩",
 "industry": "机械设备",
-"value": 97.4,
-"short_model": 95.0,
+"value": 96.4,
+"short_model": 98.2,
 "total_base": null,
-"price": 9.57,
-"pct_today": 0.0053,
+"price": 9.32,
+"pct_today": -0.0261,
 "suspended": false,
-"ret_since_pick": -0.0363,
+"ret_since_pick": -0.0614,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "pv_corr_20",
-"contrib": 0.0928,
-"pct": 98.1,
+"contrib": 0.0945,
+"pct": 99.0,
 "name": "量价背离"
 },
 {
 "factor": "ivol_20",
-"contrib": 0.0637,
-"pct": 98.2,
+"contrib": 0.0639,
+"pct": 98.4,
 "name": "低特质波动"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0544,
-"pct": 94.4,
+"contrib": 0.0553,
+"pct": 95.2,
 "name": "非流动性溢价"
 },
 {
 "factor": "abn_turn",
-"contrib": 0.0434,
-"pct": 90.2,
+"contrib": 0.0425,
+"pct": 89.4,
 "name": "换手未异常放大"
 },
 {
 "factor": "intra_20",
-"contrib": 0.0243,
-"pct": 60.0,
+"contrib": 0.0205,
+"pct": 58.5,
 "name": "日内未追高"
 },
 {
 "factor": "vol_20",
-"contrib": 0.0183,
-"pct": 68.5,
+"contrib": 0.016,
+"pct": 66.1,
 "name": "20日低波动"
 }
 ],
@@ -2830,119 +2830,119 @@
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0497,
-"pct": 98.2
+"contrib": 0.0477,
+"pct": 98.4
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0408,
-"pct": 94.4
+"contrib": 0.0393,
+"pct": 95.2
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0199,
-"pct": 68.5
+"contrib": -0.0196,
+"pct": 66.1
+},
+{
+"factor": "rev_1",
+"name": "昨日回调",
+"contrib": 0.012,
+"pct": 64.2
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0116,
-"pct": 72.8
-},
-{
-"factor": "intra_20",
-"name": "日内未追高",
-"contrib": 0.0097,
-"pct": 60.0
+"contrib": 0.012,
+"pct": 70.3
 }
 ],
-"pe_ttm": 16.84,
-"pb": 2.09,
-"total_mv_yi": 37.0,
+"pe_ttm": 16.4,
+"pb": 2.04,
+"total_mv_yi": 36.0,
 "mv_bucket": 1,
 "feat_ranks": {
-"rev_1": 0.5118,
-"rev_5": 0.4724,
-"rev_20": 0.4844,
+"rev_1": 0.6416,
+"rev_5": 0.5696,
+"rev_20": 0.5024,
 "mom_250_20": 0.7468,
-"vol_20": 0.6853,
-"vol_60": 0.6593,
-"ivol_20": 0.9821,
-"maxret_20": 0.5186,
-"amihud_20": 0.9439,
-"turn_20": 0.7851,
-"turn_5": 0.7283,
-"abn_turn": 0.9023,
-"vol_ratio_5": 0.2758,
-"pv_corr_20": 0.9811,
-"ovn_20": 0.7438,
-"intra_20": 0.6003,
-"gap_1": 0.3841,
-"close_pos_1": 0.6959,
-"dist_ma20": 0.3782,
-"high52": 0.6801,
-"limit_up_5": 0.5214,
-"ep": 0.8569,
-"bp": 0.569,
-"roe": 0.8546,
+"vol_20": 0.6615,
+"vol_60": 0.6557,
+"ivol_20": 0.9842,
+"maxret_20": 0.4998,
+"amihud_20": 0.9517,
+"turn_20": 0.7802,
+"turn_5": 0.7033,
+"abn_turn": 0.8939,
+"vol_ratio_5": 0.1763,
+"pv_corr_20": 0.9902,
+"ovn_20": 0.7327,
+"intra_20": 0.5848,
+"gap_1": 0.3723,
+"close_pos_1": 0.7235,
+"dist_ma20": 0.4699,
+"high52": 0.6867,
+"limit_up_5": 0.5217,
+"ep": 0.862,
+"bp": 0.5724,
+"roe": 0.8548,
 "e_growth": null,
 "e_revision": null,
-"size": 0.7375,
-"ind_mom_20": 0.7107,
-"rel_ind_20": 0.3776,
-"ind_mom_60": 0.6243,
-"rel_ind_60": 0.1929
+"size": 0.7381,
+"ind_mom_20": 0.5006,
+"rel_ind_20": 0.4663,
+"ind_mom_60": 0.6171,
+"rel_ind_60": 0.2034
 }
 },
 "sh603257": {
 "code": "sh603257",
 "name": "中国瑞林",
 "industry": "建筑装饰",
-"value": 22.7,
-"short_model": 5.5,
-"total_base": 13.2,
-"price": 46.18,
-"pct_today": 0.0233,
+"value": 21.8,
+"short_model": 21.0,
+"total_base": 17.5,
+"price": 44.31,
+"pct_today": -0.0405,
 "suspended": false,
-"ret_since_pick": 0.0592,
+"ret_since_pick": 0.0163,
 "is_st": false,
 "reasons_value": [
 {
-"factor": "intra_20",
-"contrib": -0.085,
-"pct": 14.9,
-"name": "日内未追高"
-},
-{
 "factor": "pv_corr_20",
-"contrib": -0.0812,
-"pct": 7.9,
+"contrib": -0.0859,
+"pct": 5.4,
 "name": "量价背离"
 },
 {
-"factor": "rev_20",
-"contrib": -0.0352,
-"pct": 16.0,
-"name": "20日回调"
+"factor": "intra_20",
+"contrib": -0.0673,
+"pct": 22.2,
+"name": "日内未追高"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0281,
-"pct": 72.9,
+"contrib": 0.0284,
+"pct": 73.1,
 "name": "非流动性溢价"
 },
 {
+"factor": "rev_20",
+"contrib": -0.0239,
+"pct": 26.9,
+"name": "20日回调"
+},
+{
 "factor": "vol_20",
-"contrib": 0.0176,
-"pct": 67.8,
+"contrib": 0.0115,
+"pct": 61.7,
 "name": "20日低波动"
 },
 {
 "factor": "ivol_20",
-"contrib": -0.006,
-"pct": 45.4,
+"contrib": -0.0109,
+"pct": 41.7,
 "name": "低特质波动"
 }
 ],
@@ -2950,102 +2950,96 @@
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": -0.1336,
-"pct": 2.5
-},
-{
-"factor": "rev_5",
-"name": "5日回调",
-"contrib": -0.062,
-"pct": 3.2
+"contrib": -0.0945,
+"pct": 2.7
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0341,
-"pct": 67.8
+"contrib": -0.0259,
+"pct": 61.7
 },
 {
-"factor": "dist_ma20",
-"name": "低于20日均线",
-"contrib": -0.0322,
-"pct": 7.1
+"factor": "rev_5",
+"name": "5日回调",
+"contrib": -0.0222,
+"pct": 14.4
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0163,
-"pct": 72.9
+"contrib": 0.0188,
+"pct": 73.1
+},
+{
+"factor": "vol_ratio_5",
+"name": "量比不高",
+"contrib": 0.0185,
+"pct": 81.3
 }
 ],
-"pe_ttm": 30.85,
-"pb": 2.16,
-"total_mv_yi": 55.4,
+"pe_ttm": 29.6,
+"pb": 2.07,
+"total_mv_yi": 53.2,
 "mv_bucket": 2,
 "feat_ranks": {
-"rev_1": 0.1898,
-"rev_5": 0.0322,
-"rev_20": 0.1603,
-"mom_250_20": 0.5851,
-"vol_20": 0.6784,
-"vol_60": 0.645,
-"ivol_20": 0.4544,
-"maxret_20": 0.5313,
-"amihud_20": 0.7292,
-"turn_20": 0.1127,
-"turn_5": 0.0251,
-"abn_turn": 0.4589,
-"vol_ratio_5": 0.1449,
-"pv_corr_20": 0.079,
-"ovn_20": 0.3393,
-"intra_20": 0.149,
-"gap_1": 0.3686,
-"close_pos_1": 0.2394,
-"dist_ma20": 0.0707,
-"high52": 0.498,
-"limit_up_5": 0.5215,
-"ep": 0.6677,
-"bp": 0.5506,
-"roe": 0.6543,
+"rev_1": 0.8303,
+"rev_5": 0.1436,
+"rev_20": 0.2692,
+"mom_250_20": 0.5678,
+"vol_20": 0.6166,
+"vol_60": 0.6375,
+"ivol_20": 0.4173,
+"maxret_20": 0.5115,
+"amihud_20": 0.7315,
+"turn_20": 0.0996,
+"turn_5": 0.0265,
+"abn_turn": 0.4259,
+"vol_ratio_5": 0.8132,
+"pv_corr_20": 0.0545,
+"ovn_20": 0.2969,
+"intra_20": 0.2219,
+"gap_1": 0.0963,
+"close_pos_1": 0.7988,
+"dist_ma20": 0.1402,
+"high52": 0.5253,
+"limit_up_5": 0.5219,
+"ep": 0.6781,
+"bp": 0.5627,
+"roe": 0.654,
 "e_growth": null,
 "e_revision": null,
-"size": 0.5643,
-"ind_mom_20": 0.1905,
-"rel_ind_20": 0.8904,
-"ind_mom_60": 0.3855,
-"rel_ind_60": 0.267
+"size": 0.5707,
+"ind_mom_20": 0.199,
+"rel_ind_20": 0.8132,
+"ind_mom_60": 0.3846,
+"rel_ind_60": 0.2383
 }
 },
 "sh688480": {
 "code": "sh688480",
 "name": "赛恩斯",
 "industry": "环保",
-"value": 49.9,
-"short_model": 51.0,
-"total_base": 49.7,
-"price": 46.35,
-"pct_today": 0.0109,
+"value": 42.2,
+"short_model": 58.7,
+"total_base": 48.0,
+"price": 45.69,
+"pct_today": -0.0142,
 "suspended": false,
-"ret_since_pick": 0.007,
+"ret_since_pick": -0.0074,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "amihud_20",
-"contrib": 0.0546,
-"pct": 94.5,
+"contrib": 0.0543,
+"pct": 94.3,
 "name": "非流动性溢价"
 },
 {
 "factor": "ivol_20",
-"contrib": -0.0417,
-"pct": 18.4,
+"contrib": -0.0414,
+"pct": 18.7,
 "name": "低特质波动"
-},
-{
-"factor": "intra_20",
-"contrib": 0.0376,
-"pct": 65.5,
-"name": "日内未追高"
 },
 {
 "factor": "vol_20",
@@ -3055,134 +3049,140 @@
 },
 {
 "factor": "abn_turn",
-"contrib": 0.0271,
-"pct": 75.1,
+"contrib": 0.0264,
+"pct": 74.5,
 "name": "换手未异常放大"
 },
 {
 "factor": "rev_20",
-"contrib": -0.0172,
-"pct": 33.4,
+"contrib": -0.0171,
+"pct": 33.5,
 "name": "20日回调"
+},
+{
+"factor": "intra_20",
+"contrib": 0.012,
+"pct": 54.9,
+"name": "日内未追高"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": -0.0798,
-"pct": 18.4
+"contrib": -0.0785,
+"pct": 18.7
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": 0.068,
+"contrib": 0.067,
 "pct": 12.4
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0478,
-"pct": 94.5
-},
-{
-"factor": "gap_1",
-"name": "今日跳空",
-"contrib": -0.0371,
-"pct": 98.4
+"contrib": 0.0378,
+"pct": 94.3
 },
 {
 "factor": "rev_5",
 "name": "5日回调",
-"contrib": -0.0276,
-"pct": 12.8
+"contrib": -0.0334,
+"pct": 8.0
+},
+{
+"factor": "maxret_20",
+"name": "近20日无暴涨",
+"contrib": 0.0254,
+"pct": 3.5
 }
 ],
-"pe_ttm": 36.45,
-"pb": 3.48,
-"total_mv_yi": 45.0,
+"pe_ttm": 35.93,
+"pb": 3.43,
+"total_mv_yi": 44.4,
 "mv_bucket": 1,
 "feat_ranks": {
-"rev_1": 0.3951,
-"rev_5": 0.1278,
-"rev_20": 0.3341,
-"mom_250_20": 0.2726,
-"vol_20": 0.1239,
-"vol_60": 0.3091,
-"ivol_20": 0.1839,
-"maxret_20": 0.0365,
-"amihud_20": 0.9453,
-"turn_20": 0.7359,
-"turn_5": 0.7353,
-"abn_turn": 0.751,
-"vol_ratio_5": 0.6638,
-"pv_corr_20": 0.5731,
-"ovn_20": 0.9549,
-"intra_20": 0.6552,
-"gap_1": 0.9835,
-"close_pos_1": 0.2563,
-"dist_ma20": 0.356,
-"high52": 0.9441,
-"limit_up_5": 0.5215,
-"ep": 0.6231,
-"bp": 0.2856,
+"rev_1": 0.4473,
+"rev_5": 0.0798,
+"rev_20": 0.3347,
+"mom_250_20": 0.2816,
+"vol_20": 0.1237,
+"vol_60": 0.3118,
+"ivol_20": 0.1866,
+"maxret_20": 0.0351,
+"amihud_20": 0.9431,
+"turn_20": 0.7332,
+"turn_5": 0.7083,
+"abn_turn": 0.7451,
+"vol_ratio_5": 0.4243,
+"pv_corr_20": 0.5597,
+"ovn_20": 0.9424,
+"intra_20": 0.5495,
+"gap_1": 0.0382,
+"close_pos_1": 0.3999,
+"dist_ma20": 0.3958,
+"high52": 0.9413,
+"limit_up_5": 0.5219,
+"ep": 0.6199,
+"bp": 0.2812,
 "roe": 0.7713,
 "e_growth": null,
 "e_revision": null,
-"size": 0.6511,
-"ind_mom_20": 0.3037,
-"rel_ind_20": 0.7392,
-"ind_mom_60": 0.4042,
-"rel_ind_60": 0.2335
+"size": 0.6461,
+"ind_mom_20": 0.3339,
+"rel_ind_20": 0.72,
+"ind_mom_60": 0.4034,
+"rel_ind_60": 0.2331
 }
 },
 "sh603335": {
 "code": "sh603335",
 "name": "迪生力",
 "industry": "汽车",
-"value": 2.5,
-"short_model": 9.0,
-"total_base": 4.1,
-"price": 5.44,
-"pct_today": -0.0127,
+"value": 1.4,
+"short_model": 3.3,
+"total_base": 1.4,
+"price": 5.8,
+"pct_today": 0.0662,
 "suspended": false,
-"ret_since_pick": 0.1826,
+"ret_since_pick": 0.2609,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "intra_20",
-"contrib": -0.1075,
-"pct": 5.6,
+"contrib": -0.1168,
+"pct": 1.8,
 "name": "日内未追高"
 },
 {
 "factor": "pv_corr_20",
-"contrib": -0.0927,
-"pct": 1.9,
+"contrib": -0.0914,
+"pct": 2.6,
 "name": "量价背离"
 },
 {
 "factor": "ivol_20",
-"contrib": -0.0528,
-"pct": 10.0,
+"contrib": -0.0551,
+"pct": 8.3,
 "name": "低特质波动"
 },
 {
 "factor": "rev_20",
-"contrib": -0.0477,
-"pct": 4.0,
+"contrib": -0.0501,
+"pct": 1.6,
 "name": "20日回调"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0438,
-"pct": 85.8,
+"contrib": 0.0431,
+"pct": 85.2,
 "name": "非流动性溢价"
 },
 {
 "factor": "vol_20",
-"contrib": -0.0367,
-"pct": 12.9,
+"contrib": -0.0384,
+"pct": 11.2,
 "name": "20日低波动"
 }
 ],
@@ -3190,119 +3190,119 @@
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": -0.1051,
-"pct": 10.0
+"contrib": -0.1243,
+"pct": 8.3
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": 0.0954,
-"pct": 12.9
-},
-{
-"factor": "turn_5",
-"name": "5日低换手",
-"contrib": -0.06,
-"pct": 5.6
+"contrib": 0.088,
+"pct": 11.2
 },
 {
 "factor": "intra_20",
 "name": "日内未追高",
-"contrib": -0.0522,
-"pct": 5.6
+"contrib": -0.0771,
+"pct": 1.8
+},
+{
+"factor": "turn_5",
+"name": "5日低换手",
+"contrib": -0.0683,
+"pct": 6.2
 },
 {
 "factor": "rev_20",
 "name": "20日回调",
-"contrib": -0.0384,
-"pct": 4.0
+"contrib": -0.0612,
+"pct": 1.6
 }
 ],
-"pe_ttm": 47.21,
-"pb": 8.93,
-"total_mv_yi": 23.3,
+"pe_ttm": 50.33,
+"pb": 9.52,
+"total_mv_yi": 24.8,
 "mv_bucket": 0,
 "feat_ranks": {
-"rev_1": 0.8737,
-"rev_5": 0.1392,
-"rev_20": 0.0399,
-"mom_250_20": 0.5018,
-"vol_20": 0.1289,
-"vol_60": 0.4366,
-"ivol_20": 0.1003,
-"maxret_20": 0.1606,
-"amihud_20": 0.8577,
-"turn_20": 0.1676,
-"turn_5": 0.0561,
-"abn_turn": 0.2438,
-"vol_ratio_5": 0.7846,
-"pv_corr_20": 0.0191,
-"ovn_20": 0.6206,
-"intra_20": 0.0561,
-"gap_1": 0.9666,
-"close_pos_1": 0.7353,
-"dist_ma20": 0.0592,
-"high52": 0.4042,
-"limit_up_5": 0.0256,
-"ep": 0.5542,
-"bp": 0.0489,
+"rev_1": 0.0127,
+"rev_5": 0.3731,
+"rev_20": 0.0162,
+"mom_250_20": 0.4917,
+"vol_20": 0.1123,
+"vol_60": 0.4145,
+"ivol_20": 0.0829,
+"maxret_20": 0.1552,
+"amihud_20": 0.8521,
+"turn_20": 0.151,
+"turn_5": 0.0616,
+"abn_turn": 0.2188,
+"vol_ratio_5": 0.7917,
+"pv_corr_20": 0.0263,
+"ovn_20": 0.4221,
+"intra_20": 0.0179,
+"gap_1": 0.1259,
+"close_pos_1": 0.0282,
+"dist_ma20": 0.0191,
+"high52": 0.3085,
+"limit_up_5": 0.5219,
+"ep": 0.5325,
+"bp": 0.0428,
 "roe": 0.9511,
 "e_growth": null,
 "e_revision": null,
-"size": 0.9217,
-"ind_mom_20": 0.8469,
-"rel_ind_20": 0.9501,
-"ind_mom_60": 0.8108,
-"rel_ind_60": 0.419
+"size": 0.8923,
+"ind_mom_20": 0.8221,
+"rel_ind_20": 0.9806,
+"ind_mom_60": 0.7918,
+"rel_ind_60": 0.6897
 }
 },
 "sh600684": {
 "code": "sh600684",
 "name": "珠江股份",
 "industry": "房地产",
-"value": 68.0,
-"short_model": 82.4,
-"total_base": 76.3,
-"price": 2.78,
-"pct_today": 0.0335,
+"value": 67.5,
+"short_model": 96.7,
+"total_base": 83.2,
+"price": 2.7,
+"pct_today": -0.0288,
 "suspended": false,
-"ret_since_pick": -0.0246,
+"ret_since_pick": -0.0526,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "pv_corr_20",
-"contrib": 0.0617,
-"pct": 82.0,
+"contrib": 0.0592,
+"pct": 80.7,
 "name": "量价背离"
 },
 {
 "factor": "ivol_20",
-"contrib": 0.0547,
-"pct": 91.5,
+"contrib": 0.0566,
+"pct": 92.9,
 "name": "低特质波动"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0517,
-"pct": 92.2,
+"contrib": 0.0532,
+"pct": 93.4,
 "name": "非流动性溢价"
 },
 {
 "factor": "intra_20",
-"contrib": -0.0414,
-"pct": 32.9,
+"contrib": -0.0355,
+"pct": 35.4,
 "name": "日内未追高"
 },
 {
 "factor": "abn_turn",
-"contrib": 0.0278,
-"pct": 75.7,
+"contrib": 0.0271,
+"pct": 75.2,
 "name": "换手未异常放大"
 },
 {
 "factor": "vol_20",
-"contrib": 0.0196,
-"pct": 69.8,
+"contrib": 0.0173,
+"pct": 67.5,
 "name": "20日低波动"
 }
 ],
@@ -3310,89 +3310,89 @@
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.048,
-"pct": 91.5
+"contrib": 0.0461,
+"pct": 92.9
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0413,
-"pct": 92.2
-},
-{
-"factor": "rev_1",
-"name": "昨日回调",
-"contrib": -0.0258,
-"pct": 11.5
+"contrib": 0.0443,
+"pct": 93.4
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0206,
-"pct": 69.8
+"contrib": -0.019,
+"pct": 67.5
+},
+{
+"factor": "turn_5",
+"name": "5日低换手",
+"contrib": 0.0126,
+"pct": 70.3
 },
 {
 "factor": "vol_60",
 "name": "60日低波动",
-"contrib": 0.0118,
-"pct": 83.3
+"contrib": 0.0113,
+"pct": 82.7
 }
 ],
-"pe_ttm": 41.2,
-"pb": 2.36,
-"total_mv_yi": 30.8,
+"pe_ttm": 40.01,
+"pb": 2.29,
+"total_mv_yi": 29.9,
 "mv_bucket": 0,
 "feat_ranks": {
-"rev_1": 0.1146,
-"rev_5": 0.4676,
-"rev_20": 0.4593,
-"mom_250_20": 0.7875,
-"vol_20": 0.6982,
-"vol_60": 0.8327,
-"ivol_20": 0.9145,
-"maxret_20": 0.5886,
-"amihud_20": 0.9224,
-"turn_20": 0.7096,
-"turn_5": 0.7114,
-"abn_turn": 0.7574,
-"vol_ratio_5": 0.287,
-"pv_corr_20": 0.8197,
-"ovn_20": 0.1741,
-"intra_20": 0.329,
-"gap_1": 0.4297,
-"close_pos_1": 0.1424,
-"dist_ma20": 0.4305,
-"high52": 0.5729,
-"limit_up_5": 0.5215,
-"ep": 0.5884,
-"bp": 0.5036,
-"roe": 0.5868,
+"rev_1": 0.6726,
+"rev_5": 0.5504,
+"rev_20": 0.4627,
+"mom_250_20": 0.8375,
+"vol_20": 0.6749,
+"vol_60": 0.8269,
+"ivol_20": 0.9286,
+"maxret_20": 0.5683,
+"amihud_20": 0.9341,
+"turn_20": 0.7033,
+"turn_5": 0.7026,
+"abn_turn": 0.7516,
+"vol_ratio_5": 0.2317,
+"pv_corr_20": 0.8072,
+"ovn_20": 0.1749,
+"intra_20": 0.3536,
+"gap_1": 0.291,
+"close_pos_1": 0.6282,
+"dist_ma20": 0.526,
+"high52": 0.5843,
+"limit_up_5": 0.5219,
+"ep": 0.5893,
+"bp": 0.5072,
+"roe": 0.5857,
 "e_growth": null,
 "e_revision": null,
-"size": 0.8229,
-"ind_mom_20": 0.4415,
-"rel_ind_20": 0.5816,
-"ind_mom_60": 0.1465,
-"rel_ind_60": 0.4897
+"size": 0.8249,
+"ind_mom_20": 0.3487,
+"rel_ind_20": 0.5707,
+"ind_mom_60": 0.1181,
+"rel_ind_60": 0.498
 }
 },
 "sh600736": {
 "code": "sh600736",
 "name": "苏州高新",
 "industry": "房地产",
-"value": 96.8,
-"short_model": 99.4,
-"total_base": 99.6,
-"price": 4.75,
-"pct_today": -0.0042,
+"value": 93.4,
+"short_model": 95.4,
+"total_base": 97.5,
+"price": 4.76,
+"pct_today": 0.0021,
 "suspended": false,
-"ret_since_pick": -0.0613,
+"ret_since_pick": -0.0593,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "ivol_20",
-"contrib": 0.066,
-"pct": 100.0,
+"contrib": 0.0658,
+"pct": 99.9,
 "name": "低特质波动"
 },
 {
@@ -3402,147 +3402,147 @@
 "name": "换手未异常放大"
 },
 {
-"factor": "pv_corr_20",
-"contrib": 0.0364,
-"pct": 68.9,
-"name": "量价背离"
-},
-{
 "factor": "vol_20",
-"contrib": 0.0357,
-"pct": 86.1,
+"contrib": 0.036,
+"pct": 86.4,
 "name": "20日低波动"
 },
 {
-"factor": "intra_20",
-"contrib": 0.0272,
-"pct": 61.2,
-"name": "日内未追高"
+"factor": "pv_corr_20",
+"contrib": 0.0355,
+"pct": 68.4,
+"name": "量价背离"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.022,
-"pct": 67.9,
+"contrib": 0.0195,
+"pct": 66.0,
 "name": "非流动性溢价"
+},
+{
+"factor": "intra_20",
+"contrib": 0.0115,
+"pct": 54.7,
+"name": "日内未追高"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.064,
-"pct": 100.0
+"contrib": 0.068,
+"pct": 99.9
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0295,
-"pct": 86.1
+"contrib": -0.0303,
+"pct": 86.4
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0212,
+"contrib": 0.0168,
 "pct": 96.4
-},
-{
-"factor": "rev_1",
-"name": "昨日回调",
-"contrib": 0.0172,
-"pct": 74.6
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0133,
+"contrib": 0.012,
+"pct": 88.8
+},
+{
+"factor": "vol_60",
+"name": "60日低波动",
+"contrib": 0.0119,
 "pct": 87.3
 }
 ],
-"pe_ttm": 14.61,
+"pe_ttm": 14.64,
 "pb": 0.71,
-"total_mv_yi": 54.7,
+"total_mv_yi": 54.8,
 "mv_bucket": 2,
 "feat_ranks": {
-"rev_1": 0.746,
-"rev_5": 0.5493,
-"rev_20": 0.5785,
-"mom_250_20": 0.3829,
-"vol_20": 0.8606,
-"vol_60": 0.8718,
-"ivol_20": 1.0,
-"maxret_20": 0.7892,
-"amihud_20": 0.6793,
-"turn_20": 0.878,
-"turn_5": 0.8728,
-"abn_turn": 0.9979,
-"vol_ratio_5": 0.388,
-"pv_corr_20": 0.6886,
-"ovn_20": 0.5341,
-"intra_20": 0.6125,
-"gap_1": 0.7704,
-"close_pos_1": 0.4565,
-"dist_ma20": 0.574,
-"high52": 0.6651,
-"limit_up_5": 0.5215,
-"ep": 0.8921,
-"bp": 0.9645,
-"roe": 0.5376,
+"rev_1": 0.2483,
+"rev_5": 0.4235,
+"rev_20": 0.4964,
+"mom_250_20": 0.4061,
+"vol_20": 0.8641,
+"vol_60": 0.8732,
+"ivol_20": 0.9986,
+"maxret_20": 0.779,
+"amihud_20": 0.6596,
+"turn_20": 0.8791,
+"turn_5": 0.888,
+"abn_turn": 0.9976,
+"vol_ratio_5": 0.2864,
+"pv_corr_20": 0.6842,
+"ovn_20": 0.5798,
+"intra_20": 0.5473,
+"gap_1": 0.3388,
+"close_pos_1": 0.308,
+"dist_ma20": 0.458,
+"high52": 0.6445,
+"limit_up_5": 0.5219,
+"ep": 0.8923,
+"bp": 0.9637,
+"roe": 0.5365,
 "e_growth": null,
 "e_revision": null,
-"size": 0.569,
-"ind_mom_20": 0.4415,
-"rel_ind_20": 0.4466,
-"ind_mom_60": 0.1465,
-"rel_ind_60": 0.4034
+"size": 0.5604,
+"ind_mom_20": 0.3487,
+"rel_ind_20": 0.5354,
+"ind_mom_60": 0.1181,
+"rel_ind_60": 0.4516
 }
 },
 "sh600841": {
 "code": "sh600841",
 "name": "动力新科",
 "industry": "汽车",
-"value": 84.6,
-"short_model": 88.5,
-"total_base": 90.0,
-"price": 4.45,
-"pct_today": 0.0068,
+"value": 84.5,
+"short_model": 92.1,
+"total_base": 92.2,
+"price": 4.36,
+"pct_today": -0.0202,
 "suspended": false,
-"ret_since_pick": -0.0491,
+"ret_since_pick": -0.0684,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "ivol_20",
-"contrib": 0.0613,
-"pct": 96.4,
+"contrib": 0.0624,
+"pct": 97.2,
 "name": "低特质波动"
 },
 {
 "factor": "abn_turn",
-"contrib": 0.0423,
-"pct": 89.3,
+"contrib": 0.0419,
+"pct": 88.9,
 "name": "换手未异常放大"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0396,
-"pct": 82.3,
+"contrib": 0.0407,
+"pct": 83.2,
 "name": "非流动性溢价"
 },
 {
 "factor": "vol_20",
-"contrib": 0.0205,
-"pct": 70.7,
+"contrib": 0.0196,
+"pct": 69.8,
 "name": "20日低波动"
 },
 {
 "factor": "intra_20",
-"contrib": 0.0106,
-"pct": 54.4,
+"contrib": 0.0065,
+"pct": 52.7,
 "name": "日内未追高"
 },
 {
 "factor": "pv_corr_20",
-"contrib": -0.0015,
-"pct": 49.2,
+"contrib": 0.0017,
+"pct": 50.9,
 "name": "量价背离"
 }
 ],
@@ -3550,119 +3550,119 @@
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0517,
-"pct": 96.4
-},
-{
-"factor": "amihud_20",
-"name": "非流动性溢价",
-"contrib": 0.0302,
-"pct": 82.3
+"contrib": 0.051,
+"pct": 97.2
 },
 {
 "factor": "roe",
 "name": "ROE(PB/PE)",
-"contrib": -0.0285,
+"contrib": -0.0291,
 "pct": 99.7
+},
+{
+"factor": "amihud_20",
+"name": "非流动性溢价",
+"contrib": 0.0291,
+"pct": 83.2
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0217,
-"pct": 91.1
+"contrib": 0.0222,
+"pct": 91.5
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0199,
-"pct": 70.7
+"contrib": -0.0187,
+"pct": 69.8
 }
 ],
-"pe_ttm": 1.86,
-"pb": 0.95,
-"total_mv_yi": 61.8,
+"pe_ttm": 1.82,
+"pb": 0.93,
+"total_mv_yi": 60.5,
 "mv_bucket": 2,
 "feat_ranks": {
-"rev_1": 0.4822,
-"rev_5": 0.4844,
-"rev_20": 0.5008,
-"mom_250_20": 0.6415,
-"vol_20": 0.707,
-"vol_60": 0.8403,
-"ivol_20": 0.9644,
-"maxret_20": 0.3857,
-"amihud_20": 0.8231,
-"turn_20": 0.8744,
-"turn_5": 0.8675,
-"abn_turn": 0.8926,
-"vol_ratio_5": 0.4331,
-"pv_corr_20": 0.4921,
-"ovn_20": 0.5544,
-"intra_20": 0.5437,
-"gap_1": 0.6858,
-"close_pos_1": 0.0941,
-"dist_ma20": 0.5344,
-"high52": 0.8298,
-"limit_up_5": 0.5215,
+"rev_1": 0.5305,
+"rev_5": 0.5619,
+"rev_20": 0.499,
+"mom_250_20": 0.6626,
+"vol_20": 0.6978,
+"vol_60": 0.841,
+"ivol_20": 0.9723,
+"maxret_20": 0.3694,
+"amihud_20": 0.8323,
+"turn_20": 0.8746,
+"turn_5": 0.8669,
+"abn_turn": 0.8887,
+"vol_ratio_5": 0.3039,
+"pv_corr_20": 0.5086,
+"ovn_20": 0.5289,
+"intra_20": 0.527,
+"gap_1": 0.2057,
+"close_pos_1": 0.6692,
+"dist_ma20": 0.5526,
+"high52": 0.8259,
+"limit_up_5": 0.5219,
 "ep": 1.0,
-"bp": 0.9107,
+"bp": 0.9147,
 "roe": 0.9971,
 "e_growth": null,
 "e_revision": null,
-"size": 0.5175,
-"ind_mom_20": 0.8469,
-"rel_ind_20": 0.3176,
-"ind_mom_60": 0.8108,
-"rel_ind_60": 0.2106
+"size": 0.5186,
+"ind_mom_20": 0.8221,
+"rel_ind_20": 0.3619,
+"ind_mom_60": 0.7918,
+"rel_ind_60": 0.2152
 }
 },
 "sz000045": {
 "code": "sz000045",
 "name": "深纺织Ａ",
 "industry": "电子",
-"value": 16.5,
-"short_model": 72.1,
-"total_base": 36.6,
-"price": 8.46,
-"pct_today": 0.0083,
+"value": 17.7,
+"short_model": 81.1,
+"total_base": 41.1,
+"price": 8.32,
+"pct_today": -0.0165,
 "suspended": false,
-"ret_since_pick": -0.0047,
+"ret_since_pick": -0.0212,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "pv_corr_20",
-"contrib": -0.0704,
-"pct": 13.5,
+"contrib": -0.0721,
+"pct": 12.6,
 "name": "量价背离"
 },
 {
-"factor": "intra_20",
-"contrib": -0.0648,
-"pct": 23.3,
-"name": "日内未追高"
-},
-{
 "factor": "amihud_20",
-"contrib": 0.0458,
-"pct": 87.4,
+"contrib": 0.0443,
+"pct": 86.2,
 "name": "非流动性溢价"
 },
 {
+"factor": "intra_20",
+"contrib": -0.0418,
+"pct": 32.8,
+"name": "日内未追高"
+},
+{
 "factor": "ivol_20",
-"contrib": -0.0329,
-"pct": 25.1,
+"contrib": -0.0326,
+"pct": 25.3,
 "name": "低特质波动"
 },
 {
 "factor": "vol_20",
-"contrib": -0.0265,
-"pct": 23.2,
+"contrib": -0.0266,
+"pct": 23.1,
 "name": "20日低波动"
 },
 {
 "factor": "abn_turn",
-"contrib": -0.0209,
-"pct": 30.6,
+"contrib": -0.0207,
+"pct": 30.8,
 "name": "换手未异常放大"
 }
 ],
@@ -3670,119 +3670,119 @@
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0488,
-"pct": 87.4
+"contrib": 0.0444,
+"pct": 86.2
 },
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": -0.0428,
-"pct": 25.1
+"contrib": -0.039,
+"pct": 25.3
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": 0.0266,
-"pct": 23.2
-},
-{
-"factor": "close_pos_1",
-"name": "收盘未在高位",
-"contrib": -0.0167,
-"pct": 5.2
+"contrib": 0.025,
+"pct": 23.1
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.015,
-"pct": 77.3
+"contrib": 0.0149,
+"pct": 77.2
+},
+{
+"factor": "vol_60",
+"name": "60日低波动",
+"contrib": 0.0134,
+"pct": 60.3
 }
 ],
-"pe_ttm": 50.89,
-"pb": 1.41,
-"total_mv_yi": 42.9,
+"pe_ttm": 50.05,
+"pb": 1.39,
+"total_mv_yi": 42.1,
 "mv_bucket": 1,
 "feat_ranks": {
-"rev_1": 0.4445,
-"rev_5": 0.7655,
-"rev_20": 0.3678,
-"mom_250_20": 0.6628,
-"vol_20": 0.2321,
-"vol_60": 0.6016,
-"ivol_20": 0.2512,
-"maxret_20": 0.2505,
-"amihud_20": 0.8739,
-"turn_20": 0.5752,
-"turn_5": 0.3688,
-"abn_turn": 0.3059,
-"vol_ratio_5": 0.9983,
-"pv_corr_20": 0.1349,
-"ovn_20": 0.1583,
-"intra_20": 0.2326,
-"gap_1": 0.7601,
-"close_pos_1": 0.0518,
-"dist_ma20": 0.4468,
-"high52": 0.412,
-"limit_up_5": 0.5215,
-"ep": 0.5359,
-"bp": 0.7728,
-"roe": 0.4249,
+"rev_1": 0.486,
+"rev_5": 0.7861,
+"rev_20": 0.462,
+"mom_250_20": 0.6691,
+"vol_20": 0.2308,
+"vol_60": 0.6027,
+"ivol_20": 0.253,
+"maxret_20": 0.2415,
+"amihud_20": 0.8619,
+"turn_20": 0.5745,
+"turn_5": 0.483,
+"abn_turn": 0.3082,
+"vol_ratio_5": 0.9926,
+"pv_corr_20": 0.1259,
+"ovn_20": 0.1548,
+"intra_20": 0.3275,
+"gap_1": 0.346,
+"close_pos_1": 0.3274,
+"dist_ma20": 0.4692,
+"high52": 0.4148,
+"limit_up_5": 0.5219,
+"ep": 0.5337,
+"bp": 0.7721,
+"roe": 0.4238,
 "e_growth": null,
 "e_revision": null,
-"size": 0.6732,
+"size": 0.6706,
 "ind_mom_20": 0.0548,
-"rel_ind_20": 0.8574,
+"rel_ind_20": 0.8419,
 "ind_mom_60": 0.0548,
-"rel_ind_60": 0.6119
+"rel_ind_60": 0.5945
 }
 },
 "sz000803": {
 "code": "sz000803",
 "name": "山高环能",
 "industry": "环保",
-"value": 99.6,
-"short_model": 92.7,
-"total_base": 99.1,
-"price": 4.86,
-"pct_today": 0.0104,
+"value": 99.4,
+"short_model": 96.3,
+"total_base": 99.8,
+"price": 4.75,
+"pct_today": -0.0226,
 "suspended": false,
-"ret_since_pick": -0.0795,
+"ret_since_pick": -0.1004,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "pv_corr_20",
-"contrib": 0.0954,
-"pct": 99.5,
+"contrib": 0.0947,
+"pct": 99.1,
 "name": "量价背离"
 },
 {
-"factor": "intra_20",
-"contrib": 0.0695,
-"pct": 78.7,
-"name": "日内未追高"
-},
-{
 "factor": "ivol_20",
-"contrib": 0.064,
-"pct": 98.4,
+"contrib": 0.0655,
+"pct": 99.6,
 "name": "低特质波动"
 },
 {
+"factor": "intra_20",
+"contrib": 0.0558,
+"pct": 73.0,
+"name": "日内未追高"
+},
+{
 "factor": "amihud_20",
-"contrib": 0.042,
-"pct": 84.3,
+"contrib": 0.0428,
+"pct": 84.9,
 "name": "非流动性溢价"
 },
 {
 "factor": "abn_turn",
-"contrib": 0.0364,
-"pct": 83.8,
+"contrib": 0.036,
+"pct": 83.4,
 "name": "换手未异常放大"
 },
 {
 "factor": "vol_20",
-"contrib": 0.0292,
-"pct": 79.5,
+"contrib": 0.0279,
+"pct": 78.2,
 "name": "20日低波动"
 }
 ],
@@ -3790,272 +3790,272 @@
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0521,
-"pct": 98.4
+"contrib": 0.0525,
+"pct": 99.6
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.029,
-"pct": 84.3
+"contrib": 0.0281,
+"pct": 84.9
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0257,
-"pct": 79.5
+"contrib": -0.026,
+"pct": 78.2
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0162,
-"pct": 81.3
+"contrib": 0.0178,
+"pct": 81.8
 },
 {
-"factor": "turn_5",
-"name": "5日低换手",
-"contrib": 0.0115,
-"pct": 47.5
+"factor": "rev_1",
+"name": "昨日回调",
+"contrib": 0.0128,
+"pct": 57.7
 }
 ],
-"pe_ttm": 40.59,
-"pb": 1.28,
-"total_mv_yi": 27.9,
+"pe_ttm": 39.67,
+"pb": 1.25,
+"total_mv_yi": 27.3,
 "mv_bucket": 0,
 "feat_ranks": {
-"rev_1": 0.4085,
-"rev_5": 0.4867,
-"rev_20": 0.685,
-"mom_250_20": 0.5937,
-"vol_20": 0.7949,
-"vol_60": 0.6536,
-"ivol_20": 0.9845,
-"maxret_20": 0.7739,
-"amihud_20": 0.8431,
-"turn_20": 0.6523,
-"turn_5": 0.4746,
-"abn_turn": 0.8379,
-"vol_ratio_5": 0.7541,
-"pv_corr_20": 0.9945,
-"ovn_20": 0.8021,
-"intra_20": 0.787,
-"gap_1": 0.419,
-"close_pos_1": 0.4548,
-"dist_ma20": 0.5845,
-"high52": 0.7037,
-"limit_up_5": 0.5215,
-"ep": 0.5929,
-"bp": 0.8129,
-"roe": 0.4459,
+"rev_1": 0.5773,
+"rev_5": 0.4995,
+"rev_20": 0.6111,
+"mom_250_20": 0.671,
+"vol_20": 0.7817,
+"vol_60": 0.6812,
+"ivol_20": 0.9962,
+"maxret_20": 0.7628,
+"amihud_20": 0.8495,
+"turn_20": 0.6538,
+"turn_5": 0.4969,
+"abn_turn": 0.8337,
+"vol_ratio_5": 0.8091,
+"pv_corr_20": 0.9909,
+"ovn_20": 0.8373,
+"intra_20": 0.7303,
+"gap_1": 0.7424,
+"close_pos_1": 0.5485,
+"dist_ma20": 0.5999,
+"high52": 0.7053,
+"limit_up_5": 0.5219,
+"ep": 0.5943,
+"bp": 0.8177,
+"roe": 0.4448,
 "e_growth": null,
 "e_revision": null,
-"size": 0.8623,
-"ind_mom_20": 0.3037,
-"rel_ind_20": 0.3592,
-"ind_mom_60": 0.4042,
-"rel_ind_60": 0.2345
+"size": 0.8592,
+"ind_mom_20": 0.3339,
+"rel_ind_20": 0.3944,
+"ind_mom_60": 0.4034,
+"rel_ind_60": 0.158
 }
 },
 "sh688108": {
 "code": "sh688108",
 "name": "赛诺医疗",
 "industry": "医药生物",
-"value": 48.8,
-"short_model": 64.3,
-"total_base": 55.0,
-"price": 11.48,
-"pct_today": 0.0017,
+"value": 62.6,
+"short_model": 70.2,
+"total_base": 67.5,
+"price": 11.11,
+"pct_today": -0.0322,
 "suspended": false,
-"ret_since_pick": -0.0196,
+"ret_since_pick": -0.0512,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "ivol_20",
-"contrib": 0.0549,
-"pct": 91.5,
+"contrib": 0.0565,
+"pct": 92.8,
 "name": "低特质波动"
 },
 {
-"factor": "intra_20",
-"contrib": -0.045,
-"pct": 31.4,
-"name": "日内未追高"
-},
-{
 "factor": "abn_turn",
-"contrib": 0.0239,
-"pct": 72.2,
+"contrib": 0.0267,
+"pct": 74.8,
 "name": "换手未异常放大"
 },
 {
-"factor": "rev_20",
-"contrib": -0.0147,
-"pct": 35.8,
-"name": "20日回调"
-},
-{
 "factor": "vol_20",
-"contrib": 0.0145,
-"pct": 64.6,
+"contrib": 0.016,
+"pct": 66.2,
 "name": "20日低波动"
 },
 {
+"factor": "amihud_20",
+"contrib": 0.0127,
+"pct": 60.3,
+"name": "非流动性溢价"
+},
+{
 "factor": "pv_corr_20",
-"contrib": -0.0137,
-"pct": 42.9,
+"contrib": -0.0105,
+"pct": 44.6,
 "name": "量价背离"
+},
+{
+"factor": "intra_20",
+"contrib": 0.0094,
+"pct": 53.9,
+"name": "日内未追高"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.056,
-"pct": 91.5
+"contrib": 0.0562,
+"pct": 92.8
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": -0.0261,
-"pct": 17.3
+"contrib": -0.0272,
+"pct": 17.4
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.02,
-"pct": 64.6
+"contrib": -0.0208,
+"pct": 66.2
+},
+{
+"factor": "turn_5",
+"name": "5日低换手",
+"contrib": 0.0125,
+"pct": 66.9
 },
 {
 "factor": "vol_60",
 "name": "60日低波动",
-"contrib": 0.0118,
-"pct": 57.3
-},
-{
-"factor": "mom_250_20",
-"name": "长期超跌",
-"contrib": -0.0116,
-"pct": 80.2
+"contrib": 0.0114,
+"pct": 57.4
 }
 ],
-"pe_ttm": 50.34,
-"pb": 4.72,
-"total_mv_yi": 48.0,
+"pe_ttm": 48.72,
+"pb": 4.57,
+"total_mv_yi": 46.4,
 "mv_bucket": 1,
 "feat_ranks": {
-"rev_1": 0.6114,
-"rev_5": 0.3616,
-"rev_20": 0.358,
-"mom_250_20": 0.8016,
-"vol_20": 0.6461,
-"vol_60": 0.5732,
-"ivol_20": 0.9155,
-"maxret_20": 0.4214,
-"amihud_20": 0.5981,
-"turn_20": 0.5814,
-"turn_5": 0.688,
-"abn_turn": 0.7218,
-"vol_ratio_5": 0.5234,
-"pv_corr_20": 0.4288,
-"ovn_20": 0.3243,
-"intra_20": 0.3142,
-"gap_1": 0.7809,
-"close_pos_1": 0.8789,
-"dist_ma20": 0.4778,
-"high52": 0.7372,
-"limit_up_5": 0.5215,
-"ep": 0.5381,
-"bp": 0.1725,
+"rev_1": 0.7278,
+"rev_5": 0.5361,
+"rev_20": 0.5387,
+"mom_250_20": 0.7717,
+"vol_20": 0.6622,
+"vol_60": 0.5738,
+"ivol_20": 0.9279,
+"maxret_20": 0.4047,
+"amihud_20": 0.6034,
+"turn_20": 0.596,
+"turn_5": 0.6689,
+"abn_turn": 0.748,
+"vol_ratio_5": 0.1572,
+"pv_corr_20": 0.4458,
+"ovn_20": 0.4202,
+"intra_20": 0.5389,
+"gap_1": 0.9047,
+"close_pos_1": 0.9601,
+"dist_ma20": 0.5753,
+"high52": 0.745,
+"limit_up_5": 0.5219,
+"ep": 0.54,
+"bp": 0.1735,
 "roe": 0.7634,
 "e_growth": null,
 "e_revision": null,
-"size": 0.6235,
-"ind_mom_20": 0.5745,
-"rel_ind_20": 0.6114,
-"ind_mom_60": 0.4842,
-"rel_ind_60": 0.3432
+"size": 0.6297,
+"ind_mom_20": 0.6847,
+"rel_ind_20": 0.3617,
+"ind_mom_60": 0.4557,
+"rel_ind_60": 0.3213
 }
 },
 "sz301500": {
 "code": "sz301500",
 "name": "飞南资源",
 "industry": "环保",
-"value": 98.9,
-"short_model": 89.8,
-"total_base": 98.2,
-"price": 16.08,
+"value": 97.0,
+"short_model": 86.6,
+"total_base": 96.5,
+"price": 16.07,
 "pct_today": -0.0006,
 "suspended": false,
-"ret_since_pick": -0.0905,
+"ret_since_pick": -0.0911,
 "is_st": false,
 "reasons_value": [
 {
-"factor": "intra_20",
-"contrib": 0.0675,
-"pct": 77.9,
-"name": "日内未追高"
-},
-{
 "factor": "abn_turn",
-"contrib": 0.0518,
-"pct": 98.1,
+"contrib": 0.052,
+"pct": 98.3,
 "name": "换手未异常放大"
 },
 {
 "factor": "ivol_20",
-"contrib": 0.0514,
-"pct": 88.9,
+"contrib": 0.0503,
+"pct": 88.1,
 "name": "低特质波动"
 },
 {
+"factor": "intra_20",
+"contrib": 0.0398,
+"pct": 66.4,
+"name": "日内未追高"
+},
+{
 "factor": "pv_corr_20",
-"contrib": 0.0282,
-"pct": 64.6,
+"contrib": 0.0302,
+"pct": 65.6,
 "name": "量价背离"
 },
 {
-"factor": "rev_20",
-"contrib": 0.02,
-"pct": 69.3,
-"name": "20日回调"
+"factor": "vol_20",
+"contrib": 0.0137,
+"pct": 63.8,
+"name": "20日低波动"
 },
 {
-"factor": "vol_20",
-"contrib": 0.0138,
-"pct": 64.0,
-"name": "20日低波动"
+"factor": "amihud_20",
+"contrib": 0.0107,
+"pct": 58.7,
+"name": "非流动性溢价"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0526,
-"pct": 88.9
+"contrib": 0.0541,
+"pct": 88.1
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0216,
-"pct": 64.0
+"contrib": -0.0215,
+"pct": 63.8
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0144,
-"pct": 43.9
+"contrib": 0.0146,
+"pct": 41.6
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0137,
-"pct": 70.3
+"contrib": 0.0131,
+"pct": 69.4
 },
 {
-"factor": "rev_1",
-"name": "昨日回调",
-"contrib": 0.0135,
-"pct": 66.8
+"factor": "vol_60",
+"name": "60日低波动",
+"contrib": 0.0097,
+"pct": 62.9
 }
 ],
 "pe_ttm": 10.84,
@@ -4063,326 +4063,326 @@
 "total_mv_yi": 90.2,
 "mv_bucket": 3,
 "feat_ranks": {
-"rev_1": 0.6682,
-"rev_5": 0.4495,
-"rev_20": 0.6929,
-"mom_250_20": 0.1388,
-"vol_20": 0.6397,
-"vol_60": 0.6254,
-"ivol_20": 0.8892,
-"maxret_20": 0.5447,
-"amihud_20": 0.5953,
-"turn_20": 0.3472,
-"turn_5": 0.4385,
-"abn_turn": 0.9809,
-"vol_ratio_5": 0.0948,
-"pv_corr_20": 0.6464,
-"ovn_20": 0.7839,
-"intra_20": 0.7789,
-"gap_1": 0.83,
-"close_pos_1": 0.6481,
-"dist_ma20": 0.5872,
-"high52": 0.5951,
-"limit_up_5": 0.5215,
-"ep": 0.9544,
-"bp": 0.7033,
-"roe": 0.9086,
+"rev_1": 0.2822,
+"rev_5": 0.4077,
+"rev_20": 0.585,
+"mom_250_20": 0.1462,
+"vol_20": 0.6381,
+"vol_60": 0.6287,
+"ivol_20": 0.8806,
+"maxret_20": 0.5251,
+"amihud_20": 0.5874,
+"turn_20": 0.3471,
+"turn_5": 0.4157,
+"abn_turn": 0.9826,
+"vol_ratio_5": 0.1799,
+"pv_corr_20": 0.6565,
+"ovn_20": 0.743,
+"intra_20": 0.6644,
+"gap_1": 0.1309,
+"close_pos_1": 0.2823,
+"dist_ma20": 0.4787,
+"high52": 0.575,
+"limit_up_5": 0.5219,
+"ep": 0.9549,
+"bp": 0.6944,
+"roe": 0.9085,
 "e_growth": null,
 "e_revision": null,
-"size": 0.3829,
-"ind_mom_20": 0.3037,
-"rel_ind_20": 0.3487,
-"ind_mom_60": 0.4042,
-"rel_ind_60": 0.1386
+"size": 0.3799,
+"ind_mom_20": 0.3339,
+"rel_ind_20": 0.4286,
+"ind_mom_60": 0.4034,
+"rel_ind_60": 0.1714
 }
 },
 "sz002970": {
 "code": "sz002970",
 "name": "锐明技术",
 "industry": "计算机",
-"value": 85.9,
-"short_model": 83.1,
-"total_base": 88.7,
-"price": 28.93,
-"pct_today": 0.0066,
+"value": 95.1,
+"short_model": 87.9,
+"total_base": 95.9,
+"price": 27.98,
+"pct_today": -0.0328,
 "suspended": false,
-"ret_since_pick": -0.0493,
+"ret_since_pick": -0.0805,
 "is_st": false,
 "reasons_value": [
 {
-"factor": "ivol_20",
-"contrib": 0.0445,
-"pct": 83.7,
-"name": "低特质波动"
-},
-{
-"factor": "abn_turn",
-"contrib": 0.0376,
-"pct": 84.8,
-"name": "换手未异常放大"
-},
-{
 "factor": "intra_20",
-"contrib": 0.0298,
-"pct": 62.3,
+"contrib": 0.0478,
+"pct": 69.8,
 "name": "日内未追高"
 },
 {
+"factor": "ivol_20",
+"contrib": 0.0474,
+"pct": 85.9,
+"name": "低特质波动"
+},
+{
 "factor": "pv_corr_20",
-"contrib": 0.028,
-"pct": 64.5,
+"contrib": 0.0446,
+"pct": 73.1,
 "name": "量价背离"
 },
 {
+"factor": "abn_turn",
+"contrib": 0.0382,
+"pct": 85.5,
+"name": "换手未异常放大"
+},
+{
 "factor": "amihud_20",
-"contrib": 0.0269,
-"pct": 71.9,
+"contrib": 0.0273,
+"pct": 72.3,
 "name": "非流动性溢价"
 },
 {
-"factor": "vol_20",
-"contrib": 0.0065,
-"pct": 56.5,
-"name": "20日低波动"
+"factor": "rev_20",
+"contrib": 0.0171,
+"pct": 66.5,
+"name": "20日回调"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0472,
-"pct": 83.7
+"contrib": 0.047,
+"pct": 85.9
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0173,
-"pct": 71.9
+"contrib": 0.0167,
+"pct": 72.3
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0152,
-"pct": 56.5
+"contrib": -0.0163,
+"pct": 57.9
 },
 {
 "factor": "mom_250_20",
 "name": "长期超跌",
-"contrib": -0.0123,
-"pct": 85.0
+"contrib": -0.0139,
+"pct": 83.2
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0114,
-"pct": 51.1
+"contrib": 0.0115,
+"pct": 50.3
 }
 ],
-"pe_ttm": 20.5,
-"pb": 2.38,
-"total_mv_yi": 53.5,
+"pe_ttm": 19.82,
+"pb": 2.3,
+"total_mv_yi": 51.7,
 "mv_bucket": 2,
 "feat_ranks": {
-"rev_1": 0.4891,
-"rev_5": 0.4478,
-"rev_20": 0.556,
-"mom_250_20": 0.8497,
-"vol_20": 0.5654,
-"vol_60": 0.5061,
-"ivol_20": 0.8372,
-"maxret_20": 0.7333,
-"amihud_20": 0.7192,
-"turn_20": 0.5449,
-"turn_5": 0.5109,
-"abn_turn": 0.8484,
-"vol_ratio_5": 0.4828,
-"pv_corr_20": 0.6454,
-"ovn_20": 0.6822,
-"intra_20": 0.623,
-"gap_1": 0.4579,
-"close_pos_1": 0.8901,
-"dist_ma20": 0.5516,
-"high52": 0.9002,
-"limit_up_5": 0.5215,
-"ep": 0.7953,
-"bp": 0.4958,
-"roe": 0.8348,
+"rev_1": 0.7369,
+"rev_5": 0.5182,
+"rev_20": 0.6646,
+"mom_250_20": 0.8323,
+"vol_20": 0.5791,
+"vol_60": 0.5112,
+"ivol_20": 0.8591,
+"maxret_20": 0.7217,
+"amihud_20": 0.7231,
+"turn_20": 0.5502,
+"turn_5": 0.5026,
+"abn_turn": 0.8548,
+"vol_ratio_5": 0.4133,
+"pv_corr_20": 0.7312,
+"ovn_20": 0.596,
+"intra_20": 0.6976,
+"gap_1": 0.2619,
+"close_pos_1": 0.6491,
+"dist_ma20": 0.6206,
+"high52": 0.9045,
+"limit_up_5": 0.5219,
+"ep": 0.8054,
+"bp": 0.5044,
+"roe": 0.8338,
 "e_growth": null,
 "e_revision": null,
-"size": 0.5789,
-"ind_mom_20": 0.9647,
-"rel_ind_20": 0.1901,
-"ind_mom_60": 0.872,
-"rel_ind_60": 0.0973
+"size": 0.5831,
+"ind_mom_20": 0.8834,
+"rel_ind_20": 0.2031,
+"ind_mom_60": 0.8905,
+"rel_ind_60": 0.0614
 }
 },
 "sz002803": {
 "code": "sz002803",
 "name": "吉宏股份",
 "industry": "商贸零售",
-"value": 62.1,
-"short_model": 81.5,
-"total_base": 72.0,
-"price": 12.3,
-"pct_today": 0.0149,
+"value": 67.8,
+"short_model": 91.1,
+"total_base": 80.8,
+"price": 11.99,
+"pct_today": -0.0252,
 "suspended": false,
-"ret_since_pick": -0.0793,
+"ret_since_pick": -0.1025,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "ivol_20",
-"contrib": 0.0444,
-"pct": 83.6,
+"contrib": 0.0455,
+"pct": 84.4,
 "name": "低特质波动"
 },
 {
-"factor": "pv_corr_20",
-"contrib": 0.0119,
-"pct": 56.2,
-"name": "量价背离"
-},
-{
-"factor": "vol_20",
-"contrib": 0.0059,
-"pct": 56.0,
-"name": "20日低波动"
-},
-{
-"factor": "rev_20",
-"contrib": 0.005,
-"pct": 54.8,
-"name": "20日回调"
-},
-{
 "factor": "intra_20",
-"contrib": 0.0046,
-"pct": 51.9,
+"contrib": 0.0267,
+"pct": 61.0,
 "name": "日内未追高"
 },
 {
+"factor": "rev_20",
+"contrib": 0.0122,
+"pct": 61.8,
+"name": "20日回调"
+},
+{
+"factor": "vol_20",
+"contrib": 0.0066,
+"pct": 56.6,
+"name": "20日低波动"
+},
+{
 "factor": "abn_turn",
-"contrib": 0.0044,
-"pct": 54.1,
+"contrib": 0.0063,
+"pct": 55.8,
 "name": "换手未异常放大"
+},
+{
+"factor": "amihud_20",
+"contrib": 0.0053,
+"pct": 54.3,
+"name": "非流动性溢价"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0509,
-"pct": 83.6
+"contrib": 0.0517,
+"pct": 84.4
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0161,
-"pct": 56.0
+"contrib": -0.0164,
+"pct": 56.6
+},
+{
+"factor": "rev_1",
+"name": "昨日回调",
+"contrib": 0.0124,
+"pct": 61.7
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0129,
-"pct": 43.6
+"contrib": 0.012,
+"pct": 43.5
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0117,
-"pct": 59.7
-},
-{
-"factor": "mom_250_20",
-"name": "长期超跌",
-"contrib": 0.0088,
-"pct": 47.4
+"contrib": 0.0119,
+"pct": 59.8
 }
 ],
-"pe_ttm": 21.48,
-"pb": 1.98,
-"total_mv_yi": 56.3,
+"pe_ttm": 20.94,
+"pb": 1.93,
+"total_mv_yi": 54.9,
 "mv_bucket": 2,
 "feat_ranks": {
-"rev_1": 0.3189,
-"rev_5": 0.5522,
-"rev_20": 0.5479,
-"mom_250_20": 0.474,
-"vol_20": 0.5599,
-"vol_60": 0.4001,
-"ivol_20": 0.8362,
-"maxret_20": 0.6867,
-"amihud_20": 0.5361,
-"turn_20": 0.3653,
-"turn_5": 0.4357,
-"abn_turn": 0.5408,
-"vol_ratio_5": 0.3298,
-"pv_corr_20": 0.5618,
-"ovn_20": 0.41,
-"intra_20": 0.5191,
-"gap_1": 0.2624,
-"close_pos_1": 0.5076,
-"dist_ma20": 0.5986,
-"high52": 0.7245,
-"limit_up_5": 0.5215,
-"ep": 0.7818,
-"bp": 0.5972,
+"rev_1": 0.6174,
+"rev_5": 0.6439,
+"rev_20": 0.6178,
+"mom_250_20": 0.4542,
+"vol_20": 0.5664,
+"vol_60": 0.4059,
+"ivol_20": 0.8445,
+"maxret_20": 0.6737,
+"amihud_20": 0.543,
+"turn_20": 0.372,
+"turn_5": 0.4355,
+"abn_turn": 0.5581,
+"vol_ratio_5": 0.5208,
+"pv_corr_20": 0.5203,
+"ovn_20": 0.4233,
+"intra_20": 0.6101,
+"gap_1": 0.692,
+"close_pos_1": 0.8432,
+"dist_ma20": 0.6245,
+"high52": 0.7304,
+"limit_up_5": 0.5219,
+"ep": 0.7851,
+"bp": 0.5981,
 "roe": 0.7548,
 "e_growth": null,
 "e_revision": null,
-"size": 0.5562,
-"ind_mom_20": 0.2104,
-"rel_ind_20": 0.562,
-"ind_mom_60": 0.4234,
-"rel_ind_60": 0.0562
+"size": 0.559,
+"ind_mom_20": 0.179,
+"rel_ind_20": 0.4501,
+"ind_mom_60": 0.5092,
+"rel_ind_60": 0.0727
 }
 },
 "sz002683": {
 "code": "sz002683",
 "name": "广东宏大",
 "industry": "基础化工",
-"value": 32.1,
-"short_model": 32.1,
-"total_base": 29.0,
-"price": 28.53,
-"pct_today": 0.0018,
+"value": 46.8,
+"short_model": 35.1,
+"total_base": 40.0,
+"price": 28.05,
+"pct_today": -0.0168,
 "suspended": false,
-"ret_since_pick": 0.061,
+"ret_since_pick": 0.0431,
 "is_st": false,
 "reasons_value": [
 {
-"factor": "intra_20",
-"contrib": -0.0681,
-"pct": 21.9,
-"name": "日内未追高"
-},
-{
 "factor": "pv_corr_20",
-"contrib": 0.0599,
-"pct": 81.1,
+"contrib": 0.057,
+"pct": 79.6,
 "name": "量价背离"
 },
 {
+"factor": "intra_20",
+"contrib": -0.0504,
+"pct": 29.2,
+"name": "日内未追高"
+},
+{
 "factor": "rev_20",
-"contrib": -0.0335,
-"pct": 17.7,
+"contrib": -0.0276,
+"pct": 23.4,
 "name": "20日回调"
 },
 {
 "factor": "amihud_20",
-"contrib": -0.0255,
-"pct": 29.2,
+"contrib": -0.0256,
+"pct": 29.1,
 "name": "非流动性溢价"
 },
 {
 "factor": "vol_20",
-"contrib": -0.0074,
-"pct": 42.5,
+"contrib": -0.0086,
+"pct": 41.4,
 "name": "20日低波动"
 },
 {
 "factor": "abn_turn",
-"contrib": 0.0019,
-"pct": 51.8,
+"contrib": 0.0025,
+"pct": 52.3,
 "name": "换手未异常放大"
 }
 ],
@@ -4390,119 +4390,119 @@
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": -0.0239,
-"pct": 29.2
+"contrib": -0.0247,
+"pct": 29.1
 },
 {
 "factor": "rev_5",
 "name": "5日回调",
-"contrib": -0.0152,
-"pct": 13.5
+"contrib": -0.0167,
+"pct": 12.4
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0128,
-"pct": 74.1
+"contrib": 0.0112,
+"pct": 72.0
 },
 {
-"factor": "ivol_20",
-"name": "低特质波动",
-"contrib": 0.0123,
-"pct": 50.4
+"factor": "turn_20",
+"name": "20日低换手",
+"contrib": -0.0085,
+"pct": 71.7
 },
 {
-"factor": "rev_1",
-"name": "昨日回调",
-"contrib": 0.0122,
-"pct": 61.1
+"factor": "pv_corr_20",
+"name": "量价背离",
+"contrib": 0.0084,
+"pct": 79.6
 }
 ],
-"pe_ttm": 21.7,
-"pb": 3.08,
-"total_mv_yi": 216.8,
+"pe_ttm": 21.34,
+"pb": 3.02,
+"total_mv_yi": 213.2,
 "mv_bucket": 4,
 "feat_ranks": {
-"rev_1": 0.6109,
-"rev_5": 0.1349,
-"rev_20": 0.1767,
-"mom_250_20": 0.7763,
-"vol_20": 0.4253,
-"vol_60": 0.3516,
-"ivol_20": 0.5038,
-"maxret_20": 0.4023,
-"amihud_20": 0.2918,
-"turn_20": 0.7168,
-"turn_5": 0.7405,
-"abn_turn": 0.5177,
-"vol_ratio_5": 0.0559,
-"pv_corr_20": 0.8106,
-"ovn_20": 0.6191,
-"intra_20": 0.2187,
-"gap_1": 0.3774,
-"close_pos_1": 0.1923,
-"dist_ma20": 0.1588,
-"high52": 0.5192,
-"limit_up_5": 0.5215,
-"ep": 0.7785,
-"bp": 0.346,
-"roe": 0.8942,
+"rev_1": 0.4863,
+"rev_5": 0.1243,
+"rev_20": 0.2341,
+"mom_250_20": 0.766,
+"vol_20": 0.4135,
+"vol_60": 0.3586,
+"ivol_20": 0.5002,
+"maxret_20": 0.3853,
+"amihud_20": 0.2912,
+"turn_20": 0.7167,
+"turn_5": 0.7195,
+"abn_turn": 0.5232,
+"vol_ratio_5": 0.4276,
+"pv_corr_20": 0.7957,
+"ovn_20": 0.6751,
+"intra_20": 0.2919,
+"gap_1": 0.8358,
+"close_pos_1": 0.6408,
+"dist_ma20": 0.2164,
+"high52": 0.5143,
+"limit_up_5": 0.5219,
+"ep": 0.7802,
+"bp": 0.3412,
+"roe": 0.8935,
 "e_growth": null,
 "e_revision": null,
-"size": 0.1747,
-"ind_mom_20": 0.2577,
-"rel_ind_20": 0.8708,
-"ind_mom_60": 0.3083,
-"rel_ind_60": 0.9135
+"size": 0.1766,
+"ind_mom_20": 0.2881,
+"rel_ind_20": 0.8225,
+"ind_mom_60": 0.2955,
+"rel_ind_60": 0.8798
 }
 },
 "sz001215": {
 "code": "sz001215",
 "name": "千味央厨",
 "industry": "食品饮料",
-"value": 48.2,
-"short_model": 79.3,
-"total_base": 61.4,
-"price": 26.57,
-"pct_today": 0.0141,
+"value": 49.4,
+"short_model": 83.4,
+"total_base": 64.5,
+"price": 26.12,
+"pct_today": -0.0169,
 "suspended": false,
-"ret_since_pick": 0.0196,
+"ret_since_pick": 0.0023,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "pv_corr_20",
-"contrib": 0.0811,
-"pct": 92.1,
+"contrib": 0.0768,
+"pct": 89.8,
 "name": "量价背离"
 },
 {
 "factor": "intra_20",
-"contrib": -0.0637,
-"pct": 23.7,
+"contrib": -0.0512,
+"pct": 28.9,
 "name": "日内未追高"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0467,
-"pct": 88.1,
+"contrib": 0.0459,
+"pct": 87.4,
 "name": "非流动性溢价"
 },
 {
 "factor": "abn_turn",
-"contrib": 0.0306,
-"pct": 78.4,
+"contrib": 0.0304,
+"pct": 78.2,
 "name": "换手未异常放大"
 },
 {
 "factor": "rev_20",
-"contrib": -0.0248,
-"pct": 26.0,
+"contrib": -0.0172,
+"pct": 33.4,
 "name": "20日回调"
 },
 {
 "factor": "ivol_20",
-"contrib": 0.0143,
-"pct": 60.8,
+"contrib": 0.0134,
+"pct": 60.2,
 "name": "低特质波动"
 }
 ],
@@ -4510,119 +4510,119 @@
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0435,
-"pct": 88.1
+"contrib": 0.0409,
+"pct": 87.4
 },
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0224,
-"pct": 60.8
+"contrib": 0.0229,
+"pct": 60.2
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0142,
-"pct": 78.4
+"contrib": 0.0148,
+"pct": 78.5
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0113,
-"pct": 54.9
+"contrib": 0.011,
+"pct": 56.7
 },
 {
 "factor": "vol_60",
 "name": "60日低波动",
 "contrib": 0.0105,
-"pct": 66.2
+"pct": 66.0
 }
 ],
-"pe_ttm": 42.61,
-"pb": 1.37,
-"total_mv_yi": 25.8,
+"pe_ttm": 41.89,
+"pb": 1.35,
+"total_mv_yi": 25.4,
 "mv_bucket": 0,
 "feat_ranks": {
-"rev_1": 0.3349,
-"rev_5": 0.769,
-"rev_20": 0.2604,
-"mom_250_20": 0.7892,
-"vol_20": 0.4787,
-"vol_60": 0.6617,
-"ivol_20": 0.6084,
-"maxret_20": 0.4866,
-"amihud_20": 0.8811,
-"turn_20": 0.6096,
-"turn_5": 0.5491,
-"abn_turn": 0.7837,
-"vol_ratio_5": 0.8429,
-"pv_corr_20": 0.9207,
-"ovn_20": 0.3768,
-"intra_20": 0.2369,
-"gap_1": 0.3612,
-"close_pos_1": 0.4429,
-"dist_ma20": 0.4491,
-"high52": 0.5111,
-"limit_up_5": 0.5215,
-"ep": 0.5799,
-"bp": 0.7842,
-"roe": 0.4486,
+"rev_1": 0.4853,
+"rev_5": 0.733,
+"rev_20": 0.3344,
+"mom_250_20": 0.7885,
+"vol_20": 0.4646,
+"vol_60": 0.6605,
+"ivol_20": 0.6015,
+"maxret_20": 0.4692,
+"amihud_20": 0.8743,
+"turn_20": 0.6101,
+"turn_5": 0.5667,
+"abn_turn": 0.7817,
+"vol_ratio_5": 0.9004,
+"pv_corr_20": 0.898,
+"ovn_20": 0.3526,
+"intra_20": 0.2886,
+"gap_1": 0.843,
+"close_pos_1": 0.5822,
+"dist_ma20": 0.4833,
+"high52": 0.5084,
+"limit_up_5": 0.5219,
+"ep": 0.5778,
+"bp": 0.7849,
+"roe": 0.4477,
 "e_growth": null,
 "e_revision": null,
-"size": 0.888,
-"ind_mom_20": 0.917,
-"rel_ind_20": 0.5238,
-"ind_mom_60": 0.9782,
-"rel_ind_60": 0.1491
+"size": 0.8838,
+"ind_mom_20": 0.9553,
+"rel_ind_20": 0.4945,
+"ind_mom_60": 0.9553,
+"rel_ind_60": 0.1623
 }
 },
 "sz000757": {
 "code": "sz000757",
 "name": "浩物股份",
 "industry": "汽车",
-"value": 74.0,
-"short_model": 92.3,
+"value": 73.5,
+"short_model": 99.1,
 "total_base": null,
-"price": 3.14,
-"pct_today": 0.0261,
+"price": 3.04,
+"pct_today": -0.0318,
 "suspended": false,
-"ret_since_pick": -0.0398,
+"ret_since_pick": -0.0703,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "pv_corr_20",
-"contrib": 0.0762,
-"pct": 89.5,
+"contrib": 0.0685,
+"pct": 85.5,
 "name": "量价背离"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0591,
-"pct": 98.3,
+"contrib": 0.0595,
+"pct": 98.5,
 "name": "非流动性溢价"
 },
 {
 "factor": "ivol_20",
-"contrib": 0.0419,
-"pct": 81.7,
+"contrib": 0.0395,
+"pct": 79.9,
 "name": "低特质波动"
 },
 {
 "factor": "intra_20",
-"contrib": 0.0135,
-"pct": 55.6,
+"contrib": 0.0247,
+"pct": 60.2,
 "name": "日内未追高"
 },
 {
 "factor": "rev_20",
-"contrib": 0.003,
-"pct": 52.9,
+"contrib": 0.008,
+"pct": 57.7,
 "name": "20日回调"
 },
 {
 "factor": "vol_20",
-"contrib": -0.0016,
-"pct": 48.4,
+"contrib": -0.0046,
+"pct": 45.3,
 "name": "20日低波动"
 }
 ],
@@ -4630,119 +4630,119 @@
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0427,
-"pct": 98.3
+"contrib": 0.0395,
+"pct": 98.5
 },
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0426,
-"pct": 81.7
-},
-{
-"factor": "rev_1",
-"name": "昨日回调",
-"contrib": -0.0223,
-"pct": 15.6
+"contrib": 0.0388,
+"pct": 79.9
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0138,
-"pct": 88.3
+"contrib": 0.0187,
+"pct": 89.2
+},
+{
+"factor": "rev_1",
+"name": "昨日回调",
+"contrib": 0.0129,
+"pct": 73.1
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0121,
+"contrib": 0.0125,
 "pct": 54.2
 }
 ],
-"pe_ttm": 47.23,
-"pb": 1.04,
-"total_mv_yi": 16.6,
+"pe_ttm": 45.73,
+"pb": 1.0,
+"total_mv_yi": 16.0,
 "mv_bucket": 0,
 "feat_ranks": {
-"rev_1": 0.1559,
-"rev_5": 0.791,
-"rev_20": 0.5288,
-"mom_250_20": 0.7679,
-"vol_20": 0.4835,
-"vol_60": 0.6243,
-"ivol_20": 0.8171,
-"maxret_20": 0.5876,
-"amihud_20": 0.9828,
-"turn_20": 0.6012,
-"turn_5": 0.5421,
-"abn_turn": 0.5143,
-"vol_ratio_5": 0.4305,
-"pv_corr_20": 0.8949,
-"ovn_20": 0.5757,
-"intra_20": 0.5556,
-"gap_1": 0.5875,
-"close_pos_1": 0.1521,
-"dist_ma20": 0.617,
-"high52": 0.4032,
-"limit_up_5": 0.5214,
-"ep": 0.5538,
-"bp": 0.8835,
-"roe": 0.3937,
+"rev_1": 0.7312,
+"rev_5": 0.7916,
+"rev_20": 0.5772,
+"mom_250_20": 0.7885,
+"vol_20": 0.4532,
+"vol_60": 0.6177,
+"ivol_20": 0.7991,
+"maxret_20": 0.5674,
+"amihud_20": 0.9854,
+"turn_20": 0.6013,
+"turn_5": 0.5416,
+"abn_turn": 0.5165,
+"vol_ratio_5": 0.6034,
+"pv_corr_20": 0.855,
+"ovn_20": 0.5702,
+"intra_20": 0.602,
+"gap_1": 0.697,
+"close_pos_1": 0.7225,
+"dist_ma20": 0.6878,
+"high52": 0.4269,
+"limit_up_5": 0.5217,
+"ep": 0.5547,
+"bp": 0.8918,
+"roe": 0.3914,
 "e_growth": null,
 "e_revision": null,
-"size": 0.9822,
-"ind_mom_20": 0.8467,
-"rel_ind_20": 0.2976,
-"ind_mom_60": 0.8107,
-"rel_ind_60": 0.1274
+"size": 0.9821,
+"ind_mom_20": 0.822,
+"rel_ind_20": 0.2864,
+"ind_mom_60": 0.7917,
+"rel_ind_60": 0.1265
 }
 },
 "sz002918": {
 "code": "sz002918",
 "name": "蒙娜丽莎",
 "industry": "轻工制造",
-"value": 14.9,
-"short_model": 14.9,
-"total_base": 12.5,
-"price": 8.68,
-"pct_today": 0.0164,
+"value": 23.2,
+"short_model": 35.2,
+"total_base": 24.0,
+"price": 8.01,
+"pct_today": -0.0772,
 "suspended": false,
-"ret_since_pick": 0.0796,
+"ret_since_pick": -0.0037,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "ivol_20",
-"contrib": -0.0559,
-"pct": 7.7,
+"contrib": -0.0573,
+"pct": 6.6,
 "name": "低特质波动"
 },
 {
-"factor": "pv_corr_20",
-"contrib": -0.0441,
-"pct": 27.1,
-"name": "量价背离"
+"factor": "intra_20",
+"contrib": 0.0531,
+"pct": 71.9,
+"name": "日内未追高"
 },
 {
 "factor": "vol_20",
-"contrib": -0.0394,
-"pct": 10.1,
+"contrib": -0.0418,
+"pct": 7.7,
 "name": "20日低波动"
 },
 {
-"factor": "rev_20",
-"contrib": -0.0387,
-"pct": 12.6,
-"name": "20日回调"
-},
-{
 "factor": "abn_turn",
-"contrib": -0.0383,
-"pct": 14.4,
+"contrib": -0.0406,
+"pct": 12.4,
 "name": "换手未异常放大"
 },
 {
+"factor": "pv_corr_20",
+"contrib": -0.0338,
+"pct": 32.5,
+"name": "量价背离"
+},
+{
 "factor": "amihud_20",
-"contrib": 0.0246,
-"pct": 70.1,
+"contrib": 0.0211,
+"pct": 67.2,
 "name": "非流动性溢价"
 }
 ],
@@ -4750,239 +4750,239 @@
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": -0.1564,
-"pct": 7.7
+"contrib": -0.1763,
+"pct": 6.6
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": 0.1074,
-"pct": 10.1
+"contrib": 0.1144,
+"pct": 7.7
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": -0.0769,
-"pct": 1.3
+"contrib": -0.0691,
+"pct": 1.2
 },
 {
 "factor": "mom_250_20",
 "name": "长期超跌",
-"contrib": -0.0381,
-"pct": 90.0
+"contrib": -0.0353,
+"pct": 89.5
 },
 {
 "factor": "turn_20",
 "name": "20日低换手",
-"contrib": 0.0282,
-"pct": 6.9
+"contrib": 0.0307,
+"pct": 5.9
 }
 ],
-"pe_ttm": 50.82,
-"pb": 1.09,
-"total_mv_yi": 35.5,
+"pe_ttm": 46.9,
+"pb": 1.0,
+"total_mv_yi": 32.8,
 "mv_bucket": 1,
 "feat_ranks": {
-"rev_1": 0.2834,
-"rev_5": 0.5305,
-"rev_20": 0.1263,
-"mom_250_20": 0.8997,
-"vol_20": 0.1015,
-"vol_60": 0.4662,
-"ivol_20": 0.0766,
-"maxret_20": 0.1606,
-"amihud_20": 0.7011,
-"turn_20": 0.0692,
-"turn_5": 0.0129,
-"abn_turn": 0.1445,
-"vol_ratio_5": 0.7958,
-"pv_corr_20": 0.2715,
-"ovn_20": 0.9859,
-"intra_20": 0.4587,
-"gap_1": 0.7453,
-"close_pos_1": 0.2136,
-"dist_ma20": 0.1729,
-"high52": 0.688,
-"limit_up_5": 0.0256,
-"ep": 0.5364,
-"bp": 0.8697,
-"roe": 0.3884,
+"rev_1": 0.972,
+"rev_5": 0.9914,
+"rev_20": 0.3899,
+"mom_250_20": 0.8952,
+"vol_20": 0.0774,
+"vol_60": 0.4353,
+"ivol_20": 0.0662,
+"maxret_20": 0.1552,
+"amihud_20": 0.6725,
+"turn_20": 0.0585,
+"turn_5": 0.0122,
+"abn_turn": 0.1237,
+"vol_ratio_5": 0.8817,
+"pv_corr_20": 0.3247,
+"ovn_20": 0.9873,
+"intra_20": 0.7191,
+"gap_1": 0.7228,
+"close_pos_1": 0.8804,
+"dist_ma20": 0.5635,
+"high52": 0.7495,
+"limit_up_5": 0.5219,
+"ep": 0.5492,
+"bp": 0.8919,
+"roe": 0.3873,
 "e_growth": null,
 "e_revision": null,
-"size": 0.7577,
-"ind_mom_20": 0.7738,
-"rel_ind_20": 0.8366,
-"ind_mom_60": 0.5556,
-"rel_ind_60": 0.4312
+"size": 0.7838,
+"ind_mom_20": 0.7412,
+"rel_ind_20": 0.5382,
+"ind_mom_60": 0.5327,
+"rel_ind_60": 0.3015
 }
 },
 "sz301281": {
 "code": "sz301281",
 "name": "科源制药",
 "industry": "医药生物",
-"value": 54.5,
-"short_model": 79.7,
-"total_base": 65.9,
-"price": 27.12,
-"pct_today": 0.0059,
+"value": 55.5,
+"short_model": 78.5,
+"total_base": 66.7,
+"price": 27.21,
+"pct_today": 0.0033,
 "suspended": false,
-"ret_since_pick": -0.1653,
+"ret_since_pick": -0.1625,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "intra_20",
-"contrib": 0.0601,
-"pct": 74.8,
+"contrib": 0.049,
+"pct": 70.2,
 "name": "日内未追高"
 },
 {
-"factor": "rev_20",
-"contrib": 0.033,
-"pct": 81.9,
-"name": "20日回调"
+"factor": "pv_corr_20",
+"contrib": 0.0265,
+"pct": 63.7,
+"name": "量价背离"
 },
 {
 "factor": "ivol_20",
-"contrib": 0.03,
-"pct": 72.7,
+"contrib": 0.0256,
+"pct": 69.4,
 "name": "低特质波动"
 },
 {
+"factor": "rev_20",
+"contrib": 0.0249,
+"pct": 74.0,
+"name": "20日回调"
+},
+{
 "factor": "amihud_20",
-"contrib": 0.0175,
-"pct": 64.3,
+"contrib": 0.0162,
+"pct": 63.2,
 "name": "非流动性溢价"
 },
 {
 "factor": "abn_turn",
-"contrib": -0.0155,
-"pct": 35.6,
+"contrib": -0.0107,
+"pct": 40.1,
 "name": "换手未异常放大"
-},
-{
-"factor": "vol_20",
-"contrib": -0.007,
-"pct": 42.9,
-"name": "20日低波动"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0383,
-"pct": 72.7
-},
-{
-"factor": "gap_1",
-"name": "今日跳空",
-"contrib": -0.0293,
-"pct": 98.3
-},
-{
-"factor": "amihud_20",
-"name": "非流动性溢价",
-"contrib": 0.0137,
-"pct": 64.3
+"contrib": 0.025,
+"pct": 69.4
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0129,
-"pct": 50.5
+"contrib": 0.0139,
+"pct": 49.4
+},
+{
+"factor": "amihud_20",
+"name": "非流动性溢价",
+"contrib": 0.0128,
+"pct": 63.2
+},
+{
+"factor": "rev_1",
+"name": "昨日回调",
+"contrib": -0.0127,
+"pct": 23.2
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0106,
-"pct": 58.9
+"contrib": 0.011,
+"pct": 57.7
 }
 ],
-"pe_ttm": 41.7,
-"pb": 2.01,
-"total_mv_yi": 29.4,
+"pe_ttm": 41.84,
+"pb": 2.02,
+"total_mv_yi": 29.5,
 "mv_bucket": 0,
 "feat_ranks": {
-"rev_1": 0.5073,
-"rev_5": 0.6422,
-"rev_20": 0.8187,
-"mom_250_20": 0.1455,
-"vol_20": 0.4291,
-"vol_60": 0.3836,
-"ivol_20": 0.7271,
-"maxret_20": 0.5671,
-"amihud_20": 0.643,
-"turn_20": 0.3266,
-"turn_5": 0.5049,
-"abn_turn": 0.3558,
-"vol_ratio_5": 0.7605,
-"pv_corr_20": 0.4752,
-"ovn_20": 0.2438,
-"intra_20": 0.7481,
-"gap_1": 0.9833,
-"close_pos_1": 0.602,
-"dist_ma20": 0.6416,
-"high52": 0.6918,
-"limit_up_5": 0.5215,
-"ep": 0.5852,
-"bp": 0.589,
-"roe": 0.535,
+"rev_1": 0.2325,
+"rev_5": 0.3587,
+"rev_20": 0.7401,
+"mom_250_20": 0.1467,
+"vol_20": 0.4355,
+"vol_60": 0.3818,
+"ivol_20": 0.6942,
+"maxret_20": 0.5468,
+"amihud_20": 0.6323,
+"turn_20": 0.349,
+"turn_5": 0.4943,
+"abn_turn": 0.4009,
+"vol_ratio_5": 0.1639,
+"pv_corr_20": 0.6374,
+"ovn_20": 0.2998,
+"intra_20": 0.7023,
+"gap_1": 0.3854,
+"close_pos_1": 0.3399,
+"dist_ma20": 0.4878,
+"high52": 0.67,
+"limit_up_5": 0.5219,
+"ep": 0.5781,
+"bp": 0.5771,
+"roe": 0.5349,
 "e_growth": null,
 "e_revision": null,
-"size": 0.843,
-"ind_mom_20": 0.5745,
-"rel_ind_20": 0.1438,
-"ind_mom_60": 0.4842,
-"rel_ind_60": 0.0402
+"size": 0.8307,
+"ind_mom_20": 0.6847,
+"rel_ind_20": 0.1732,
+"ind_mom_60": 0.4557,
+"rel_ind_60": 0.0617
 }
 },
 "sz002788": {
 "code": "sz002788",
 "name": "鹭燕医药",
 "industry": "医药生物",
-"value": 86.3,
-"short_model": 95.2,
-"total_base": 93.7,
-"price": 8.42,
-"pct_today": 0.0072,
+"value": 84.5,
+"short_model": 94.1,
+"total_base": 92.9,
+"price": 8.39,
+"pct_today": -0.0036,
 "suspended": false,
-"ret_since_pick": -0.0288,
+"ret_since_pick": -0.0323,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "pv_corr_20",
-"contrib": 0.0853,
-"pct": 94.2,
+"contrib": 0.0825,
+"pct": 92.8,
 "name": "量价背离"
 },
 {
 "factor": "ivol_20",
-"contrib": 0.0633,
-"pct": 97.9,
+"contrib": 0.0627,
+"pct": 97.5,
 "name": "低特质波动"
 },
 {
 "factor": "abn_turn",
 "contrib": 0.0535,
-"pct": 99.6,
+"pct": 99.7,
 "name": "换手未异常放大"
 },
 {
 "factor": "vol_20",
-"contrib": 0.0314,
-"pct": 81.7,
+"contrib": 0.0318,
+"pct": 82.1,
 "name": "20日低波动"
 },
 {
 "factor": "intra_20",
-"contrib": -0.0252,
-"pct": 39.6,
+"contrib": -0.0228,
+"pct": 40.6,
 "name": "日内未追高"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0175,
-"pct": 64.3,
+"contrib": 0.0161,
+"pct": 63.1,
 "name": "非流动性溢价"
 }
 ],
@@ -4990,435 +4990,435 @@
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.063,
-"pct": 97.9
+"contrib": 0.0623,
+"pct": 97.5
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0266,
-"pct": 81.7
+"contrib": -0.0259,
+"pct": 82.1
 },
 {
 "factor": "bp",
 "name": "账面市值比 B/P",
-"contrib": 0.0185,
-"pct": 90.5
+"contrib": 0.0173,
+"pct": 90.4
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0119,
-"pct": 53.1
+"contrib": 0.012,
+"pct": 51.3
 },
 {
-"factor": "vol_60",
-"name": "60日低波动",
-"contrib": 0.0114,
-"pct": 83.3
+"factor": "pv_corr_20",
+"name": "量价背离",
+"contrib": 0.0112,
+"pct": 92.8
 }
 ],
-"pe_ttm": 11.96,
+"pe_ttm": 11.92,
 "pb": 0.97,
-"total_mv_yi": 32.7,
+"total_mv_yi": 32.6,
 "mv_bucket": 1,
 "feat_ranks": {
-"rev_1": 0.4782,
-"rev_5": 0.5247,
-"rev_20": 0.4364,
-"mom_250_20": 0.7088,
-"vol_20": 0.8171,
-"vol_60": 0.8334,
-"ivol_20": 0.9792,
-"maxret_20": 0.6953,
-"amihud_20": 0.6426,
-"turn_20": 0.6005,
-"turn_5": 0.5307,
-"abn_turn": 0.9964,
-"vol_ratio_5": 0.5191,
-"pv_corr_20": 0.9425,
-"ovn_20": 0.3207,
-"intra_20": 0.3959,
-"gap_1": 0.7959,
-"close_pos_1": 0.156,
-"dist_ma20": 0.5337,
-"high52": 0.942,
-"limit_up_5": 0.5215,
-"ep": 0.9351,
-"bp": 0.9054,
-"roe": 0.7092,
+"rev_1": 0.3154,
+"rev_5": 0.5416,
+"rev_20": 0.4147,
+"mom_250_20": 0.8282,
+"vol_20": 0.8211,
+"vol_60": 0.8372,
+"ivol_20": 0.9747,
+"maxret_20": 0.6818,
+"amihud_20": 0.6312,
+"turn_20": 0.6032,
+"turn_5": 0.5131,
+"abn_turn": 0.9967,
+"vol_ratio_5": 0.5401,
+"pv_corr_20": 0.9276,
+"ovn_20": 0.3939,
+"intra_20": 0.4059,
+"gap_1": 0.5049,
+"close_pos_1": 0.1871,
+"dist_ma20": 0.4658,
+"high52": 0.9339,
+"limit_up_5": 0.5219,
+"ep": 0.9379,
+"bp": 0.9035,
+"roe": 0.7106,
 "e_growth": null,
 "e_revision": null,
-"size": 0.794,
-"ind_mom_20": 0.5745,
-"rel_ind_20": 0.5082,
-"ind_mom_60": 0.4842,
-"rel_ind_60": 0.3769
+"size": 0.7863,
+"ind_mom_20": 0.6847,
+"rel_ind_20": 0.5124,
+"ind_mom_60": 0.4557,
+"rel_ind_60": 0.4035
 }
 },
 "sz001376": {
 "code": "sz001376",
 "name": "百通能源",
 "industry": "公用事业",
-"value": 74.8,
-"short_model": 75.3,
-"total_base": 77.7,
-"price": 8.27,
-"pct_today": -0.0271,
+"value": 64.6,
+"short_model": 70.7,
+"total_base": 69.2,
+"price": 8.33,
+"pct_today": 0.0073,
 "suspended": false,
-"ret_since_pick": -0.0687,
+"ret_since_pick": -0.0619,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "ivol_20",
-"contrib": 0.0458,
-"pct": 84.7,
+"contrib": 0.0397,
+"pct": 80.1,
 "name": "低特质波动"
 },
 {
 "factor": "abn_turn",
-"contrib": 0.0368,
-"pct": 84.1,
+"contrib": 0.0354,
+"pct": 82.9,
 "name": "换手未异常放大"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0264,
-"pct": 71.5,
+"contrib": 0.0241,
+"pct": 69.6,
 "name": "非流动性溢价"
 },
 {
 "factor": "pv_corr_20",
-"contrib": 0.0242,
-"pct": 62.5,
+"contrib": 0.0191,
+"pct": 59.9,
 "name": "量价背离"
 },
 {
 "factor": "vol_20",
-"contrib": 0.0142,
-"pct": 64.3,
+"contrib": 0.0147,
+"pct": 64.9,
 "name": "20日低波动"
 },
 {
-"factor": "rev_20",
-"contrib": 0.0099,
-"pct": 59.5,
-"name": "20日回调"
+"factor": "intra_20",
+"contrib": -0.0121,
+"pct": 45.0,
+"name": "日内未追高"
 }
 ],
 "reasons_short": [
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0474,
-"pct": 84.7
+"contrib": 0.0469,
+"pct": 80.1
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0218,
-"pct": 64.3
+"contrib": -0.0208,
+"pct": 64.9
+},
+{
+"factor": "rev_1",
+"name": "昨日回调",
+"contrib": -0.0186,
+"pct": 18.9
 },
 {
 "factor": "mom_250_20",
 "name": "长期超跌",
-"contrib": -0.0212,
-"pct": 88.7
+"contrib": -0.0125,
+"pct": 87.6
 },
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0147,
-"pct": 71.5
-},
-{
-"factor": "turn_5",
-"name": "5日低换手",
-"contrib": 0.0111,
-"pct": 64.3
+"contrib": 0.0121,
+"pct": 69.6
 }
 ],
-"pe_ttm": 19.66,
-"pb": 2.67,
-"total_mv_yi": 40.4,
+"pe_ttm": 19.8,
+"pb": 2.69,
+"total_mv_yi": 40.7,
 "mv_bucket": 1,
 "feat_ranks": {
-"rev_1": 0.9589,
-"rev_5": 0.7251,
-"rev_20": 0.5954,
-"mom_250_20": 0.8871,
-"vol_20": 0.6433,
-"vol_60": 0.7209,
-"ivol_20": 0.8467,
-"maxret_20": 0.4499,
-"amihud_20": 0.7151,
-"turn_20": 0.6263,
-"turn_5": 0.6426,
-"abn_turn": 0.8412,
-"vol_ratio_5": 0.0879,
-"pv_corr_20": 0.6254,
-"ovn_20": 0.2622,
-"intra_20": 0.5158,
-"gap_1": 0.6887,
-"close_pos_1": 0.9092,
-"dist_ma20": 0.7213,
-"high52": 0.9112,
-"limit_up_5": 0.5215,
-"ep": 0.8091,
-"bp": 0.4252,
-"roe": 0.883,
+"rev_1": 0.189,
+"rev_5": 0.4701,
+"rev_20": 0.5186,
+"mom_250_20": 0.876,
+"vol_20": 0.6488,
+"vol_60": 0.7185,
+"ivol_20": 0.801,
+"maxret_20": 0.4317,
+"amihud_20": 0.6964,
+"turn_20": 0.6218,
+"turn_5": 0.6548,
+"abn_turn": 0.8287,
+"vol_ratio_5": 0.4059,
+"pv_corr_20": 0.5989,
+"ovn_20": 0.2463,
+"intra_20": 0.4501,
+"gap_1": 0.5706,
+"close_pos_1": 0.3415,
+"dist_ma20": 0.5621,
+"high52": 0.8964,
+"limit_up_5": 0.5219,
+"ep": 0.8056,
+"bp": 0.4087,
+"roe": 0.8832,
 "e_growth": null,
 "e_revision": null,
-"size": 0.6995,
-"ind_mom_20": 0.4614,
-"rel_ind_20": 0.4032,
-"ind_mom_60": 0.6882,
-"rel_ind_60": 0.1193
+"size": 0.6867,
+"ind_mom_20": 0.6186,
+"rel_ind_20": 0.3999,
+"ind_mom_60": 0.7067,
+"rel_ind_60": 0.1403
 }
 },
 "sz301179": {
 "code": "sz301179",
 "name": "泽宇智能",
 "industry": "电力设备",
-"value": 78.7,
-"short_model": 72.0,
-"total_base": 78.8,
-"price": 16.1,
-"pct_today": 0.0151,
+"value": 84.2,
+"short_model": 71.6,
+"total_base": 83.1,
+"price": 15.88,
+"pct_today": -0.0137,
 "suspended": false,
-"ret_since_pick": -0.0388,
+"ret_since_pick": -0.0519,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "abn_turn",
-"contrib": 0.0524,
-"pct": 98.6,
+"contrib": 0.0526,
+"pct": 98.8,
 "name": "换手未异常放大"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0505,
-"pct": 91.2,
+"contrib": 0.0495,
+"pct": 90.4,
 "name": "非流动性溢价"
 },
 {
 "factor": "ivol_20",
-"contrib": 0.0378,
-"pct": 78.6,
+"contrib": 0.0379,
+"pct": 78.7,
 "name": "低特质波动"
 },
 {
+"factor": "pv_corr_20",
+"contrib": 0.0172,
+"pct": 58.9,
+"name": "量价背离"
+},
+{
 "factor": "vol_20",
-"contrib": 0.0136,
-"pct": 63.8,
+"contrib": 0.0141,
+"pct": 64.3,
 "name": "20日低波动"
 },
 {
 "factor": "intra_20",
-"contrib": -0.0116,
-"pct": 45.2,
+"contrib": 0.0012,
+"pct": 50.5,
 "name": "日内未追高"
-},
-{
-"factor": "pv_corr_20",
-"contrib": 0.0101,
-"pct": 55.2,
-"name": "量价背离"
 }
 ],
 "reasons_short": [
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0406,
-"pct": 91.2
+"contrib": 0.0382,
+"pct": 90.4
 },
 {
 "factor": "ivol_20",
 "name": "低特质波动",
-"contrib": 0.0386,
-"pct": 78.6
+"contrib": 0.0366,
+"pct": 78.7
 },
 {
 "factor": "rev_5",
 "name": "5日回调",
-"contrib": -0.0249,
-"pct": 13.5
+"contrib": -0.03,
+"pct": 9.3
 },
 {
 "factor": "vol_20",
 "name": "20日低波动",
-"contrib": -0.0209,
-"pct": 63.8
+"contrib": -0.0216,
+"pct": 64.3
 },
 {
 "factor": "turn_5",
 "name": "5日低换手",
-"contrib": 0.0141,
-"pct": 63.8
+"contrib": 0.0131,
+"pct": 62.2
 }
 ],
-"pe_ttm": 41.62,
-"pb": 2.6,
-"total_mv_yi": 65.1,
+"pe_ttm": 41.06,
+"pb": 2.56,
+"total_mv_yi": 64.2,
 "mv_bucket": 2,
 "feat_ranks": {
-"rev_1": 0.3132,
-"rev_5": 0.1354,
-"rev_20": 0.4636,
-"mom_250_20": 0.207,
-"vol_20": 0.6375,
-"vol_60": 0.5569,
-"ivol_20": 0.7863,
-"maxret_20": 0.7006,
-"amihud_20": 0.9119,
-"turn_20": 0.7927,
-"turn_5": 0.6379,
-"abn_turn": 0.9864,
-"vol_ratio_5": 0.4971,
-"pv_corr_20": 0.5523,
-"ovn_20": 0.4234,
-"intra_20": 0.4522,
-"gap_1": 0.3736,
-"close_pos_1": 0.161,
-"dist_ma20": 0.2034,
-"high52": 0.4445,
-"limit_up_5": 0.5215,
-"ep": 0.5861,
-"bp": 0.4439,
-"roe": 0.6123,
+"rev_1": 0.4397,
+"rev_5": 0.0935,
+"rev_20": 0.4955,
+"mom_250_20": 0.2063,
+"vol_20": 0.6426,
+"vol_60": 0.5611,
+"ivol_20": 0.7869,
+"maxret_20": 0.6866,
+"amihud_20": 0.9044,
+"turn_20": 0.795,
+"turn_5": 0.6216,
+"abn_turn": 0.9881,
+"vol_ratio_5": 0.7919,
+"pv_corr_20": 0.5893,
+"ovn_20": 0.4854,
+"intra_20": 0.505,
+"gap_1": 0.7754,
+"close_pos_1": 0.3219,
+"dist_ma20": 0.2363,
+"high52": 0.442,
+"limit_up_5": 0.5219,
+"ep": 0.5833,
+"bp": 0.4384,
+"roe": 0.6117,
 "e_growth": null,
 "e_revision": null,
-"size": 0.4975,
-"ind_mom_20": 0.3969,
-"rel_ind_20": 0.5775,
-"ind_mom_60": 0.2205,
-"rel_ind_60": 0.5951
+"size": 0.4939,
+"ind_mom_20": 0.3933,
+"rel_ind_20": 0.5172,
+"ind_mom_60": 0.1908,
+"rel_ind_60": 0.5761
 }
 },
 "sh605365": {
 "code": "sh605365",
 "name": "立达信",
 "industry": "家用电器",
-"value": 40.1,
-"short_model": 80.7,
-"total_base": 56.7,
-"price": 12.26,
-"pct_today": -0.0208,
+"value": 50.1,
+"short_model": 82.6,
+"total_base": 64.6,
+"price": 11.8,
+"pct_today": -0.0375,
 "suspended": false,
-"ret_since_pick": -0.0016,
+"ret_since_pick": -0.0391,
 "is_st": false,
 "reasons_value": [
 {
 "factor": "pv_corr_20",
-"contrib": -0.0784,
-"pct": 9.4,
+"contrib": -0.0611,
+"pct": 18.3,
 "name": "量价背离"
 },
 {
 "factor": "amihud_20",
-"contrib": 0.0491,
-"pct": 90.1,
+"contrib": 0.0484,
+"pct": 89.5,
 "name": "非流动性溢价"
 },
 {
-"factor": "intra_20",
-"contrib": -0.0415,
-"pct": 32.9,
-"name": "日内未追高"
-},
-{
 "factor": "abn_turn",
-"contrib": 0.0296,
-"pct": 77.5,
+"contrib": 0.0258,
+"pct": 73.9,
 "name": "换手未异常放大"
 },
 {
 "factor": "ivol_20",
-"contrib": 0.0244,
-"pct": 68.5,
+"contrib": 0.0191,
+"pct": 64.4,
 "name": "低特质波动"
 },
 {
 "factor": "rev_20",
-"contrib": -0.0231,
-"pct": 27.7,
+"contrib": -0.0087,
+"pct": 41.6,
 "name": "20日回调"
+},
+{
+"factor": "intra_20",
+"contrib": -0.0046,
+"pct": 48.1,
+"name": "日内未追高"
 }
 ],
 "reasons_short": [
 {
 "factor": "amihud_20",
 "name": "非流动性溢价",
-"contrib": 0.0498,
-"pct": 90.1
-},
-{
-"factor": "ivol_20",
-"name": "低特质波动",
-"contrib": 0.0304,
-"pct": 68.5
+"contrib": 0.05,
+"pct": 89.5
 },
 {
 "factor": "mom_250_20",
 "name": "长期超跌",
-"contrib": -0.0304,
-"pct": 92.5
+"contrib": -0.035,
+"pct": 96.2
 },
 {
-"factor": "vol_20",
-"name": "20日低波动",
-"contrib": -0.0163,
-"pct": 58.0
+"factor": "ivol_20",
+"name": "低特质波动",
+"contrib": 0.0277,
+"pct": 64.4
 },
 {
 "factor": "rev_1",
 "name": "昨日回调",
-"contrib": 0.0152,
-"pct": 94.3
+"contrib": 0.0149,
+"pct": 79.2
+},
+{
+"factor": "bp",
+"name": "账面市值比 B/P",
+"contrib": 0.0143,
+"pct": 72.1
 }
 ],
-"pe_ttm": 25.47,
-"pb": 1.62,
-"total_mv_yi": 61.5,
+"pe_ttm": 24.52,
+"pb": 1.55,
+"total_mv_yi": 59.2,
 "mv_bucket": 2,
 "feat_ranks": {
-"rev_1": 0.9427,
-"rev_5": 0.5252,
-"rev_20": 0.2768,
-"mom_250_20": 0.9246,
-"vol_20": 0.5798,
-"vol_60": 0.7097,
-"ivol_20": 0.6846,
-"maxret_20": 0.3345,
-"amihud_20": 0.9007,
-"turn_20": 0.904,
-"turn_5": 0.6796,
-"abn_turn": 0.7746,
-"vol_ratio_5": 0.7841,
-"pv_corr_20": 0.0936,
-"ovn_20": 0.6008,
-"intra_20": 0.3286,
-"gap_1": 0.3996,
-"close_pos_1": 0.9324,
-"dist_ma20": 0.3481,
-"high52": 0.8496,
-"limit_up_5": 0.5215,
-"ep": 0.7269,
-"bp": 0.7076,
-"roe": 0.6197,
+"rev_1": 0.7924,
+"rev_5": 0.8131,
+"rev_20": 0.4161,
+"mom_250_20": 0.9617,
+"vol_20": 0.5358,
+"vol_60": 0.6975,
+"ivol_20": 0.6443,
+"maxret_20": 0.3211,
+"amihud_20": 0.8954,
+"turn_20": 0.8966,
+"turn_5": 0.6742,
+"abn_turn": 0.7394,
+"vol_ratio_5": 0.8194,
+"pv_corr_20": 0.1832,
+"ovn_20": 0.6765,
+"intra_20": 0.4809,
+"gap_1": 0.8213,
+"close_pos_1": 0.7096,
+"dist_ma20": 0.5067,
+"high52": 0.8589,
+"limit_up_5": 0.5219,
+"ep": 0.7328,
+"bp": 0.7208,
+"roe": 0.617,
 "e_growth": null,
 "e_revision": null,
-"size": 0.519,
-"ind_mom_20": 0.6516,
-"rel_ind_20": 0.6343,
-"ind_mom_60": 0.917,
-"rel_ind_60": 0.2947
+"size": 0.5257,
+"ind_mom_20": 0.5599,
+"rel_ind_20": 0.5645,
+"ind_mom_60": 0.8455,
+"rel_ind_60": 0.2689
 }
 }
 },
-"ew_ret20": -0.0293,
-"universe_n": 4189,
+"ew_ret20": -0.0583,
+"universe_n": 4188,
 "tail_weights": {
 "abn_turn": 0.5973459923323832,
 "amihud_20": 0.6787512853019679,
@@ -5429,8 +5429,8 @@
 "vol_20": 0.5480345310637879
 },
 "breadth": {
-"zt": 60,
-"dt": 15,
-"zb": 15
+"zt": 41,
+"dt": 47,
+"zb": 18
 }
 }
